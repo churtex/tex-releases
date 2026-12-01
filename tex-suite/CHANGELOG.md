@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 (2026-12-01) - Touch Typing, made serious
+- **Seven levels in every lesson.** Each of the nineteen key lessons now climbs from meeting the keys to pairs and rolls, real words, phrases, a one-minute test and Pro, in timed rounds.
+- **Only an A opens the door.** 90% accuracy and the level's speed, or you try again, with the keys that cost you most named plainly.
+- **Sky Bubbles.** A fast game inside every lesson: bubbles drop with the keys you have learnt, and your gunship fires a round for every right key. Three waves, three lives.
+- **Practise your weak keys.** Built from the keys you miss most, using only keys you have been taught.
+- **A fresh start for everyone.** Earlier typing grades are cleared, so every learner earns each level the same way.
+
 ## 1.0.4 (2026-11-27) - Only what is ready
 - **Anivo shows only what is finished.** Its menu now holds just the parts that are ready for you, like every other menu in Churtex.
 - **Tainment welcomes you by name.** An empty Tainment now greets you with "Welcome to Tainment".

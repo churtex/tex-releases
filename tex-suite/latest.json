@@ -1,11 +1,11 @@
 {
  "app": "tex-suite",
- "version": "1.0.4",
- "date": "2026-11-27",
- "title": "Only what is ready",
- "notes": "- **Anivo shows only what is finished.** Its menu now holds just the parts that are ready for you, like every other menu in Churtex.\n- **Tainment welcomes you by name.** An empty Tainment now greets you with \"Welcome to Tainment\".\n- **Every list fits, and you can type.** Dropdowns now stay on screen with every name in reach, and where you can add one, just type it: a new preacher, ministry or category is added in one step.",
- "file": "1.0.4/tex-suite-1.0.4-linux-x86_64.tar.xz",
- "size": 87192204,
- "sha256": "fa9bf0f78a571ba2b5b10eaea6373fa90199b8949675eedbe46435d46acd1875",
- "signature": "7b7e8fde7040d240d9e8ce56efb11ba629abc5c9efd65a1c014978a7a801c849a68737169f6259333487341cd76f13fbdb245b9471abe6363874b60a04655a0a"
+ "version": "1.1.0",
+ "date": "2026-12-01",
+ "title": "Touch Typing, made serious",
+ "notes": "- **Seven levels in every lesson.** Each of the nineteen key lessons now climbs from meeting the keys to pairs and rolls, real words, phrases, a one-minute test and Pro, in timed rounds.\n- **Only an A opens the door.** 90% accuracy and the level's speed, or you try again, with the keys that cost you most named plainly.\n- **Sky Bubbles.** A fast game inside every lesson: bubbles drop with the keys you have learnt, and your gunship fires a round for every right key. Three waves, three lives.\n- **Practise your weak keys.** Built from the keys you miss most, using only keys you have been taught.\n- **A fresh start for everyone.** Earlier typing grades are cleared, so every learner earns each level the same way.",
+ "file": "1.1.0/tex-suite-1.1.0-linux-x86_64.tar.xz",
+ "size": 87237800,
+ "sha256": "8454c7971877c43b8f8dbc01d77b78070e78af97a96bc2abca7dd12858a75351",
+ "signature": "d8f514bb6d4743a5c3f41802bdc86f71ba59469f982ee71342605a7ee6c3232ea1a167892bc5008079f47bf4cadd67e6efae6bca613c581c45d5034c976d9307"
 }
