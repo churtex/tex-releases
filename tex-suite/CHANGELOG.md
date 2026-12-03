@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 (2026-12-03) - Learn at your pace, and your first Texcoin wallet
+- **Churtex is now TexOne.** One name for the app, everywhere: the window, the menus, the help, the installer and the shortcuts. Your library, Vault and licence stay exactly as they were.
+- **One flowing round, with a teacher inside.** The practice levels are now one long round instead of three. As you type, the next line is written for you: steady and accurate, and it gets harder; slip, and it eases. Hold the goal on the harder text for 25 seconds, and the level is yours.
+- **Touch Typing meets you where you are.** Miss a level a few times and it quietly eases, a little each time, so no level becomes a wall. Pass it, and it goes back to its full challenge. Type far past the goals, and the course asks a little more of you.
+- **Start here.** A one-minute test before Lesson 1 shows where you begin, so the course can show how far you come.
+- **Real sentences.** Every level now types real words and phrases made only from the keys you have learnt, and practice is built fresh from the keys that cost you most.
+- **A gentler first climb.** The first lessons start at a beginner's pace and rise step by step. Caps Lock is now the very last lesson.
+- **Your Texcoin wallet.** In Home, Finance, Texpto Wallet: press Create my wallet. Twenty-four recovery words are made on your computer, mixed with your device's security chip, and kept encrypted in your Vault. You get your main wallet and four wallets to receive with.
+- **Safer against hostile files and devices.** Every picture now opens through one guarded door with size limits; files from another device are taken only when you asked for them and only up to a safe size; a call never turns on your microphone or camera unless you answered it; and TexOne only ever talks to the internet over encrypted connections.
+- **An extra password, if you want one.** Add a password on top of your words: someone who finds your paper still cannot open the wallet. It is kept nowhere, so keep it safe.
+
 ## 1.1.0 (2026-12-01) - Touch Typing, made serious
 - **Seven levels in every lesson.** Each of the nineteen key lessons now climbs from meeting the keys to pairs and rolls, real words, phrases, a one-minute test and Pro, in timed rounds.
 - **Only an A opens the door.** 90% accuracy and the level's speed, or you try again, with the keys that cost you most named plainly.

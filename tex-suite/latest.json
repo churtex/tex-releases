@@ -1,11 +1,11 @@
 {
  "app": "tex-suite",
- "version": "1.1.0",
- "date": "2026-12-01",
- "title": "Touch Typing, made serious",
- "notes": "- **Seven levels in every lesson.** Each of the nineteen key lessons now climbs from meeting the keys to pairs and rolls, real words, phrases, a one-minute test and Pro, in timed rounds.\n- **Only an A opens the door.** 90% accuracy and the level's speed, or you try again, with the keys that cost you most named plainly.\n- **Sky Bubbles.** A fast game inside every lesson: bubbles drop with the keys you have learnt, and your gunship fires a round for every right key. Three waves, three lives.\n- **Practise your weak keys.** Built from the keys you miss most, using only keys you have been taught.\n- **A fresh start for everyone.** Earlier typing grades are cleared, so every learner earns each level the same way.",
- "file": "1.1.0/tex-suite-1.1.0-linux-x86_64.tar.xz",
- "size": 87237800,
- "sha256": "8454c7971877c43b8f8dbc01d77b78070e78af97a96bc2abca7dd12858a75351",
- "signature": "d8f514bb6d4743a5c3f41802bdc86f71ba59469f982ee71342605a7ee6c3232ea1a167892bc5008079f47bf4cadd67e6efae6bca613c581c45d5034c976d9307"
+ "version": "1.2.0",
+ "date": "2026-12-03",
+ "title": "Learn at your pace, and your first Texcoin wallet",
+ "notes": "- **Churtex is now TexOne.** One name for the app, everywhere: the window, the menus, the help, the installer and the shortcuts. Your library, Vault and licence stay exactly as they were.\n- **One flowing round, with a teacher inside.** The practice levels are now one long round instead of three. As you type, the next line is written for you: steady and accurate, and it gets harder; slip, and it eases. Hold the goal on the harder text for 25 seconds, and the level is yours.\n- **Touch Typing meets you where you are.** Miss a level a few times and it quietly eases, a little each time, so no level becomes a wall. Pass it, and it goes back to its full challenge. Type far past the goals, and the course asks a little more of you.\n- **Start here.** A one-minute test before Lesson 1 shows where you begin, so the course can show how far you come.\n- **Real sentences.** Every level now types real words and phrases made only from the keys you have learnt, and practice is built fresh from the keys that cost you most.\n- **A gentler first climb.** The first lessons start at a beginner's pace and rise step by step. Caps Lock is now the very last lesson.\n- **Your Texcoin wallet.** In Home, Finance, Texpto Wallet: press Create my wallet. Twenty-four recovery words are made on your computer, mixed with your device's security chip, and kept encrypted in your Vault. You get your main wallet and four wallets to receive with.\n- **Safer against hostile files and devices.** Every picture now opens through one guarded door with size limits; files from another device are taken only when you asked for them and only up to a safe size; a call never turns on your microphone or camera unless you answered it; and TexOne only ever talks to the internet over encrypted connections.\n- **An extra password, if you want one.** Add a password on top of your words: someone who finds your paper still cannot open the wallet. It is kept nowhere, so keep it safe.",
+ "file": "1.2.0/tex-suite-1.2.0-linux-x86_64.tar.xz",
+ "size": 87281036,
+ "sha256": "66679112cd5ceb198e4cc9167cd11456fbd56a4ba5cc47fe0f702889a15cb5ba",
+ "signature": "9f02df2bcc4f17f600fddefa3b29b328b021f8c8f2a3a721d4a44aa83f96cd591bc3323ad64afdac1f1831231db58286592c9b520a722c364c0292a0b7c12a04"
 }
