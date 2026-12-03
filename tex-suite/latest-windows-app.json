@@ -1,13 +1,13 @@
 {
  "app": "tex-suite",
- "version": "1.2.1",
+ "version": "1.2.2",
  "date": "2026-12-03",
- "title": "TexOne, everywhere",
- "notes": "- **The unlock screen says Unlock TexOne.** It and the menu's name at the top still showed the old name; now the name lives in one place, and a check stops any release that shows the old one.\n- **Feel the bumps on F and J.** The typing course now asks you to look at your own keyboard, find the small lines on F and J and feel them under your fingers, so your hands learn home by touch.",
- "file": "1.2.1/tex-suite-1.2.1-windows-x86_64.tar.xz",
- "size": 85703760,
- "sha256": "9a48fba220d4935efe9b92e46dddeb0ff92fa3d50581cc92750b2e80ff5d1abc",
- "signature": "3e18d33ad9d8f61bce1d61b92be2b4e123991e27ed5cc5c13a5b200aae17407a3098f3202791e821dc6d071058008f5eb378b1e64bbc75af82d327a601fd9001",
- "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.1/TexOne-Setup-1.2.1.msi",
- "setup_size": 109084672
+ "title": "A wallet worth opening",
+ "notes": "- **Texpto Wallet, redesigned.** Your total balance on a living card with the countdown to launch day, and Receive, Send, Scan QR, Create and Import right on it. Every wallet is its own card.\n- **As many wallets as you need.** Create several, each with its own name, on the same computer.\n- **Create, step by step.** First what it means, then the name and the optional extra password, then your 24 words to write on paper.\n- **Import a wallet.** Type its 24 words (and its extra password, if it had one): the same wallet comes back, with the same keys.\n- **Receive with a QR code.** Each wallet's addresses as cards with a code to scan and a Copy button that copies the whole address. Its main key has its own Copy button.\n- **Texpto Mining.** What you earn and how: storing, serving, computing and validating, from launch day. Background mining only if you turn it on, after reading the risks.\n- **Crypto Wallets.** Your recovery words now have their own place in Finances, behind your PIN.",
+ "file": "1.2.2/tex-suite-1.2.2-windows-x86_64.tar.xz",
+ "size": 85778908,
+ "sha256": "07dada19ce4e571e1d6e54471f94d9ec311761fb99335761c81fad9d243622d4",
+ "signature": "5bf3b41da42cefebd6762b99f8d13f2d882fe31a88486651097e821c28f9ee2758913ca8fd91ebfe535c8d3b895f7a5e55f7d6f104de02b19af13528ca93150e",
+ "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.2/TexOne-Setup-1.2.2.msi",
+ "setup_size": 109117440
 }
