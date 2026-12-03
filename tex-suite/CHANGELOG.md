@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-12-03) - TexOne, everywhere
+- **The unlock screen says Unlock TexOne.** It and the menu's name at the top still showed the old name; now the name lives in one place, and a check stops any release that shows the old one.
+- **Feel the bumps on F and J.** The typing course now asks you to look at your own keyboard, find the small lines on F and J and feel them under your fingers, so your hands learn home by touch.
+
 ## 1.2.0 (2026-12-03) - Learn at your pace, and your first Texcoin wallet
 - **Churtex is now TexOne.** One name for the app, everywhere: the window, the menus, the help, the installer and the shortcuts. Your library, Vault and licence stay exactly as they were.
 - **One flowing round, with a teacher inside.** The practice levels are now one long round instead of three. As you type, the next line is written for you: steady and accurate, and it gets harder; slip, and it eases. Hold the goal on the harder text for 25 seconds, and the level is yours.
