@@ -1,13 +1,13 @@
 {
  "app": "tex-suite",
- "version": "1.2.0",
+ "version": "1.2.1",
  "date": "2026-12-03",
- "title": "Learn at your pace, and your first Texcoin wallet",
- "notes": "- **Churtex is now TexOne.** One name for the app, everywhere: the window, the menus, the help, the installer and the shortcuts. Your library, Vault and licence stay exactly as they were.\n- **One flowing round, with a teacher inside.** The practice levels are now one long round instead of three. As you type, the next line is written for you: steady and accurate, and it gets harder; slip, and it eases. Hold the goal on the harder text for 25 seconds, and the level is yours.\n- **Touch Typing meets you where you are.** Miss a level a few times and it quietly eases, a little each time, so no level becomes a wall. Pass it, and it goes back to its full challenge. Type far past the goals, and the course asks a little more of you.\n- **Start here.** A one-minute test before Lesson 1 shows where you begin, so the course can show how far you come.\n- **Real sentences.** Every level now types real words and phrases made only from the keys you have learnt, and practice is built fresh from the keys that cost you most.\n- **A gentler first climb.** The first lessons start at a beginner's pace and rise step by step. Caps Lock is now the very last lesson.\n- **Your Texcoin wallet.** In Home, Finance, Texpto Wallet: press Create my wallet. Twenty-four recovery words are made on your computer, mixed with your device's security chip, and kept encrypted in your Vault. You get your main wallet and four wallets to receive with.\n- **Safer against hostile files and devices.** Every picture now opens through one guarded door with size limits; files from another device are taken only when you asked for them and only up to a safe size; a call never turns on your microphone or camera unless you answered it; and TexOne only ever talks to the internet over encrypted connections.\n- **An extra password, if you want one.** Add a password on top of your words: someone who finds your paper still cannot open the wallet. It is kept nowhere, so keep it safe.",
- "file": "1.2.0/tex-suite-1.2.0-windows-x86_64.tar.xz",
- "size": 85778944,
- "sha256": "5500e0b2281af78aac3e2192a756560423935a1403936ecd4007d9aaf44ab0d6",
- "signature": "48212b533004efdd7c2bfced56258dc85ab3cb2c58274f40f76ae0982d824fc82adc95643d2ef9a97c313a5c560d2aa64961b5353db3478fdeabefda8f2e6a00",
- "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.0/TexOne-Setup-1.2.0.msi",
- "setup_size": 109076480
+ "title": "TexOne, everywhere",
+ "notes": "- **The unlock screen says Unlock TexOne.** It and the menu's name at the top still showed the old name; now the name lives in one place, and a check stops any release that shows the old one.\n- **Feel the bumps on F and J.** The typing course now asks you to look at your own keyboard, find the small lines on F and J and feel them under your fingers, so your hands learn home by touch.",
+ "file": "1.2.1/tex-suite-1.2.1-windows-x86_64.tar.xz",
+ "size": 85703760,
+ "sha256": "9a48fba220d4935efe9b92e46dddeb0ff92fa3d50581cc92750b2e80ff5d1abc",
+ "signature": "3e18d33ad9d8f61bce1d61b92be2b4e123991e27ed5cc5c13a5b200aae17407a3098f3202791e821dc6d071058008f5eb378b1e64bbc75af82d327a601fd9001",
+ "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.1/TexOne-Setup-1.2.1.msi",
+ "setup_size": 109084672
 }
