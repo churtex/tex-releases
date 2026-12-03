@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.2 (2026-12-03) - A wallet worth opening
+- **Texpto Wallet, redesigned.** Your total balance on a living card with the countdown to launch day, and Receive, Send, Scan QR, Create and Import right on it. Every wallet is its own card.
+- **As many wallets as you need.** Create several, each with its own name, on the same computer.
+- **Create, step by step.** First what it means, then the name and the optional extra password, then your 24 words to write on paper.
+- **Import a wallet.** Type its 24 words (and its extra password, if it had one): the same wallet comes back, with the same keys.
+- **Receive with a QR code.** Each wallet's addresses as cards with a code to scan and a Copy button that copies the whole address. Its main key has its own Copy button.
+- **Texpto Mining.** What you earn and how: storing, serving, computing and validating, from launch day. Background mining only if you turn it on, after reading the risks.
+- **Crypto Wallets.** Your recovery words now have their own place in Finances, behind your PIN.
+
 ## 1.2.1 (2026-12-03) - TexOne, everywhere
 - **The unlock screen says Unlock TexOne.** It and the menu's name at the top still showed the old name; now the name lives in one place, and a check stops any release that shows the old one.
 - **Feel the bumps on F and J.** The typing course now asks you to look at your own keyboard, find the small lines on F and J and feel them under your fingers, so your hands learn home by touch.
