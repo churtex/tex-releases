@@ -8,6 +8,6 @@
  "size": 85778944,
  "sha256": "5500e0b2281af78aac3e2192a756560423935a1403936ecd4007d9aaf44ab0d6",
  "signature": "48212b533004efdd7c2bfced56258dc85ab3cb2c58274f40f76ae0982d824fc82adc95643d2ef9a97c313a5c560d2aa64961b5353db3478fdeabefda8f2e6a00",
- "setup": "https://churtex.org/download/1.0.4/Churtex-Setup-1.0.4.msi",
- "setup_size": 108974080
+ "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.0/TexOne-Setup-1.2.0.msi",
+ "setup_size": 109076480
 }
