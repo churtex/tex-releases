@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.3 (2026-12-04) - Your wallet, in your hands
+- **Wallet settings inside every wallet.** Open a wallet and its settings come first: its name with a Rename button that is always there (Enter works too), then its 24 recovery words.
+- **See your 24 words, any time.** Show the words asks your PIN and shows them right inside the wallet, numbered; they hide again by themselves after a minute. Print a paper copy, or delete a wallet (asked twice), from the same place.
+- **Up to four wallets in an account.**
+- **The fourth PIN dot.** All four dots now fill before the PIN is checked, in Home and the Vault too.
+- **No more frozen moments.** Unlocking, setting or typing your PIN and making a wallet now do their slow work in the background; the screen keeps moving.
+- **Secret pages always ask.** After two minutes, Texpto Wallet, Crypto Wallets, 2FA codes, Passwords and the Journal ask for your PIN again, even when you come from another secret page; before, the next page could open without it.
+- **A wallet opens when you click it.** Clicking a wallet that was already open no longer closes it.
+- **Mining says one thing.** Earning starts at launch, on 4 April 2028, with the time left.
+- **A shorter trust report.** Checks done, passed and not run yet, and each check's class, in our own font and table.
+
 ## 1.2.2 (2026-12-03) - A wallet worth opening
 - **Texpto Wallet, redesigned.** Your total balance on a living card with the countdown to launch day, and Receive, Send, Scan QR, Create and Import right on it. Every wallet is its own card.
 - **As many wallets as you need.** Create several, each with its own name, on the same computer.

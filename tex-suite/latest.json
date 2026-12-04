@@ -1,11 +1,11 @@
 {
  "app": "tex-suite",
- "version": "1.2.2",
- "date": "2026-12-03",
- "title": "A wallet worth opening",
- "notes": "- **Texpto Wallet, redesigned.** Your total balance on a living card with the countdown to launch day, and Receive, Send, Scan QR, Create and Import right on it. Every wallet is its own card.\n- **As many wallets as you need.** Create several, each with its own name, on the same computer.\n- **Create, step by step.** First what it means, then the name and the optional extra password, then your 24 words to write on paper.\n- **Import a wallet.** Type its 24 words (and its extra password, if it had one): the same wallet comes back, with the same keys.\n- **Receive with a QR code.** Each wallet's addresses as cards with a code to scan and a Copy button that copies the whole address. Its main key has its own Copy button.\n- **Texpto Mining.** What you earn and how: storing, serving, computing and validating, from launch day. Background mining only if you turn it on, after reading the risks.\n- **Crypto Wallets.** Your recovery words now have their own place in Finances, behind your PIN.",
- "file": "1.2.2/tex-suite-1.2.2-linux-x86_64.tar.xz",
- "size": 87327268,
- "sha256": "553c7fb64c6774d3ed86bf592656c3f69f0e627b0b5699bded421dff46e71751",
- "signature": "984418c0f03ab2a54cac1efb24955724fe93f8670fb36be15114a4061b390abb235db5ffdcf1fec9bb4867ee1f37f3310f28c31ed3d50fc3bdacede4ebf72409"
+ "version": "1.2.3",
+ "date": "2026-12-04",
+ "title": "Your wallet, in your hands",
+ "notes": "- **Wallet settings inside every wallet.** Open a wallet and its settings come first: its name with a Rename button that is always there (Enter works too), then its 24 recovery words.\n- **See your 24 words, any time.** Show the words asks your PIN and shows them right inside the wallet, numbered; they hide again by themselves after a minute. Print a paper copy, or delete a wallet (asked twice), from the same place.\n- **Up to four wallets in an account.**\n- **The fourth PIN dot.** All four dots now fill before the PIN is checked, in Home and the Vault too.\n- **No more frozen moments.** Unlocking, setting or typing your PIN and making a wallet now do their slow work in the background; the screen keeps moving.\n- **Secret pages always ask.** After two minutes, Texpto Wallet, Crypto Wallets, 2FA codes, Passwords and the Journal ask for your PIN again, even when you come from another secret page; before, the next page could open without it.\n- **A wallet opens when you click it.** Clicking a wallet that was already open no longer closes it.\n- **Mining says one thing.** Earning starts at launch, on 4 April 2028, with the time left.\n- **A shorter trust report.** Checks done, passed and not run yet, and each check's class, in our own font and table.",
+ "file": "1.2.3/tex-suite-1.2.3-linux-x86_64.tar.xz",
+ "size": 87367188,
+ "sha256": "a525f26e49043908a77474558240e06089030f7a71bac4f6fcf57bc9e228dc1a",
+ "signature": "b7e5f74abb6cc6ff3a73c0975636eef607ef3416dcbbf6c76ac3fba9b60faf9ae67c6ff39452a51eedcee27260c1067e886ef77887bb228727d8f91e59bf1803"
 }
