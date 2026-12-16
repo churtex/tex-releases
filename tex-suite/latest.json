@@ -1,11 +1,11 @@
 {
  "app": "tex-suite",
- "version": "1.2.3",
- "date": "2026-12-04",
- "title": "Your wallet, in your hands",
- "notes": "- **Wallet settings inside every wallet.** Open a wallet and its settings come first: its name with a Rename button that is always there (Enter works too), then its 24 recovery words.\n- **See your 24 words, any time.** Show the words asks your PIN and shows them right inside the wallet, numbered; they hide again by themselves after a minute. Print a paper copy, or delete a wallet (asked twice), from the same place.\n- **Up to four wallets in an account.**\n- **The fourth PIN dot.** All four dots now fill before the PIN is checked, in Home and the Vault too.\n- **No more frozen moments.** Unlocking, setting or typing your PIN and making a wallet now do their slow work in the background; the screen keeps moving.\n- **Secret pages always ask.** After two minutes, Texpto Wallet, Crypto Wallets, 2FA codes, Passwords and the Journal ask for your PIN again, even when you come from another secret page; before, the next page could open without it.\n- **A wallet opens when you click it.** Clicking a wallet that was already open no longer closes it.\n- **Mining says one thing.** Earning starts at launch, on 4 April 2028, with the time left.\n- **A shorter trust report.** Checks done, passed and not run yet, and each check's class, in our own font and table.",
- "file": "1.2.3/tex-suite-1.2.3-linux-x86_64.tar.xz",
- "size": 87367188,
- "sha256": "a525f26e49043908a77474558240e06089030f7a71bac4f6fcf57bc9e228dc1a",
- "signature": "b7e5f74abb6cc6ff3a73c0975636eef607ef3416dcbbf6c76ac3fba9b60faf9ae67c6ff39452a51eedcee27260c1067e886ef77887bb228727d8f91e59bf1803"
+ "version": "1.3.0",
+ "date": "2026-12-16",
+ "title": "Calm, and all in reach",
+ "notes": "- **Today, first.** The Dashboard now opens with your day: a greeting, the date and the day of your reading plan.\n- **Your daily reading, one tap away.** Today's reading sits in one bright card with a Read button; once read, it says so.\n- **Your reading streak.** Days in a row you have read, with the last fourteen days marked and counted beside it.\n- **All your apps, right below.** The apps and Getting started follow Today on the same page.\n- **One calm search.** The search now sits in the middle of the top bar, the same height as every button beside it.\n- **Ctrl K, from anywhere.** Press Ctrl K on any page to jump straight into the search.\n- **A search box that never cuts a word.** Where the top bar is narrow, the box simply says Search.\n- **A footer on every page.** Your version, what TexOne has saved and whether the Vault is open, with Help, the Trust report and the copyright at the far right.\n- **No more lines from top to bottom.** The rail, the menu and the page now stand apart by their own colours, and the top bar's line runs across the whole window.\n- **A calm way in.** The start and lock screens are a plain, quiet surface with one card on it.\n- **No Internet, No Problem.** Our promise now greets you when you create your library.\n- **Smarter Tainment Insights.** Insights now notices how many days in a row you have played something, and how the last 30 days compare with the 30 before, only from your real plays.",
+ "file": "1.3.0/tex-suite-1.3.0-linux-x86_64.tar.xz",
+ "size": 87640972,
+ "sha256": "652c0ccf93a68158099dc58dff6832457663bde090b94e55ae68dfd214ad81b9",
+ "signature": "d5ad325946b1d621bfb308b83200b3657f054d7e3e7f2ece5d06ffbf38b645b4afdd665d1cfdb3ad1cb17d384dceb0b7d9eb99c275a12d4c950229d6ceead904"
 }

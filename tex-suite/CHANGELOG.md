@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.0 (2026-12-16) - Calm, and all in reach
+- **Today, first.** The Dashboard now opens with your day: a greeting, the date and the day of your reading plan.
+- **Your daily reading, one tap away.** Today's reading sits in one bright card with a Read button; once read, it says so.
+- **Your reading streak.** Days in a row you have read, with the last fourteen days marked and counted beside it.
+- **All your apps, right below.** The apps and Getting started follow Today on the same page.
+- **One calm search.** The search now sits in the middle of the top bar, the same height as every button beside it.
+- **Ctrl K, from anywhere.** Press Ctrl K on any page to jump straight into the search.
+- **A search box that never cuts a word.** Where the top bar is narrow, the box simply says Search.
+- **A footer on every page.** Your version, what TexOne has saved and whether the Vault is open, with Help, the Trust report and the copyright at the far right.
+- **No more lines from top to bottom.** The rail, the menu and the page now stand apart by their own colours, and the top bar's line runs across the whole window.
+- **A calm way in.** The start and lock screens are a plain, quiet surface with one card on it.
+- **No Internet, No Problem.** Our promise now greets you when you create your library.
+- **Smarter Tainment Insights.** Insights now notices how many days in a row you have played something, and how the last 30 days compare with the 30 before, only from your real plays.
+
 ## 1.2.3 (2026-12-04) - Your wallet, in your hands
 - **Wallet settings inside every wallet.** Open a wallet and its settings come first: its name with a Rename button that is always there (Enter works too), then its 24 recovery words.
 - **See your 24 words, any time.** Show the words asks your PIN and shows them right inside the wallet, numbered; they hide again by themselves after a minute. Print a paper copy, or delete a wallet (asked twice), from the same place.
