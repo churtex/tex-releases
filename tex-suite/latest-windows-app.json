@@ -1,13 +1,13 @@
 {
  "app": "tex-suite",
- "version": "1.2.3",
- "date": "2026-12-04",
- "title": "Your wallet, in your hands",
- "notes": "- **Wallet settings inside every wallet.** Open a wallet and its settings come first: its name with a Rename button that is always there (Enter works too), then its 24 recovery words.\n- **See your 24 words, any time.** Show the words asks your PIN and shows them right inside the wallet, numbered; they hide again by themselves after a minute. Print a paper copy, or delete a wallet (asked twice), from the same place.\n- **Up to four wallets in an account.**\n- **The fourth PIN dot.** All four dots now fill before the PIN is checked, in Home and the Vault too.\n- **No more frozen moments.** Unlocking, setting or typing your PIN and making a wallet now do their slow work in the background; the screen keeps moving.\n- **Secret pages always ask.** After two minutes, Texpto Wallet, Crypto Wallets, 2FA codes, Passwords and the Journal ask for your PIN again, even when you come from another secret page; before, the next page could open without it.\n- **A wallet opens when you click it.** Clicking a wallet that was already open no longer closes it.\n- **Mining says one thing.** Earning starts at launch, on 4 April 2028, with the time left.\n- **A shorter trust report.** Checks done, passed and not run yet, and each check's class, in our own font and table.",
- "file": "1.2.3/tex-suite-1.2.3-windows-x86_64.tar.xz",
- "size": 85802624,
- "sha256": "5375f8dfdf5f186b442f45c2660840a1839028ce55b3f73f80c62d046689c363",
- "signature": "0e80900ddf5200dae8487b7a0caa27e56df450646fb767ca7f082c360e014ff35b8f443b0c56206d0d7bb6f8e64b404d2e33e8d83a581eca818d4d4e232ca709",
- "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.3/TexOne-Setup-1.2.3.msi",
- "setup_size": 109232128
+ "version": "1.3.0",
+ "date": "2026-12-16",
+ "title": "Calm, and all in reach",
+ "notes": "- **Today, first.** The Dashboard now opens with your day: a greeting, the date and the day of your reading plan.\n- **Your daily reading, one tap away.** Today's reading sits in one bright card with a Read button; once read, it says so.\n- **Your reading streak.** Days in a row you have read, with the last fourteen days marked and counted beside it.\n- **All your apps, right below.** The apps and Getting started follow Today on the same page.\n- **One calm search.** The search now sits in the middle of the top bar, the same height as every button beside it.\n- **Ctrl K, from anywhere.** Press Ctrl K on any page to jump straight into the search.\n- **A search box that never cuts a word.** Where the top bar is narrow, the box simply says Search.\n- **A footer on every page.** Your version, what TexOne has saved and whether the Vault is open, with Help, the Trust report and the copyright at the far right.\n- **No more lines from top to bottom.** The rail, the menu and the page now stand apart by their own colours, and the top bar's line runs across the whole window.\n- **A calm way in.** The start and lock screens are a plain, quiet surface with one card on it.\n- **No Internet, No Problem.** Our promise now greets you when you create your library.\n- **Smarter Tainment Insights.** Insights now notices how many days in a row you have played something, and how the last 30 days compare with the 30 before, only from your real plays.",
+ "file": "1.3.0/tex-suite-1.3.0-windows-x86_64.tar.xz",
+ "size": 86013756,
+ "sha256": "6982add4e3351a27b81f1737cb6dcff991959bf0e6ed9376b9c82146f4d6b1eb",
+ "signature": "903d0ab7a3c67a270d225f0c70dc9fe9fbc5b05e3c816785fae989f35a034b6af98062121d111321ae5d00baeb961e5032442070fa887259306236c5d72bb70a",
+ "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.3.0/TexOne-Setup-1.3.0.msi",
+ "setup_size": 109506560
 }

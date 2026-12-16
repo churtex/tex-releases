@@ -16,24 +16,24 @@ without the internet: Media, Books, Pedia, Tools, Edu, Anivo and the Vault
 - Systems: Windows and Linux (Android coming)
 
 <!-- downloads -->
-### Download Tex Suite 1.2.3
+### Download Tex Suite 1.3.0
 
 | System | File | Fingerprint (SHA-256) |
 |---|---|---|
-| Windows 10 / 11 | [TexOne-Setup-1.2.3.msi](https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.2.3/TexOne-Setup-1.2.3.msi) | `29d464749dbc79250cabfee2f453f561683b3e9a875685f01e009770be706c1d` |
-| Ubuntu, Linux Mint, Debian | [tex-suite_1.2.3-1_amd64.deb](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.2.3/tex-suite_1.2.3-1_amd64.deb) | `0703e8c8e833df7a7ee5efdea0a0132d7c63ed9ec017eee250ddd65c28b168ae` |
-| Fedora, AlmaLinux, openSUSE | [tex-suite-1.2.3-1.x86_64.rpm](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.2.3/tex-suite-1.2.3-1.x86_64.rpm) | `c97f75278a1345873bce455ce09e05cebfa6a71ee342a2085a020c9625197d88` |
-| Any Linux | [tex-suite-1.2.3-linux-x86_64.tar.xz](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.2.3/tex-suite-1.2.3-linux-x86_64.tar.xz) | `a525f26e49043908a77474558240e06089030f7a71bac4f6fcf57bc9e228dc1a` |
+| Windows 10 / 11 | [TexOne-Setup-1.3.0.msi](https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.3.0/TexOne-Setup-1.3.0.msi) | `f55d8bc08dc01a64297b0aeac4f32a8ee73f064467e29b9567d91357ddc2e397` |
+| Ubuntu, Linux Mint, Debian | [tex-suite_1.3.0-1_amd64.deb](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.3.0/tex-suite_1.3.0-1_amd64.deb) | `1d31982732dbf0b50df0db9ccd62a2200bf78ea185d5b92a4a76cf9147bef358` |
+| Fedora, AlmaLinux, openSUSE | [tex-suite-1.3.0-1.x86_64.rpm](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.3.0/tex-suite-1.3.0-1.x86_64.rpm) | `dc4f8c92bc2bd6cfe288d94b929658b7cfb1dabe52c513c55f6cf3d0ba1dc6a6` |
+| Any Linux | [tex-suite-1.3.0-linux-x86_64.tar.xz](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.3.0/tex-suite-1.3.0-linux-x86_64.tar.xz) | `652c0ccf93a68158099dc58dff6832457663bde090b94e55ae68dfd214ad81b9` |
 
 **Check your file before you open it**, whether you downloaded it or got it
 from someone on a flash disk; no internet is needed once you have this page:
 
-- Windows: `certutil -hashfile TexOne-Setup-1.2.3.msi SHA256`
-- Linux: `sha256sum tex-suite_1.2.3-1_amd64.deb` (or the file you have)
+- Windows: `certutil -hashfile TexOne-Setup-1.3.0.msi SHA256`
+- Linux: `sha256sum tex-suite_1.3.0-1_amd64.deb` (or the file you have)
 
 The answer must be exactly the fingerprint above. If it differs, the file
 was changed: delete it. Each file also has a `.sig` signature beside it and a
-line in [SHA256SUMS](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.2.3/SHA256SUMS), signed with TexOne's release key
+line in [SHA256SUMS](https://github.com/churtex/tex-releases/raw/main/tex-suite/1.3.0/SHA256SUMS), signed with TexOne's release key
 (its public key: `91bb465c0e903b6b5638682723e511ab7e83171aea40e2a358b424556c5b9e13`).
 Once installed, Tex Suite checks its own signature at every start, and a
 changed copy refuses to create a library. Windows may show "Windows
