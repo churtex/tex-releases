@@ -1,0 +1,10 @@
+{
+ "app": "texone-mobile",
+ "version": "0.4.12",
+ "date": "2026-12-22",
+ "notes": "- Planting stays on after an update or restart.\n- Steady link to the chain: no more \"No link\" or \"Blocks refused\".\n- Earning today counts up live; purple and gold planting colours.\n- Update now, right inside the app.",
+ "file": "0.4.12/texone-0.4.12-arm64.apk",
+ "size": 34046907,
+ "sha256": "e7f9882e3a3cb633dcd014a4259361656a5d0ad3090b1dfff293deb6cef68457",
+ "signature": "f45f12f776f6f7deef4962ab8e915ee0e41a2cce064ea2900284ce129a4244092e9abf6790ebd3e81bc6535cd6b805b9fbeb88f3791cabda5a42047ced249f07"
+}
