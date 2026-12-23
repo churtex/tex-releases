@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.34",
+  "version": "0.4.35",
   "date": "2026-12-23",
-  "notes": "- Try again looks for the newest update first\n- Check for updates stays, also after a failed update",
-  "file": "0.4.34/texone-0.4.34-arm64.apk",
-  "size": 34055099,
-  "sha256": "7b783e6165d256857330eb4b05ee8e08b5839a063a0079d079b7cc87f6a96cba",
-  "signature": "e4959bb9d2aed9747f4db398576b805714e91dd0a03b6d1a9fedd9bb6cba9e49e466ece26c9580bccdcb62c54b9de1e8296a67ddd6dab63ad6697a34e2bc7b0e"
+  "notes": "- Fixed: TexOne closed itself on open after Plant a seed (old chain copy)\n- Old chain planting data cleared; your account stays",
+  "file": "0.4.35/texone-0.4.35-arm64.apk",
+  "size": 34059195,
+  "sha256": "5f2e2570192d817975f7a6d91465c69e46b43b751a544ac55536ef61c31f1135",
+  "signature": "e3665edd8b80babdb2f93d38276824962bc597565f97954bf6aa0aa95969f295bf63e575651e14fedef03e9bf8d01ff2e8783955fe9eb6e8f3d5c68618ae4401"
 }
