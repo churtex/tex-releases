@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.37",
+  "version": "0.4.38",
   "date": "2026-12-23",
-  "notes": "- Your account shows your Texcoin again\n- Next Harvest countdown and Harvests page",
-  "file": "0.4.37/texone-0.4.37-arm64.apk",
-  "size": 34055099,
-  "sha256": "5bf5f1627dec8a646a36e52d2b3a46b072a7a1c2cb4ace514ff99d8eb6914711",
-  "signature": "ddb15144a85951cf0b0b9dcb9b5000cbe309b64b97b2ce9ccaa38bc072a39e3f50c2e552aa37bfac667253662e7ff494c8ae03665200b2ecc37737e0360be70d"
+  "notes": "- Fixed: the app could not reach TexChain after the per-minute earning change\n- Rest bar while planting",
+  "file": "0.4.38/texone-0.4.38-arm64.apk",
+  "size": 34059195,
+  "sha256": "24b54f01f422fc7396b68c3e639c1bfe2c9f116109241dbdb3ac2b531b06cd4d",
+  "signature": "c3aa4a0edcb89756bb516c3cb7931a56a5059eb8743373c9c2e9323a2995c8cedc27b9a908e3717fd8ccf0e6e4338db414ba9ee36c026a1c4e9e149df47bbf0d"
 }
