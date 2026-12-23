@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.38",
+  "version": "0.4.39",
   "date": "2026-12-23",
-  "notes": "- Fixed: the app could not reach TexChain after the per-minute earning change\n- Rest bar while planting",
-  "file": "0.4.38/texone-0.4.38-arm64.apk",
+  "notes": "- Fairer seeding pay: from 01:00 EAT tonight each check pays one minute, only for time really seeded\n- If blocks are refused, TexOne now says to update",
+  "file": "0.4.39/texone-0.4.39-arm64.apk",
   "size": 34059195,
-  "sha256": "24b54f01f422fc7396b68c3e639c1bfe2c9f116109241dbdb3ac2b531b06cd4d",
-  "signature": "c3aa4a0edcb89756bb516c3cb7931a56a5059eb8743373c9c2e9323a2995c8cedc27b9a908e3717fd8ccf0e6e4338db414ba9ee36c026a1c4e9e149df47bbf0d"
+  "sha256": "8a6a34ee68f63545c8d08260817a2919cead22da7a9ba1ea59c7354731b876c7",
+  "signature": "89f04bb71ed91a0cd74933bb69b6007a8a20e412d114f7f68bd401f4715c153ce4809a9504872dd11e980e8c6e62d158edac9cd973124d8af08d406240a6030c"
 }
