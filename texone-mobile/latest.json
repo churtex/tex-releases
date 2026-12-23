@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.31",
+  "version": "0.4.32",
   "date": "2026-12-23",
-  "notes": "- Opens on Home every time\n- No account needed: private pages ask only for your PIN\n- The account only for Texcoin, wallet and paper keys",
-  "file": "0.4.31/texone-0.4.31-arm64.apk",
+  "notes": "- The app never makes an account by itself\n- An account only when you create or import one\n- Words never saved: remove the account without the word check",
+  "file": "0.4.32/texone-0.4.32-arm64.apk",
   "size": 34051003,
-  "sha256": "ba536971eb80b87b9811a8860dc5099adfc125317c940ceeb67bef562f3451fc",
-  "signature": "sAH3jxYwVaurVK5DO1aS57Dbu0s8Thr8khDzFbLeOsiZd5hTh1EaOqbxUftyqJiYvMZdWhG3sYhDURZi1FtfBA=="
+  "sha256": "63dc8540b17b3df56337aec8eba85d7a1312d618f219a1762ed1aeb731fc8566",
+  "signature": "hLmYrRaeZotZklc1aiE9tjkidKr56maXl7RNOqJSNnh1+AWZfCOg5oB9MXJPCLSXzsNJ0DyjMMNfnjMyYK8iAw=="
 }
