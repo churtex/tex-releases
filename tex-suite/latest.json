@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "date": "2026-12-23",
-  "title": "TexOne, on your computer",
-  "notes": "- **TexOne, now on your computer.** Tex Suite becomes TexOne: the same app as on your phone, with Bible, chat, Texai and your Texcoin.\n- **Bring your account.** Sign in with your 24 words or import your wallet; your Tex Suite 1.3 library stays on this computer untouched.\n- **Updates itself.** Like the phone, TexOne checks for signed updates and installs them for you.\n- **Going back.** Tex Suite 1.3 is kept, so an update never leaves you without your old app.",
-  "file": "1.4.0/tex-suite-1.4.0-linux-x86_64.tar.xz",
-  "size": 31821080,
-  "sha256": "f1a21e11bfdd92522fcf8bdf791294d38c82cf938c2db3b2de1f2709c0228092",
-  "signature": "39b3c7365a787ea49a2c3b44d65ab8c256a8f85b28c818df81d406b1e7e9e39b01f5ea71d09881dd39ca5a9eb13b4fd4612a8dc1ea347dc65f237afaf4c4250c"
+  "title": "A full computer window",
+  "notes": "- **Full computer window.** TexOne opens wide, like a computer app, with its own close, minimise and full-size buttons.\n- **No account by surprise.** An account is only kept once you finish setting it up and choose your PIN.\n- **Plant a seed.** With no account open, the seed card asks you to open your account first instead of saying it is seeding.",
+  "file": "1.4.1/tex-suite-1.4.1-linux-x86_64.tar.xz",
+  "size": 31827704,
+  "sha256": "d9347f491b28774d93b331c7c90f60384bb66c102646924689f034097ec82600",
+  "signature": "acad2c5b2f704b574776bf03c86f676ec0b0faab392bd0e81106c5acfe03f86da733bea453412a7dcd33e4248bb6db4985bfd34bccb03dddb3b1f54daaaed903"
 }
