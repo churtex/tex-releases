@@ -1,10 +1,10 @@
 {
  "app": "texone-mobile",
- "version": "0.4.29",
+ "version": "0.4.30",
  "date": "2026-12-23",
- "notes": "- Import: your words' password goes in the same step (no second import)\n- New versions show on the bell and in Notifications\n- After an update, a notice pops up: tap to open",
- "file": "0.4.29/texone-0.4.29-arm64.apk",
- "size": 34055099,
- "sha256": "9101795b5c7b08f63594434508dca28ca1cf4af3981dfe1f1df05eb353a30e97",
- "signature": "ed8d794f405716648c84d06f4bfeaf6685e55e5eea713c3482be8e6c5e314ce2696a8668b34d504b59298872eba8915f4558e231e7c4c432061ddfbd7a2dc50c"
+ "notes": "- Import: type your words, then your password on the next page\n- New account: add a password (typed twice); it can never be changed\n- Compass: settings behind the gear, at the top",
+ "file": "0.4.30/texone-0.4.30-arm64.apk",
+ "size": 34051003,
+ "sha256": "ae1bb081345b861ce63484f6a18e262e3823a9b023dd1989f3864914afbfa3a8",
+ "signature": "04e47e44340935c1f5ab149d44998c773b1e8e081b4bfcbb1db4ddb58a31112ab682ece13de967ab92f212b16225275d63bf1a669d44eca232245348be3c9507"
 }
