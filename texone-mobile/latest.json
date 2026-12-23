@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.32",
+  "version": "0.4.33",
   "date": "2026-12-23",
-  "notes": "- The app never makes an account by itself\n- An account only when you create or import one\n- Words never saved: remove the account without the word check",
-  "file": "0.4.32/texone-0.4.32-arm64.apk",
+  "notes": "- Looks for updates every 15 minutes and when you come back to TexOne\n- Home button in the Churtex logo's navy\n- Updates no longer in the bell; the download sign opens Updates",
+  "file": "0.4.33/texone-0.4.33-arm64.apk",
   "size": 34051003,
-  "sha256": "63dc8540b17b3df56337aec8eba85d7a1312d618f219a1762ed1aeb731fc8566",
-  "signature": "84b998ad169e668b599257356a213db6392274aaf9ea669797b44d3aa252367875f805997c23a0e6807d31724f08b497cec349d03ca330c35f9e333260af2203"
+  "sha256": "b66660b4ccf447701cc45992fbc512ed99864032ae1b4780d746866d61da7bff",
+  "signature": "53ff920f6250467119d9c545d0abcc3e2b6ffdad7e1dca53223af86052b511b619d57f0c3ee5b350ea56325eda458203a48a2820be33d36f3a839c2bb1f83e0e"
 }
