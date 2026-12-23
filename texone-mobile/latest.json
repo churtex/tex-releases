@@ -1,10 +1,10 @@
 {
  "app": "texone-mobile",
- "version": "0.4.28",
+ "version": "0.4.29",
  "date": "2026-12-23",
- "notes": "- Your founder wallet is found on the chain\n- Import: your name first, then the 24 words\n- Remove account asks for 4 of your words",
- "file": "0.4.28/texone-0.4.28-arm64.apk",
- "size": 34051003,
- "sha256": "726f6d3db2a048d85cd3e719861e74c4e9a3ee46c7e182bd3064f70172561707",
- "signature": "607bd111eb9ab91f2af1d9d0bdfce092104fac53835964af96aa5d0c86d9118ae3a2c14977ffe0d1e790dba01bb608d23d07af07e3545ad8e69942925db0cf0e"
+ "notes": "- Import: your words' password goes in the same step (no second import)\n- New versions show on the bell and in Notifications\n- After an update, a notice pops up: tap to open",
+ "file": "0.4.29/texone-0.4.29-arm64.apk",
+ "size": 34055099,
+ "sha256": "9101795b5c7b08f63594434508dca28ca1cf4af3981dfe1f1df05eb353a30e97",
+ "signature": "ed8d794f405716648c84d06f4bfeaf6685e55e5eea713c3482be8e6c5e314ce2696a8668b34d504b59298872eba8915f4558e231e7c4c432061ddfbd7a2dc50c"
 }
