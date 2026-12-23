@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.33",
+  "version": "0.4.34",
   "date": "2026-12-23",
-  "notes": "- Looks for updates every 15 minutes and when you come back to TexOne\n- Home button in the Churtex logo's navy\n- Updates no longer in the bell; the download sign opens Updates",
-  "file": "0.4.33/texone-0.4.33-arm64.apk",
-  "size": 34051003,
-  "sha256": "b66660b4ccf447701cc45992fbc512ed99864032ae1b4780d746866d61da7bff",
-  "signature": "53ff920f6250467119d9c545d0abcc3e2b6ffdad7e1dca53223af86052b511b619d57f0c3ee5b350ea56325eda458203a48a2820be33d36f3a839c2bb1f83e0e"
+  "notes": "- Try again looks for the newest update first\n- Check for updates stays, also after a failed update",
+  "file": "0.4.34/texone-0.4.34-arm64.apk",
+  "size": 34055099,
+  "sha256": "7b783e6165d256857330eb4b05ee8e08b5839a063a0079d079b7cc87f6a96cba",
+  "signature": "e4959bb9d2aed9747f4db398576b805714e91dd0a03b6d1a9fedd9bb6cba9e49e466ece26c9580bccdcb62c54b9de1e8296a67ddd6dab63ad6697a34e2bc7b0e"
 }
