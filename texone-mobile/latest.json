@@ -1,10 +1,10 @@
 {
  "app": "texone-mobile",
- "version": "0.4.27",
+ "version": "0.4.28",
  "date": "2026-12-23",
- "notes": "- Import your paper wallet: words + password\n- Updates page in Settings & Security; the update notice opens it\n- See what's new before updating, check for updates any time\n- TexOne reopens by itself after an update\n- Wording fixes",
- "file": "0.4.27/texone-0.4.27-arm64.apk",
- "size": 34046907,
- "sha256": "618252eec2e11c776b2a75383c89a38c0fac8ec6d3b67ccfa23c0ea77e59af46",
- "signature": "7c43dfc21b7cc82cb048fc770e6e0245362130209901ca096c4d24c7284deeb123bb655ea6d20604f46ca3c7c6658d7a3e986d7a2d4074b8ec5583885d15df09"
+ "notes": "- Your founder wallet is found on the chain\n- Import: your name first, then the 24 words\n- Remove account asks for 4 of your words",
+ "file": "0.4.28/texone-0.4.28-arm64.apk",
+ "size": 34051003,
+ "sha256": "726f6d3db2a048d85cd3e719861e74c4e9a3ee46c7e182bd3064f70172561707",
+ "signature": "607bd111eb9ab91f2af1d9d0bdfce092104fac53835964af96aa5d0c86d9118ae3a2c14977ffe0d1e790dba01bb608d23d07af07e3545ad8e69942925db0cf0e"
 }
