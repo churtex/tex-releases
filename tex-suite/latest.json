@@ -1,11 +1,11 @@
 {
- "app": "tex-suite",
- "version": "1.3.0",
- "date": "2026-12-16",
- "title": "Calm, and all in reach",
- "notes": "- **Today, first.** The Dashboard now opens with your day: a greeting, the date and the day of your reading plan.\n- **Your daily reading, one tap away.** Today's reading sits in one bright card with a Read button; once read, it says so.\n- **Your reading streak.** Days in a row you have read, with the last fourteen days marked and counted beside it.\n- **All your apps, right below.** The apps and Getting started follow Today on the same page.\n- **One calm search.** The search now sits in the middle of the top bar, the same height as every button beside it.\n- **Ctrl K, from anywhere.** Press Ctrl K on any page to jump straight into the search.\n- **A search box that never cuts a word.** Where the top bar is narrow, the box simply says Search.\n- **A footer on every page.** Your version, what TexOne has saved and whether the Vault is open, with Help, the Trust report and the copyright at the far right.\n- **No more lines from top to bottom.** The rail, the menu and the page now stand apart by their own colours, and the top bar's line runs across the whole window.\n- **A calm way in.** The start and lock screens are a plain, quiet surface with one card on it.\n- **No Internet, No Problem.** Our promise now greets you when you create your library.\n- **Smarter Tainment Insights.** Insights now notices how many days in a row you have played something, and how the last 30 days compare with the 30 before, only from your real plays.",
- "file": "1.3.0/tex-suite-1.3.0-linux-x86_64.tar.xz",
- "size": 87640972,
- "sha256": "652c0ccf93a68158099dc58dff6832457663bde090b94e55ae68dfd214ad81b9",
- "signature": "d5ad325946b1d621bfb308b83200b3657f054d7e3e7f2ece5d06ffbf38b645b4afdd665d1cfdb3ad1cb17d384dceb0b7d9eb99c275a12d4c950229d6ceead904"
+  "app": "tex-suite",
+  "version": "1.4.0",
+  "date": "2026-12-23",
+  "title": "TexOne, on your computer",
+  "notes": "- **TexOne, now on your computer.** Tex Suite becomes TexOne: the same app as on your phone, with Bible, chat, Texai and your Texcoin.\n- **Bring your account.** Sign in with your 24 words or import your wallet; your Tex Suite 1.3 library stays on this computer untouched.\n- **Updates itself.** Like the phone, TexOne checks for signed updates and installs them for you.\n- **Going back.** Tex Suite 1.3 is kept, so an update never leaves you without your old app.",
+  "file": "1.4.0/tex-suite-1.4.0-linux-x86_64.tar.xz",
+  "size": 31821080,
+  "sha256": "f1a21e11bfdd92522fcf8bdf791294d38c82cf938c2db3b2de1f2709c0228092",
+  "signature": "39b3c7365a787ea49a2c3b44d65ab8c256a8f85b28c818df81d406b1e7e9e39b01f5ea71d09881dd39ca5a9eb13b4fd4612a8dc1ea347dc65f237afaf4c4250c"
 }
