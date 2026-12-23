@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.35",
+  "version": "0.4.37",
   "date": "2026-12-23",
-  "notes": "- Fixed: TexOne closed itself on open after Plant a seed (old chain copy)\n- Old chain planting data cleared; your account stays",
-  "file": "0.4.35/texone-0.4.35-arm64.apk",
-  "size": 34059195,
-  "sha256": "5f2e2570192d817975f7a6d91465c69e46b43b751a544ac55536ef61c31f1135",
-  "signature": "e3665edd8b80babdb2f93d38276824962bc597565f97954bf6aa0aa95969f295bf63e575651e14fedef03e9bf8d01ff2e8783955fe9eb6e8f3d5c68618ae4401"
+  "notes": "- Your account shows your Texcoin again\n- Next Harvest countdown and Harvests page",
+  "file": "0.4.37/texone-0.4.37-arm64.apk",
+  "size": 34055099,
+  "sha256": "5bf5f1627dec8a646a36e52d2b3a46b072a7a1c2cb4ace514ff99d8eb6914711",
+  "signature": "ddb15144a85951cf0b0b9dcb9b5000cbe309b64b97b2ce9ccaa38bc072a39e3f50c2e552aa37bfac667253662e7ff494c8ae03665200b2ecc37737e0360be70d"
 }
