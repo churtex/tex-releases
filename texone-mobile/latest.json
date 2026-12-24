@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.9",
+  "version": "1.4.10",
   "date": "2026-12-24",
-  "notes": "- Home: the seeding box opens with its details showing; Hide details folds them",
-  "file": "1.4.9/texone-1.4.9-arm64.apk",
+  "notes": "- Home on PC: Your days sits under the daily reading and the four app buttons, and fills the full width",
+  "file": "1.4.10/texone-1.4.10-arm64.apk",
   "size": 34194363,
-  "sha256": "19f420201a77f521ccffb25713e394fbb1064e1d8dc2b1e5d46ee9801bf72ec4",
-  "signature": "67d8b89f6ac29e7d46e0c697bc01026190dcd4be8471aea4c56b2fb770c1d7c3ae63461622476ee0d3a9b3d9466079dfca3f09f3db7012348a0cfd841cb7bf0e"
+  "sha256": "ea5ffbecd58cb91b1ba22eb9c77d920f613c135f95a1ca35f664bb014b1e91c6",
+  "signature": "535a787665fbffc16c425f4a89fca4faa11de91b6102b2dbe6288273b875ee241c28900a92eafab873b5719fda0aa25c33e5eb15ad5b3ddbd7dd3962a116f10c"
 }
