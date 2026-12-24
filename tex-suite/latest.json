@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "date": "2026-12-24",
-  "title": "TexOne 1.4.4",
-  "notes": "- Accounts with no password, or an old short one, open again\n- Ultra Seeding removed; every seed uses 10%",
-  "file": "1.4.4/tex-suite-1.4.4-linux-x86_64.tar.xz",
-  "size": 31908704,
-  "sha256": "b93b50ec7a8c22a08bf9e32ec9577522ce35296c15b0f8ce0e6d8f8a450cd434",
-  "signature": "dd6efe5cacb6dada4a2e8b6be445acd94474056b835d31554d7be9d6d6881d23607d976b51e54b325fb18822fd9d3e001cc3c931d5eb0cf08955c6b8fec7710b"
+  "title": "TexOne 1.4.5",
+  "notes": "- Seeding always keeps going in the background\n- Texai signs you in again by itself\n- Texai: your friendly AI assistant",
+  "file": "1.4.5/tex-suite-1.4.5-linux-x86_64.tar.xz",
+  "size": 31907416,
+  "sha256": "4161c50b3a99a3d27a400875b77d7d69fe5f4c01410aa96fdd90d796d4180631",
+  "signature": "c8c1d94a59d58fc89f0e5f7ccb670f691f84a94cc23b07bd2ffcf01dac31084346ff1da5b49d2b643902f4eb6d4129122fa7ba4d8a4ce8ac58e76657b407b205"
 }
