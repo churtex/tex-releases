@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.39",
-  "date": "2026-12-23",
-  "notes": "- Fairer seeding pay: from 01:00 EAT tonight each check pays one minute, only for time really seeded\n- If blocks are refused, TexOne now says to update",
-  "file": "0.4.39/texone-0.4.39-arm64.apk",
-  "size": 34059195,
-  "sha256": "8a6a34ee68f63545c8d08260817a2919cead22da7a9ba1ea59c7354731b876c7",
-  "signature": "89f04bb71ed91a0cd74933bb69b6007a8a20e412d114f7f68bd401f4715c153ce4809a9504872dd11e980e8c6e62d158edac9cd973124d8af08d406240a6030c"
+  "version": "0.4.40",
+  "date": "2026-12-24",
+  "notes": "- Background Seeding switch: keep seeding 24/7, or only while the app is open\n- One fair share for every device: up to 10% of its power\n- PC link code screen (phone scanning comes next)\n- Harvest wording everywhere: Harvested, harvested every hour\n- Texai: Login / Sign up when signed out\n- A PIN on first run, with a fingerprint offer\n- Light or dark theme is remembered",
+  "file": "0.4.40/texone-0.4.40-arm64.apk",
+  "size": 34051003,
+  "sha256": "3974ba5af1bc829ba6d4f1f57202a7ac9e0ad2f6fa1a1a338642eb6ab3e9c6af",
+  "signature": "eaa9ef2bab815c5b869bc56cb02878cedcf5a7123829e693054fb74a209a18e9419a7445c3924ec9de2e32675f6e939eab32d342f309065a4d4dba9742176001"
 }
