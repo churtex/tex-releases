@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "date": "2026-12-24",
-  "title": "TexOne 1.4.5",
-  "notes": "- Seeding always keeps going in the background\n- Texai signs you in again by itself\n- Texai: your friendly AI assistant",
-  "file": "1.4.5/tex-suite-1.4.5-linux-x86_64.tar.xz",
-  "size": 31907416,
-  "sha256": "4161c50b3a99a3d27a400875b77d7d69fe5f4c01410aa96fdd90d796d4180631",
-  "signature": "c8c1d94a59d58fc89f0e5f7ccb670f691f84a94cc23b07bd2ffcf01dac31084346ff1da5b49d2b643902f4eb6d4129122fa7ba4d8a4ce8ac58e76657b407b205"
+  "title": "Hand cursor and Lock",
+  "notes": "- PC: the hand shows over buttons and links\n- Lock now in the avatar menu locks the app",
+  "file": "1.4.6/tex-suite-1.4.6-linux-x86_64.tar.xz",
+  "size": 31911224,
+  "sha256": "052fa2a2e29d699168e18795240cd66321408d7e342bae339c96622cd1f3238d",
+  "signature": "3c9351159ea6394c9ab390862e4605d40c3b1b478b09f20bbfa708cdbade026edaf7f50b280704ed9239769c5557b948cd82e96351ad40483a23a67858b90408"
 }
