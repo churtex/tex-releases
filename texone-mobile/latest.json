@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.41",
+  "version": "1.4.2",
   "date": "2026-12-24",
-  "notes": "- Switching dark/light no longer restarts the app\n- Bar icons follow dark mode\n- Tools starts with Settings & Support\n- Link a device with an 8-digit code\n- Back button works in videos\n- Times show the date and your local time",
-  "file": "0.4.41/texone-0.4.41-arm64.apk",
-  "size": 34079675,
-  "sha256": "9cb2708b80184d2d65f4ebcda62fc2304cd7803ea38ac792464066a7025a4622",
-  "signature": "2b03efb57d558fb74d74473de80596325f1746ae68a76f1feae7d2e4575abe896cddf0d4ed7d8ddd9af02f22f9d1bfa682e34e68e98ff18c18d8717da5065c06"
+  "notes": "- **Password is a must.** Adding an account from TexChain or from a paper wallet now asks for its password, with a Show button, and will not go on without it.\n- **PIN from the keyboard.** On a computer you can type your PIN with the number keys.\n- **Chip check on computers.** TexOne on a PC now asks the computer's security chip (TPM), so a computer joining for the first time can be placed by its chip instead of in Mustard.\n- **One number for phone and PC.** Phone and computer now get the same update with the same version number, from 1.4.2.\n- **Link a device is hidden** for now while linking is worked on.\n- **Ultra Seeding on the PC.** A computer can seed with up to 20%, at once. Phones keep Background Seeding (10%, 24/7).",
+  "file": "1.4.2/texone-1.4.2-arm64.apk",
+  "size": 34190267,
+  "sha256": "87582bde6d41122d59b49d88065210e2863a51e82557aa13203e157ef9298292",
+  "signature": "fa903f133f313ee77756a3920f355e734d0fd55cbbcc56cec3621e08e168a91a40ed26ee5a6bb484fc9cb2a0498d7c1296bc7849ff8d1ac25ace41d1d8d05206"
 }
