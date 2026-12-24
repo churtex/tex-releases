@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.1",
-  "date": "2026-12-23",
-  "title": "A full computer window",
-  "notes": "- **Full computer window.** TexOne opens wide, like a computer app, with its own close, minimise and full-size buttons.\n- **No account by surprise.** An account is only kept once you finish setting it up and choose your PIN.\n- **Plant a seed.** With no account open, the seed card asks you to open your account first instead of saying it is seeding.",
-  "file": "1.4.1/tex-suite-1.4.1-linux-x86_64.tar.xz",
-  "size": 31827704,
-  "sha256": "d9347f491b28774d93b331c7c90f60384bb66c102646924689f034097ec82600",
-  "signature": "acad2c5b2f704b574776bf03c86f676ec0b0faab392bd0e81106c5acfe03f86da733bea453412a7dcd33e4248bb6db4985bfd34bccb03dddb3b1f54daaaed903"
+  "version": "1.4.4",
+  "date": "2026-12-24",
+  "title": "TexOne 1.4.4",
+  "notes": "- Accounts with no password, or an old short one, open again\n- Ultra Seeding removed; every seed uses 10%",
+  "file": "1.4.4/tex-suite-1.4.4-linux-x86_64.tar.xz",
+  "size": 31908704,
+  "sha256": "b93b50ec7a8c22a08bf9e32ec9577522ce35296c15b0f8ce0e6d8f8a450cd434",
+  "signature": "dd6efe5cacb6dada4a2e8b6be445acd94474056b835d31554d7be9d6d6881d23607d976b51e54b325fb18822fd9d3e001cc3c931d5eb0cf08955c6b8fec7710b"
 }
