@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.6",
+  "version": "1.4.8",
   "date": "2026-12-24",
-  "title": "Hand cursor and Lock",
-  "notes": "- PC: the hand shows over buttons and links\n- Lock now in the avatar menu locks the app",
-  "file": "1.4.6/tex-suite-1.4.6-linux-x86_64.tar.xz",
-  "size": 31911224,
-  "sha256": "052fa2a2e29d699168e18795240cd66321408d7e342bae339c96622cd1f3238d",
-  "signature": "3c9351159ea6394c9ab390862e4605d40c3b1b478b09f20bbfa708cdbade026edaf7f50b280704ed9239769c5557b948cd82e96351ad40483a23a67858b90408"
+  "title": "TexOne 1.4.8",
+  "notes": "- New Home: today's reading, quick tiles, your days, continue reading, plant a seed\n- Wide screens: Home uses the full width, title bar lines up\n- Texai and chat: a tap on the typing bar puts the cursor in it again\n- PC: no hand over the window bar",
+  "file": "1.4.8/tex-suite-1.4.8-linux-x86_64.tar.xz",
+  "size": 31916388,
+  "sha256": "032723f2f032be80521042ddb842fa0811cd70f324fba318737067b42c4f9553",
+  "signature": "8aa82cb11fc148fb3ce61d3963bcdd4e57a54174ca278d71770a4ece64af2b52e824b25f7321fe9ecdd26dd301ced08d3ef48f95c7ea66221aa66f92ccd5fc02"
 }
