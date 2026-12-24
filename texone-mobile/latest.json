@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "date": "2026-12-24",
-  "notes": "- Accounts with no password, or an old short one, open again\n- Ultra Seeding removed; every seed uses 10%",
-  "file": "1.4.4/texone-1.4.4-arm64.apk",
+  "notes": "- Seeding always keeps going in the background\n- Texai signs you in again by itself\n- Texai: your friendly AI assistant",
+  "file": "1.4.5/texone-1.4.5-arm64.apk",
   "size": 34182075,
-  "sha256": "b77d7d02684bfda38cea9429bb14bef72eaa96e2cdf683b11d24e8bd527f2aea",
-  "signature": "6a684ad3a3342ad23bb985b1f4dd874d4a5dd6f75d85f9eb535ac8b8bbfc3ed650f5a9f9a60e0ed4e83545ce2a798032d563cb8b5da328f9ebdcfd12cca4d402"
+  "sha256": "876416fb45de966482591cb89bacd588db37fcac893366be19a33eea96bad184",
+  "signature": "2655721bbc0345f27950c0e17c06ef02b6ffe2a048f9d3a27bdde5fff23e4e1c0fd46f726ff22128914a09a99eab39cffd4d8a915c29e850e978d1855f73d005"
 }
