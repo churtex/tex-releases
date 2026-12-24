@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.9",
+  "version": "1.4.10",
   "date": "2026-12-24",
-  "title": "TexOne 1.4.9",
-  "notes": "- Home: the seeding box opens with its details showing; Hide details folds them",
-  "file": "1.4.9/tex-suite-1.4.9-linux-x86_64.tar.xz",
-  "size": 31914764,
-  "sha256": "61cd41e4ecdf594dc6efccf4335a12f17a2af79bb79d534d2a0364b3bd3237fc",
-  "signature": "522a6fe34694ac4fa25e158adac03f5863155d0f465c839bb6303f2eb88e76206ab9d0409a1c85d1580eb09a262b2083c9f902ecc3bd6c7a706f65f696b8c10e"
+  "title": "TexOne 1.4.10",
+  "notes": "- Home on PC: Your days sits under the daily reading and the four app buttons, and fills the full width",
+  "file": "1.4.10/tex-suite-1.4.10-linux-x86_64.tar.xz",
+  "size": 31915220,
+  "sha256": "450d6c0ab16010558f31cb9da6f9c4e61191d02bd86b6f623a2143a2eb083d2c",
+  "signature": "5683b0f5da154d6f09c1b18c2a6213263005532d732a4a465aa7f62705a74eaf8024d5595b1567bc5f2bd1754e581a3be561fcc3dcd1c1e4d7e75f50c566bf07"
 }
