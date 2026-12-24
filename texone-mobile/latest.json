@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "date": "2026-12-24",
-  "notes": "- Seeding always keeps going in the background\n- Texai signs you in again by itself\n- Texai: your friendly AI assistant",
-  "file": "1.4.5/texone-1.4.5-arm64.apk",
-  "size": 34182075,
-  "sha256": "876416fb45de966482591cb89bacd588db37fcac893366be19a33eea96bad184",
-  "signature": "2655721bbc0345f27950c0e17c06ef02b6ffe2a048f9d3a27bdde5fff23e4e1c0fd46f726ff22128914a09a99eab39cffd4d8a915c29e850e978d1855f73d005"
+  "notes": "- PC: the hand shows over buttons and links\n- Lock now in the avatar menu locks the app",
+  "file": "1.4.6/texone-1.4.6-arm64.apk",
+  "size": 34186171,
+  "sha256": "3eefe858c53d07dcfb2671f95ad59d6d4ca5986bcb9b6ece6d93ccd39073c59f",
+  "signature": "f9df01c769b6fe6123c31c611f799b08b35316f5aac57c078fd269ae5d491d45f9b43e12cbbbde14a18934eaffb0473ff8693ac9dcbb70ea5907c2e100abf10e"
 }
