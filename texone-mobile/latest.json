@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "0.4.40",
+  "version": "0.4.41",
   "date": "2026-12-24",
-  "notes": "- Background Seeding switch: keep seeding 24/7, or only while the app is open\n- One fair share for every device: up to 10% of its power\n- PC link code screen (phone scanning comes next)\n- Harvest wording everywhere: Harvested, harvested every hour\n- Texai: Login / Sign up when signed out\n- A PIN on first run, with a fingerprint offer\n- Light or dark theme is remembered",
-  "file": "0.4.40/texone-0.4.40-arm64.apk",
-  "size": 34051003,
-  "sha256": "3974ba5af1bc829ba6d4f1f57202a7ac9e0ad2f6fa1a1a338642eb6ab3e9c6af",
-  "signature": "eaa9ef2bab815c5b869bc56cb02878cedcf5a7123829e693054fb74a209a18e9419a7445c3924ec9de2e32675f6e939eab32d342f309065a4d4dba9742176001"
+  "notes": "- Switching dark/light no longer restarts the app\n- Bar icons follow dark mode\n- Tools starts with Settings & Support\n- Link a device with an 8-digit code\n- Back button works in videos\n- Times show the date and your local time",
+  "file": "0.4.41/texone-0.4.41-arm64.apk",
+  "size": 34079675,
+  "sha256": "9cb2708b80184d2d65f4ebcda62fc2304cd7803ea38ac792464066a7025a4622",
+  "signature": "2b03efb57d558fb74d74473de80596325f1746ae68a76f1feae7d2e4575abe896cddf0d4ed7d8ddd9af02f22f9d1bfa682e34e68e98ff18c18d8717da5065c06"
 }
