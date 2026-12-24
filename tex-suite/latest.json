@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.11",
+  "version": "1.4.12",
   "date": "2026-12-24",
-  "title": "TexOne 1.4.11",
-  "notes": "- New in Tools: Touch Typing, 54 levels in nine stages, with speed and accuracy goals\n- PC side menu: icon on the left, name beside it; the open page is marked\n- Top bar line stays sharp while pages scroll\n- Scroll bar now shows on every long page, not only Home\n- Chat and Texai top bars have their own shade, set apart from the chat\n- PC chat: list on the left, chat fills the rest, no white strip under the bar\n- Top bar buttons sit at the right end on PC\n- \"TexOne\" and \"Signed by Churtex\" centred in the bottom strip",
-  "file": "1.4.11/tex-suite-1.4.11-linux-x86_64.tar.xz",
-  "size": 31979204,
-  "sha256": "7ff55bec7f19c10a8637201818acb20cc065a7329bfc5fc03f6c2e8d1ab979fb",
-  "signature": "5c39c1cd024ce1264c13bde9943e82e1f2a37bac1aa6b2a7db2916358fd02cddc70014062945e131413f5331a6f59469f24ec28dd098a8977564af34b85afe03"
+  "title": "TexOne 1.4.12",
+  "notes": "- Tab bar on every device\n- Chat: filters and a plus menu\n- Avatar menu opens under the avatar; no balance or TexID in it\n- My Account asks for your PIN\n- Address codes drop down\n- Sign out has its own icon\n- Upright tablet stays upright\n- Updates are checked every quarter hour\n- PC window resizes from its edges\n- Seeding rewards now say harvest",
+  "file": "1.4.12/tex-suite-1.4.12-linux-x86_64.tar.xz",
+  "size": 31989672,
+  "sha256": "bb6230032c5f370d4a336d410c71cac16770b75523c00a1a1d153bd890ed68e7",
+  "signature": "533ae82260d1b32d8a4bc6b8484e9284dd6af778c2082485617aa3a0353dbb8c8cdf4218baf8457be43960d8530b7872616c142f35d96f31df3447bccb1e7107"
 }

@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.11",
+  "version": "1.4.12",
   "date": "2026-12-24",
-  "notes": "- New in Tools: Touch Typing, 54 levels in nine stages, with speed and accuracy goals\n- PC side menu: icon on the left, name beside it; the open page is marked\n- Top bar line stays sharp while pages scroll\n- Scroll bar now shows on every long page, not only Home\n- Chat and Texai top bars have their own shade, set apart from the chat\n- PC chat: list on the left, chat fills the rest, no white strip under the bar\n- Top bar buttons sit at the right end on PC\n- \"TexOne\" and \"Signed by Churtex\" centred in the bottom strip",
-  "file": "1.4.11/texone-1.4.11-arm64.apk",
+  "notes": "- Tab bar on every device\n- Chat: filters and a plus menu\n- Avatar menu opens under the avatar; no balance or TexID in it\n- My Account asks for your PIN\n- Address codes drop down\n- Sign out has its own icon\n- Upright tablet stays upright\n- Updates are checked every quarter hour\n- PC window resizes from its edges\n- Seeding rewards now say harvest",
+  "file": "1.4.12/texone-1.4.12-arm64.apk",
   "size": 34268091,
-  "sha256": "5b05affc0f03789bdb4576b0bc234f69a7c1db1f318e080d2b361c1d6499d8ef",
-  "signature": "e75477cb45c178db349328c674cb1fa62bd3f7db5b1213b2fd2efbdb04ba9ebd9eb358e945b19600f29565e21448b756c492df73b2d92457218b9c62103dbd06"
+  "sha256": "342fd3d43bcdb3e15f07c044cd631b8592ecf457685b26856b9269e953c1c736",
+  "signature": "24a3c4734efe30584d70c71bdf0e1f6ad3b8723d702ab21947322bd8f1d3e3000e4f93578574a1e479fef2d614caa9aa3e1a060284fb3166dc2bd3514fb4cf00"
 }
