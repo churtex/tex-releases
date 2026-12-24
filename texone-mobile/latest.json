@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.6",
+  "version": "1.4.8",
   "date": "2026-12-24",
-  "notes": "- PC: the hand shows over buttons and links\n- Lock now in the avatar menu locks the app",
-  "file": "1.4.6/texone-1.4.6-arm64.apk",
-  "size": 34186171,
-  "sha256": "3eefe858c53d07dcfb2671f95ad59d6d4ca5986bcb9b6ece6d93ccd39073c59f",
-  "signature": "f9df01c769b6fe6123c31c611f799b08b35316f5aac57c078fd269ae5d491d45f9b43e12cbbbde14a18934eaffb0473ff8693ac9dcbb70ea5907c2e100abf10e"
+  "notes": "- New Home: today's reading, quick tiles, your days, continue reading, plant a seed\n- Wide screens: Home uses the full width, title bar lines up\n- Texai and chat: a tap on the typing bar puts the cursor in it again\n- PC: no hand over the window bar",
+  "file": "1.4.8/texone-1.4.8-arm64.apk",
+  "size": 34194363,
+  "sha256": "933baef01123898cbdbb66d165da2211d2a9f3805d0e7c042f7bc836a8588bb7",
+  "signature": "8c9c05c337aea3ecd581abeacc01c76c22499ea9c09c2c8c1851aa35635666413b358db087c2bc39f1049898734b48ad40840e4b42d97bb3293d15691d106a00"
 }
