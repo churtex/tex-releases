@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.2",
+  "version": "1.4.4",
   "date": "2026-12-24",
-  "notes": "- **Password is a must.** Adding an account from TexChain or from a paper wallet now asks for its password, with a Show button, and will not go on without it.\n- **PIN from the keyboard.** On a computer you can type your PIN with the number keys.\n- **Chip check on computers.** TexOne on a PC now asks the computer's security chip (TPM), so a computer joining for the first time can be placed by its chip instead of in Mustard.\n- **One number for phone and PC.** Phone and computer now get the same update with the same version number, from 1.4.2.\n- **Link a device is hidden** for now while linking is worked on.\n- **Ultra Seeding on the PC.** A computer can seed with up to 20%, at once. Phones keep Background Seeding (10%, 24/7).",
-  "file": "1.4.2/texone-1.4.2-arm64.apk",
-  "size": 34190267,
-  "sha256": "87582bde6d41122d59b49d88065210e2863a51e82557aa13203e157ef9298292",
-  "signature": "fa903f133f313ee77756a3920f355e734d0fd55cbbcc56cec3621e08e168a91a40ed26ee5a6bb484fc9cb2a0498d7c1296bc7849ff8d1ac25ace41d1d8d05206"
+  "notes": "- Accounts with no password, or an old short one, open again\n- Ultra Seeding removed; every seed uses 10%",
+  "file": "1.4.4/texone-1.4.4-arm64.apk",
+  "size": 34182075,
+  "sha256": "b77d7d02684bfda38cea9429bb14bef72eaa96e2cdf683b11d24e8bd527f2aea",
+  "signature": "6a684ad3a3342ad23bb985b1f4dd874d4a5dd6f75d85f9eb535ac8b8bbfc3ed650f5a9f9a60e0ed4e83545ce2a798032d563cb8b5da328f9ebdcfd12cca4d402"
 }
