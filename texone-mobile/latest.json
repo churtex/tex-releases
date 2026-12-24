@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.10",
+  "version": "1.4.11",
   "date": "2026-12-24",
-  "notes": "- Home on PC: Your days sits under the daily reading and the four app buttons, and fills the full width",
-  "file": "1.4.10/texone-1.4.10-arm64.apk",
-  "size": 34194363,
-  "sha256": "ea5ffbecd58cb91b1ba22eb9c77d920f613c135f95a1ca35f664bb014b1e91c6",
-  "signature": "535a787665fbffc16c425f4a89fca4faa11de91b6102b2dbe6288273b875ee241c28900a92eafab873b5719fda0aa25c33e5eb15ad5b3ddbd7dd3962a116f10c"
+  "notes": "- New in Tools: Touch Typing, 54 levels in nine stages, with speed and accuracy goals\n- PC side menu: icon on the left, name beside it; the open page is marked\n- Top bar line stays sharp while pages scroll\n- Scroll bar now shows on every long page, not only Home\n- Chat and Texai top bars have their own shade, set apart from the chat\n- PC chat: list on the left, chat fills the rest, no white strip under the bar\n- Top bar buttons sit at the right end on PC\n- \"TexOne\" and \"Signed by Churtex\" centred in the bottom strip",
+  "file": "1.4.11/texone-1.4.11-arm64.apk",
+  "size": 34268091,
+  "sha256": "5b05affc0f03789bdb4576b0bc234f69a7c1db1f318e080d2b361c1d6499d8ef",
+  "signature": "e75477cb45c178db349328c674cb1fa62bd3f7db5b1213b2fd2efbdb04ba9ebd9eb358e945b19600f29565e21448b756c492df73b2d92457218b9c62103dbd06"
 }
