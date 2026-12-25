@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.13",
+  "version": "1.4.14",
   "date": "2026-12-25",
-  "title": "Texai savings",
-  "notes": "- Messages wait in line while Texai answers\n- See what Texai saved you",
-  "file": "1.4.13/tex-suite-1.4.13-linux-x86_64.tar.xz",
-  "size": 31986376,
-  "sha256": "e4b8433811a2f85a028aa3e8ef37ed774b901080b3100559fdc435321efbbc42",
-  "signature": "5ca4c173256a5a42d19d404fca5401e3e31fe9489998d33ee86fa6bc80dfc6d9afc6ba460edc654f69cdac4f8b3ec0b5efeec107d657010082a7e9efa91b5703"
+  "title": "TexOne 1.4.14",
+  "notes": "- Computers say why they seed in the Mustard pool\n- More security chips proven, also by their maker online",
+  "file": "1.4.14/tex-suite-1.4.14-linux-x86_64.tar.xz",
+  "size": 32134816,
+  "sha256": "84de1198b385ec7c53b39c681a24fbb4f3c507b130f1bb831cf905ed5202dfea",
+  "signature": "18e61960c810194dc156406ba9830626719fd7689e5f447df23fe951e6a50b6269fc7d1118f1222f47ec9430344034f5089607b022ea080979bd395de4734f09"
 }

@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.13",
+  "version": "1.4.14",
   "date": "2026-12-25",
-  "notes": "- Messages wait in line while Texai answers\n- See what Texai saved you",
-  "file": "1.4.13/texone-1.4.13-arm64.apk",
-  "size": 34284475,
-  "sha256": "e5f61060e2c82a1d5fdd1872114785a825b4b577a6614b53777c46dee7f0b238",
-  "signature": "358b27050b1a81992680886c5e8ac1b9cd16316648bc3ea4477c261e7e0849d4044c44783ef031a6b6b8e1a86beff6a62261555ec8c77c4cc3eb38eee2b2b30f"
+  "notes": "- Computers say why they seed in the Mustard pool\n- More security chips proven, also by their maker online",
+  "file": "1.4.14/texone-1.4.14-arm64.apk",
+  "size": 34288571,
+  "sha256": "585d0205ea4cc65dfd5140af64965984376af0d8fd55a34825d02c9665b5a46c",
+  "signature": "cbd70eddbff19ca1396004cc77606085ec8b6108923780f952d1fb0d5950b28b107177638a6c08205a5814a58f07d1e6474fc53f34470aae852f26a6ee033402"
 }
