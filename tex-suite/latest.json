@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.15",
+  "version": "1.4.17",
   "date": "2026-12-25",
-  "title": "Texai free, send inside the bar",
-  "notes": "- Texai is free for now: no buying, a daily free share that comes back each midnight\n- No more message counts\n- The send button sits inside the bar, beside the model chip, pointing straight right",
-  "file": "1.4.15/tex-suite-1.4.15-linux-x86_64.tar.xz",
-  "size": 32138236,
-  "sha256": "c645ab79446e3d9de9dc54b71659aae028ec524e0c9360d60f9fbb2ded1070ce",
-  "signature": "7018013cf5be8fc3d6a904dba48b9a00722a960d4fa7742a3736bf3336ca0410b16c87a1a5629e40104630fd20a07ae4361039287cd3316a1207516fe371d808"
+  "title": "Texai shows what each chat saved",
+  "notes": "- Texai: each answer shows what the chat saved so far, at the real cost\n- Texai: more space between the answer and the saved line\n- Texai: the send button is round again, arrow centred",
+  "file": "1.4.17/tex-suite-1.4.17-linux-x86_64.tar.xz",
+  "size": 32133224,
+  "sha256": "310a2eca151b92a9ab74c6599f426aeef8da4817b5199f311b917ed2be7d2e07",
+  "signature": "6801ce6d35907e943d27084fcc84838812ba934b3df24029ad899a1a85a0a9a264f8827cc3611e278fa2f06eaf90d8ac6d8071d1ef8dee84f475802b9ea63c0c"
 }

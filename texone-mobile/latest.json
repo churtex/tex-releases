@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.15",
+  "version": "1.4.17",
   "date": "2026-12-25",
-  "notes": "- Texai is free for now: no buying, a daily free share that comes back each midnight\n- No more message counts\n- The send button sits inside the bar, beside the model chip, pointing straight right",
-  "file": "1.4.15/texone-1.4.15-arm64.apk",
-  "size": 34300859,
-  "sha256": "8e30e17b94bc9d82b9e1e91911c6d506696ffe134994b29d1ab1d73994e0ab85",
-  "signature": "b8afc08fd2a4c1ec8ed27aecdf4e605062216f434f14cc2bb665e1cc59eeecd9bf0438f505781eef8df9f3f17ee849b975eb586bdd487d6519de6491f3829604"
+  "notes": "- Texai: each answer shows what the chat saved so far, at the real cost\n- Texai: more space between the answer and the saved line\n- Texai: the send button is round again, arrow centred",
+  "file": "1.4.17/texone-1.4.17-arm64.apk",
+  "size": 34296763,
+  "sha256": "5302d379e37038d4dacaa9f9794d841a9ea285b00586e28f8452419f58d290bc",
+  "signature": "33d181076820a9d5657093f19a4b90acb7169335852990a59461c1c1f9b18e913375b9a9f2e00b7de51054baa588dea9a775806a66aff49ee4aadd64b23cec05"
 }
