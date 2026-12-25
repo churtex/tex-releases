@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.22",
+  "version": "1.4.25",
   "date": "2026-12-25",
-  "notes": "- Your days: green when you did your reading, red when you did not; the longer TexOne is open, the stronger the colour (full at 24 hours)\n- Texai opens straight into its chat, from home and from All of TexOne\n- Thumbs: up is green, down is red\n- Texai levels: no message cost shown; \"N answers left in this chat\"\n- Seeding on the phone rests by battery heat (rests at 38 \u00b0C, back at 34 \u00b0C)",
-  "file": "1.4.22/texone-1.4.22-arm64.apk",
-  "size": 34362299,
-  "sha256": "d243a9a820d1e2aa6b6d9ac778f959e8e2c573f83d90fcca7bb248b2a96c67bc",
-  "signature": "cb28599cb0f3e979aaae5722bfd93e01a3ccb9c1223a0d9615c6fd6d038ff6743d3bda5aac788b41bcd8130f5a99e8deec9777df69d77cce257c22e840403407"
+  "notes": "- TexSurf now opens websites inside TexOne on the phone too: tabs, back, forward and reload, and the phone's Back button goes back a page\n- The top bar stays while you browse, on phone and PC: your avatar menu and light or dark are always there\n- .tx sites show their own names, and links between them stay in the app\n- Sites cannot use your camera, microphone or location, and what they stored is wiped when TexSurf closes\n- Sending files to a website does not work on the phone yet",
+  "file": "1.4.25/texone-1.4.25-arm64.apk",
+  "size": 34411451,
+  "sha256": "d233fdef757cc41438cf4b6b847c663879332826b3ec7d417103f0f8fc47c34c",
+  "signature": "35a6b9be5b2975c074147badf690511461efdb58eda46737e2331f6d6ea56ebfbbc255bb397edc5af10b19e04b7bfc0dbcbcbfa134198f1d15d5f1b47707070e"
 }

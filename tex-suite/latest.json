@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.24",
+  "version": "1.4.25",
   "date": "2026-12-25",
-  "title": "TexOne 1.4.24",
-  "notes": "- TexSurf is now a real browser inside TexOne on the PC: sites open in the app, in tabs, with back, forward and reload\n- .tx sites show their own names, and links between them stay in the app\n- A tap opens a page once, not twice\n- A slow page does not hold up the other tabs\n- Your reading follows you between your own linked devices: over the local link, no internet needed, same account only, sealed with your account key",
-  "file": "1.4.24/tex-suite-1.4.24-linux-x86_64.tar.xz",
-  "size": 32266212,
-  "sha256": "8b41cab4241cf62c302d6ef593af9bd13a95b77cea17c33d7e7551fa669b1d4a",
-  "signature": "487602de90dfa4b2b4a9a44ee816dba3b7fa1657272ec46b07d1689fb9046fde670ff1edb35463103180440f79e7ced35971295658079c8b991ff25842b7960d"
+  "title": "TexSurf on phone and PC",
+  "notes": "- TexSurf now opens websites inside TexOne on the phone too: tabs, back, forward and reload, and the phone's Back button goes back a page\n- The top bar stays while you browse, on phone and PC: your avatar menu and light or dark are always there\n- .tx sites show their own names, and links between them stay in the app\n- Sites cannot use your camera, microphone or location, and what they stored is wiped when TexSurf closes\n- Sending files to a website does not work on the phone yet",
+  "file": "1.4.25/tex-suite-1.4.25-linux-x86_64.tar.xz",
+  "size": 32264548,
+  "sha256": "61b689f4c5eba961030b5a600c2cdd1bd4d837f21300f900972bbe116b1368b1",
+  "signature": "04a6988891b2190900ad518a8e3bcebc25be0a06ceb9db8723a43f9c31d8a0eeb931af0598bcda5994220b6a4fac45e4189c1aace7a3e950127b3a8f4f928e0b"
 }
