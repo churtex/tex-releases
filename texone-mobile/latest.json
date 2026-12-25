@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.25",
-  "date": "2026-12-25",
-  "notes": "- TexSurf now opens websites inside TexOne on the phone too: tabs, back, forward and reload, and the phone's Back button goes back a page\n- The top bar stays while you browse, on phone and PC: your avatar menu and light or dark are always there\n- .tx sites show their own names, and links between them stay in the app\n- Sites cannot use your camera, microphone or location, and what they stored is wiped when TexSurf closes\n- Sending files to a website does not work on the phone yet",
-  "file": "1.4.25/texone-1.4.25-arm64.apk",
-  "size": 34411451,
-  "sha256": "d233fdef757cc41438cf4b6b847c663879332826b3ec7d417103f0f8fc47c34c",
-  "signature": "35a6b9be5b2975c074147badf690511461efdb58eda46737e2331f6d6ea56ebfbbc255bb397edc5af10b19e04b7bfc0dbcbcbfa134198f1d15d5f1b47707070e"
+  "version": "1.4.26",
+  "date": "2026-12-26",
+  "notes": "- The .tex names open in TexSurf: chur.tex, chain.tex, ai.tex, store.tex and search.tex. Type the name and go.\n- Every other .tex name now has its own page. TexSurf asks TexChain: a free name can be looked up on store.tex, a taken name with no site shows its own picture, and a reserved name says so.\n- Adult sites do not open in TexSurf. A site stopped by mistake can ask Churtex to clear it.\n- A site with no secure page is not opened unless you say so.\n- Websites fill the whole TexSurf window, nothing is cut off at the edges.",
+  "file": "1.4.26/texone-1.4.26-arm64.apk",
+  "size": 34857915,
+  "sha256": "c5a38487b068b992e125fd3276eb01c8c2ba4113b418c635b3d7ba9d9cb649b6",
+  "signature": "75bcdb0e119f1b19a1bc9af525066ea0f80365ef87197cabdd70e9b1fb4fb7f544785b876205adfdedd061d214e40e25ad40e5ce4156434832fd03a326e50b07"
 }
