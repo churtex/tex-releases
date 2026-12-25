@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.17",
+  "version": "1.4.18",
   "date": "2026-12-25",
-  "title": "Texai shows what each chat saved",
-  "notes": "- Texai: each answer shows what the chat saved so far, at the real cost\n- Texai: more space between the answer and the saved line\n- Texai: the send button is round again, arrow centred",
-  "file": "1.4.17/tex-suite-1.4.17-linux-x86_64.tar.xz",
-  "size": 32133224,
-  "sha256": "310a2eca151b92a9ab74c6599f426aeef8da4817b5199f311b917ed2be7d2e07",
-  "signature": "6801ce6d35907e943d27084fcc84838812ba934b3df24029ad899a1a85a0a9a264f8827cc3611e278fa2f06eaf90d8ac6d8071d1ef8dee84f475802b9ea63c0c"
+  "title": "TexOne 1.4.18",
+  "notes": "- Thumbs up and down under Texai answers\n- Sources button shows where an answer came from\n- A blank line between paragraphs in answers",
+  "file": "1.4.18/tex-suite-1.4.18-linux-x86_64.tar.xz",
+  "size": 32142208,
+  "sha256": "e876bca2fdb4aa4e99772cd74a3793271fe52915b20e94ef7e6edcbd6caf5ac0",
+  "signature": "ccc731a9114d78d1191ec5690bdde7fa115d31a4f6db96228ef0f825b693560d4f150c8085945abd02d1a5fb9aa211e07a6dc50e62ba755b62f2077a72606707"
 }
