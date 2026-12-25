@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.14",
+  "version": "1.4.15",
   "date": "2026-12-25",
-  "title": "TexOne 1.4.14",
-  "notes": "- Computers say why they seed in the Mustard pool\n- More security chips proven, also by their maker online",
-  "file": "1.4.14/tex-suite-1.4.14-linux-x86_64.tar.xz",
-  "size": 32134816,
-  "sha256": "84de1198b385ec7c53b39c681a24fbb4f3c507b130f1bb831cf905ed5202dfea",
-  "signature": "18e61960c810194dc156406ba9830626719fd7689e5f447df23fe951e6a50b6269fc7d1118f1222f47ec9430344034f5089607b022ea080979bd395de4734f09"
+  "title": "Texai free, send inside the bar",
+  "notes": "- Texai is free for now: no buying, a daily free share that comes back each midnight\n- No more message counts\n- The send button sits inside the bar, beside the model chip, pointing straight right",
+  "file": "1.4.15/tex-suite-1.4.15-linux-x86_64.tar.xz",
+  "size": 32138236,
+  "sha256": "c645ab79446e3d9de9dc54b71659aae028ec524e0c9360d60f9fbb2ded1070ce",
+  "signature": "7018013cf5be8fc3d6a904dba48b9a00722a960d4fa7742a3736bf3336ca0410b16c87a1a5629e40104630fd20a07ae4361039287cd3316a1207516fe371d808"
 }

@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.14",
+  "version": "1.4.15",
   "date": "2026-12-25",
-  "notes": "- Computers say why they seed in the Mustard pool\n- More security chips proven, also by their maker online",
-  "file": "1.4.14/texone-1.4.14-arm64.apk",
-  "size": 34288571,
-  "sha256": "585d0205ea4cc65dfd5140af64965984376af0d8fd55a34825d02c9665b5a46c",
-  "signature": "cbd70eddbff19ca1396004cc77606085ec8b6108923780f952d1fb0d5950b28b107177638a6c08205a5814a58f07d1e6474fc53f34470aae852f26a6ee033402"
+  "notes": "- Texai is free for now: no buying, a daily free share that comes back each midnight\n- No more message counts\n- The send button sits inside the bar, beside the model chip, pointing straight right",
+  "file": "1.4.15/texone-1.4.15-arm64.apk",
+  "size": 34300859,
+  "sha256": "8e30e17b94bc9d82b9e1e91911c6d506696ffe134994b29d1ab1d73994e0ab85",
+  "signature": "b8afc08fd2a4c1ec8ed27aecdf4e605062216f434f14cc2bb665e1cc59eeecd9bf0438f505781eef8df9f3f17ee849b975eb586bdd487d6519de6491f3829604"
 }
