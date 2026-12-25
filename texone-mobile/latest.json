@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.19",
+  "version": "1.4.20",
   "date": "2026-12-25",
-  "notes": "- Pick your own app colour in Settings: six colours, a hex code or the colour picker\n- Even space above and below the top bar\n- Sign out asks: lock only, or sign out with your 4 words",
-  "file": "1.4.19/texone-1.4.19-arm64.apk",
-  "size": 34300859,
-  "sha256": "99bb780b54ddf4945550745a1abd1fce0204863a0baf6d3eeeb0eb690c626e3f",
-  "signature": "27bafb7d76661572507bacbddf63369daf31553dcc8e6d7638426e065760f5a5004bbe83827f8b68b65a1160fdce5a066e15a63d5eb0e670f7be07772cbb110e"
+  "notes": "- New Home buttons for Texai, Chat, Bible and Library\n- Bible button shows where you left off\n- Two by two on the phone, one row on PC",
+  "file": "1.4.20/texone-1.4.20-arm64.apk",
+  "size": 34304955,
+  "sha256": "6e7604beaaf61442f5d9bca004199b015394a6bd3af75142ed3a51a489e6034c",
+  "signature": "c010ea42f51f2c9e4fa22da07f3259eccc8c455c442b15dcd797d08db70703293f4c602f249c721502fa3b5b2e6b371a4b0261e96aba87ff1df9fe0d37358402"
 }

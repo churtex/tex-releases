@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.19",
+  "version": "1.4.20",
   "date": "2026-12-25",
-  "title": "TexOne 1.4.19",
-  "notes": "- Pick your own app colour in Settings: six colours, a hex code or the colour picker\n- Even space above and below the top bar\n- Sign out asks: lock only, or sign out with your 4 words",
-  "file": "1.4.19/tex-suite-1.4.19-linux-x86_64.tar.xz",
-  "size": 32153996,
-  "sha256": "2bcc74a138bf7a0b8a2208405aab3815732400efbdcc7db4f2f6553ff6619d3a",
-  "signature": "0eb0cb182cda456ce34a8f095c1617d4da0b09cb929d7ca495a84096af5dab4216eb4696d25d6f626643d488ebcef37c6de1db89fef7f4ee1248c0b78a116b04"
+  "title": "TexOne 1.4.20",
+  "notes": "- New Home buttons for Texai, Chat, Bible and Library\n- Bible button shows where you left off\n- Two by two on the phone, one row on PC",
+  "file": "1.4.20/tex-suite-1.4.20-linux-x86_64.tar.xz",
+  "size": 32157204,
+  "sha256": "3c185116978f25ed86943b49dac5a86c910e238adde78a2e802314482dc926fe",
+  "signature": "d011c58e24cc34b69d885ec14e8220da635a312e74fbe5ca9a70a06008e438da2c349b8ce87fa98b61cd266dd94df910b6ed397ffa2ebde375f36228da90af01"
 }
