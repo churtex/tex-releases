@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.20",
+  "version": "1.4.21",
   "date": "2026-12-25",
-  "title": "TexOne 1.4.20",
-  "notes": "- New Home buttons for Texai, Chat, Bible and Library\n- Bible button shows where you left off\n- Two by two on the phone, one row on PC",
-  "file": "1.4.20/tex-suite-1.4.20-linux-x86_64.tar.xz",
-  "size": 32157204,
-  "sha256": "3c185116978f25ed86943b49dac5a86c910e238adde78a2e802314482dc926fe",
-  "signature": "d011c58e24cc34b69d885ec14e8220da635a312e74fbe5ca9a70a06008e438da2c349b8ce87fa98b61cd266dd94df910b6ed397ffa2ebde375f36228da90af01"
+  "title": "TexOne 1.4.21",
+  "notes": "- New TexSurf browser with Tex Search\n- Churtex sites open from churtex.tx\n- Other .tx addresses closed for now",
+  "file": "1.4.21/tex-suite-1.4.21-linux-x86_64.tar.xz",
+  "size": 32177104,
+  "sha256": "d335a4612ab0715b0859d3879f1d2d88d71b99bf7e7e57279d9193f54ff0fcfe",
+  "signature": "91b6e77000b99de937dfb0f3691556b5e7e672f0e57555486f3c74416570d3227bcff05448f5a1f0e8232e3edfee8d9fcf4dd0885a170f3a56df7b12f50aa504"
 }

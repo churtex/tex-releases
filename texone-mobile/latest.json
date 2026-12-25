@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.20",
+  "version": "1.4.21",
   "date": "2026-12-25",
-  "notes": "- New Home buttons for Texai, Chat, Bible and Library\n- Bible button shows where you left off\n- Two by two on the phone, one row on PC",
-  "file": "1.4.20/texone-1.4.20-arm64.apk",
-  "size": 34304955,
-  "sha256": "6e7604beaaf61442f5d9bca004199b015394a6bd3af75142ed3a51a489e6034c",
-  "signature": "c010ea42f51f2c9e4fa22da07f3259eccc8c455c442b15dcd797d08db70703293f4c602f249c721502fa3b5b2e6b371a4b0261e96aba87ff1df9fe0d37358402"
+  "notes": "- New TexSurf browser with Tex Search\n- Churtex sites open from churtex.tx\n- Other .tx addresses closed for now",
+  "file": "1.4.21/texone-1.4.21-arm64.apk",
+  "size": 34337723,
+  "sha256": "75d336e1dc5e774977263b5552b7d0101eabe6beda13699afb8fa59fa0c56300",
+  "signature": "773fe0f77c374f408ed878e42f164a598bbb240e8c34f8548a13ba6f39f109cfb202de67105b88012366f80a33fb3eca1ff36f7b1819da570ee5d84df8a11f0c"
 }
