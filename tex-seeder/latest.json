@@ -1,0 +1,9 @@
+{
+  "app": "tex-seeder",
+  "version": "0.1.0",
+  "date": "2026-12-25",
+  "file": "0.1.0/tex-seeder-0.1.0-linux-x86_64.tar.xz",
+  "size": 2000320,
+  "sha256": "263e59c704a48c32d04ac06b372e62dd5803759ca58e252f989382c461588626",
+  "signature": "6cccdda0003b6ceafc5948a8e3821c6bf4e3221869cc9db0ba2de495eb469cf0b10409df076a84aa797249a24aaaf0144cc20ddd0612b74b7a86583ce96c040c"
+}
