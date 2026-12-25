@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.21",
+  "version": "1.4.22",
   "date": "2026-12-25",
-  "notes": "- New TexSurf browser with Tex Search\n- Churtex sites open from churtex.tx\n- Other .tx addresses closed for now",
-  "file": "1.4.21/texone-1.4.21-arm64.apk",
-  "size": 34337723,
-  "sha256": "75d336e1dc5e774977263b5552b7d0101eabe6beda13699afb8fa59fa0c56300",
-  "signature": "773fe0f77c374f408ed878e42f164a598bbb240e8c34f8548a13ba6f39f109cfb202de67105b88012366f80a33fb3eca1ff36f7b1819da570ee5d84df8a11f0c"
+  "notes": "- Your days: green when you did your reading, red when you did not; the longer TexOne is open, the stronger the colour (full at 24 hours)\n- Texai opens straight into its chat, from home and from All of TexOne\n- Thumbs: up is green, down is red\n- Texai levels: no message cost shown; \"N answers left in this chat\"\n- Seeding on the phone rests by battery heat (rests at 38 \u00b0C, back at 34 \u00b0C)",
+  "file": "1.4.22/texone-1.4.22-arm64.apk",
+  "size": 34362299,
+  "sha256": "d243a9a820d1e2aa6b6d9ac778f959e8e2c573f83d90fcca7bb248b2a96c67bc",
+  "signature": "cb28599cb0f3e979aaae5722bfd93e01a3ccb9c1223a0d9615c6fd6d038ff6743d3bda5aac788b41bcd8130f5a99e8deec9777df69d77cce257c22e840403407"
 }
