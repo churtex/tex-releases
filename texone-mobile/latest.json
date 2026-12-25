@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.12",
-  "date": "2026-12-24",
-  "notes": "- Tab bar on every device\n- Chat: filters and a plus menu\n- Avatar menu opens under the avatar; no balance or TexID in it\n- My Account asks for your PIN\n- Address codes drop down\n- Sign out has its own icon\n- Upright tablet stays upright\n- Updates are checked every quarter hour\n- PC window resizes from its edges\n- Seeding rewards now say harvest",
-  "file": "1.4.12/texone-1.4.12-arm64.apk",
-  "size": 34268091,
-  "sha256": "342fd3d43bcdb3e15f07c044cd631b8592ecf457685b26856b9269e953c1c736",
-  "signature": "24a3c4734efe30584d70c71bdf0e1f6ad3b8723d702ab21947322bd8f1d3e3000e4f93578574a1e479fef2d614caa9aa3e1a060284fb3166dc2bd3514fb4cf00"
+  "version": "1.4.13",
+  "date": "2026-12-25",
+  "notes": "- Messages wait in line while Texai answers\n- See what Texai saved you",
+  "file": "1.4.13/texone-1.4.13-arm64.apk",
+  "size": 34284475,
+  "sha256": "e5f61060e2c82a1d5fdd1872114785a825b4b577a6614b53777c46dee7f0b238",
+  "signature": "358b27050b1a81992680886c5e8ac1b9cd16316648bc3ea4477c261e7e0849d4044c44783ef031a6b6b8e1a86beff6a62261555ec8c77c4cc3eb38eee2b2b30f"
 }

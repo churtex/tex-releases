@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.12",
-  "date": "2026-12-24",
-  "title": "TexOne 1.4.12",
-  "notes": "- Tab bar on every device\n- Chat: filters and a plus menu\n- Avatar menu opens under the avatar; no balance or TexID in it\n- My Account asks for your PIN\n- Address codes drop down\n- Sign out has its own icon\n- Upright tablet stays upright\n- Updates are checked every quarter hour\n- PC window resizes from its edges\n- Seeding rewards now say harvest",
-  "file": "1.4.12/tex-suite-1.4.12-linux-x86_64.tar.xz",
-  "size": 31989672,
-  "sha256": "bb6230032c5f370d4a336d410c71cac16770b75523c00a1a1d153bd890ed68e7",
-  "signature": "533ae82260d1b32d8a4bc6b8484e9284dd6af778c2082485617aa3a0353dbb8c8cdf4218baf8457be43960d8530b7872616c142f35d96f31df3447bccb1e7107"
+  "version": "1.4.13",
+  "date": "2026-12-25",
+  "title": "Texai savings",
+  "notes": "- Messages wait in line while Texai answers\n- See what Texai saved you",
+  "file": "1.4.13/tex-suite-1.4.13-linux-x86_64.tar.xz",
+  "size": 31986376,
+  "sha256": "e4b8433811a2f85a028aa3e8ef37ed774b901080b3100559fdc435321efbbc42",
+  "signature": "5ca4c173256a5a42d19d404fca5401e3e31fe9489998d33ee86fa6bc80dfc6d9afc6ba460edc654f69cdac4f8b3ec0b5efeec107d657010082a7e9efa91b5703"
 }
