@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.18",
+  "version": "1.4.19",
   "date": "2026-12-25",
-  "title": "TexOne 1.4.18",
-  "notes": "- Thumbs up and down under Texai answers\n- Sources button shows where an answer came from\n- A blank line between paragraphs in answers",
-  "file": "1.4.18/tex-suite-1.4.18-linux-x86_64.tar.xz",
-  "size": 32142208,
-  "sha256": "e876bca2fdb4aa4e99772cd74a3793271fe52915b20e94ef7e6edcbd6caf5ac0",
-  "signature": "ccc731a9114d78d1191ec5690bdde7fa115d31a4f6db96228ef0f825b693560d4f150c8085945abd02d1a5fb9aa211e07a6dc50e62ba755b62f2077a72606707"
+  "title": "TexOne 1.4.19",
+  "notes": "- Pick your own app colour in Settings: six colours, a hex code or the colour picker\n- Even space above and below the top bar\n- Sign out asks: lock only, or sign out with your 4 words",
+  "file": "1.4.19/tex-suite-1.4.19-linux-x86_64.tar.xz",
+  "size": 32153996,
+  "sha256": "2bcc74a138bf7a0b8a2208405aab3815732400efbdcc7db4f2f6553ff6619d3a",
+  "signature": "0eb0cb182cda456ce34a8f095c1617d4da0b09cb929d7ca495a84096af5dab4216eb4696d25d6f626643d488ebcef37c6de1db89fef7f4ee1248c0b78a116b04"
 }

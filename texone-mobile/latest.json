@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.18",
+  "version": "1.4.19",
   "date": "2026-12-25",
-  "notes": "- Thumbs up and down under Texai answers\n- Sources button shows where an answer came from\n- A blank line between paragraphs in answers",
-  "file": "1.4.18/texone-1.4.18-arm64.apk",
+  "notes": "- Pick your own app colour in Settings: six colours, a hex code or the colour picker\n- Even space above and below the top bar\n- Sign out asks: lock only, or sign out with your 4 words",
+  "file": "1.4.19/texone-1.4.19-arm64.apk",
   "size": 34300859,
-  "sha256": "e5f80f9b730360fa181acf6a7896f48cff2ad2aa5309e54b77691b1c7c8ec43b",
-  "signature": "c89f22135aa7269022d5a2e7c0520d9f39603443fc7e208027af43114edacf50b3e9809a6b8a097b59efd0302d022065634cc6c10c6d275c467749fda8ef680f"
+  "sha256": "99bb780b54ddf4945550745a1abd1fce0204863a0baf6d3eeeb0eb690c626e3f",
+  "signature": "27bafb7d76661572507bacbddf63369daf31553dcc8e6d7638426e065760f5a5004bbe83827f8b68b65a1160fdce5a066e15a63d5eb0e670f7be07772cbb110e"
 }
