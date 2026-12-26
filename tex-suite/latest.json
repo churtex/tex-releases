@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.26",
+  "version": "1.4.27",
   "date": "2026-12-26",
-  "title": "The .tex names open in TexSurf",
-  "notes": "- The .tex names open in TexSurf: chur.tex, chain.tex, ai.tex, store.tex and search.tex. Type the name and go.\n- Every other .tex name now has its own page. TexSurf asks TexChain: a free name can be looked up on store.tex, a taken name with no site shows its own picture, and a reserved name says so.\n- Adult sites do not open in TexSurf. A site stopped by mistake can ask Churtex to clear it.\n- A site with no secure page is not opened unless you say so.\n- Websites fill the whole TexSurf window, nothing is cut off at the edges.",
-  "file": "1.4.26/tex-suite-1.4.26-linux-x86_64.tar.xz",
-  "size": 32661016,
-  "sha256": "279d8c228eeb1057442c6fc693e326d5086d595c914179129362e1b94e6ed186",
-  "signature": "aa325b87d1dc103e70c6c0c8fde83c3924a67ae97de95850c8c4d12e7ea4f52b64c99f4610f13a469a6a9c5cd834603c15de8fb9e549a8e4c27201bf27b90402"
+  "title": "Faster websites",
+  "notes": "- Websites open much faster on a PC, and no parts of a page stay black on a PC with dark colours.\n- Settings shows how much space TexOne uses and how much of TexChain is kept on this device.\n- The PC window shows the version at the top, so you always know which one you have.\n- Notes start a new sentence with a capital letter.",
+  "file": "1.4.27/tex-suite-1.4.27-linux-x86_64.tar.xz",
+  "size": 32698840,
+  "sha256": "d76e0455282a04e9e73d60ca385419ed076ddb7e7517da904015c1704e4b5fbe",
+  "signature": "df42d9e4e663bc3c24c41c19abf7bd6137d483cd0a3a5712eed7696ab274cb222ac890c2cb05bbd5f4ecffbbab23de79c8cf40811c907c84c3954a0854007b02"
 }

@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.26",
+  "version": "1.4.27",
   "date": "2026-12-26",
-  "notes": "- The .tex names open in TexSurf: chur.tex, chain.tex, ai.tex, store.tex and search.tex. Type the name and go.\n- Every other .tex name now has its own page. TexSurf asks TexChain: a free name can be looked up on store.tex, a taken name with no site shows its own picture, and a reserved name says so.\n- Adult sites do not open in TexSurf. A site stopped by mistake can ask Churtex to clear it.\n- A site with no secure page is not opened unless you say so.\n- Websites fill the whole TexSurf window, nothing is cut off at the edges.",
-  "file": "1.4.26/texone-1.4.26-arm64.apk",
-  "size": 34857915,
-  "sha256": "c5a38487b068b992e125fd3276eb01c8c2ba4113b418c635b3d7ba9d9cb649b6",
-  "signature": "75bcdb0e119f1b19a1bc9af525066ea0f80365ef87197cabdd70e9b1fb4fb7f544785b876205adfdedd061d214e40e25ad40e5ce4156434832fd03a326e50b07"
+  "notes": "- Websites open much faster on a PC, and no parts of a page stay black on a PC with dark colours.\n- Settings shows how much space TexOne uses and how much of TexChain is kept on this device.\n- The PC window shows the version at the top, so you always know which one you have.\n- Notes start a new sentence with a capital letter.",
+  "file": "1.4.27/texone-1.4.27-arm64.apk",
+  "size": 34870203,
+  "sha256": "a2e67bbdaf858254a1e38c85e449096251590b712bcd954c7ab1d67f523fcaf0",
+  "signature": "dd9715714443e4ce0e54bb4a08e9880a11083bf4f75c97fdfaf29dca301a8a573670a6daa8ff633ff30edd26df1be68c6e1ba35b438dfae23c34eaf670b56006"
 }
