@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.32",
+  "version": "1.4.33",
   "date": "2026-12-26",
-  "title": "Update on the left, new icon order",
-  "notes": "- Update now stands left of the icons at the top right.\n- New icon order: Update, bell, TexSurf, your picture, the four squares.\n- The blue square stays still.",
-  "file": "1.4.32/tex-suite-1.4.32-linux-x86_64.tar.xz",
-  "size": 32787004,
-  "sha256": "10c425e81c1db60c81f5954994b3033eb925abee49064285864379816a114f92",
-  "signature": "f79000f5dc63ff431d817ddc323ed7c8f62ebe95f9767cb39ec4d44eb26856e8c15647c304d593c5300c90ac17d45d094e3d8655c8e097c21c116e066f82d30e"
+  "title": "Update on Home",
+  "notes": "- Home shows a line when an update is ready. Tap it to see what is new.\n- Later hides the line. The Update button stays beside the name.\n- The four squares are now round dots.",
+  "file": "1.4.33/tex-suite-1.4.33-linux-x86_64.tar.xz",
+  "size": 32778472,
+  "sha256": "1d473104c781c051cb52a4824daa71b488841fac38f3ef4b0346c0b58e49723f",
+  "signature": "87c11fac6f888baae8b0b157dcf0f4514fb5cf6c0f4dfd54b1a65ca576bbc47110bdc1d48b20b991ef7785cf5f1dec44d5062186e12b5a1664a95edf0936d106"
 }

@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.32",
+  "version": "1.4.33",
   "date": "2026-12-26",
-  "notes": "- Update now stands left of the icons at the top right.\n- New icon order: Update, bell, TexSurf, your picture, the four squares.\n- The blue square stays still.",
-  "file": "1.4.32/texone-1.4.32-arm64.apk",
+  "notes": "- Home shows a line when an update is ready. Tap it to see what is new.\n- Later hides the line. The Update button stays beside the name.\n- The four squares are now round dots.",
+  "file": "1.4.33/texone-1.4.33-arm64.apk",
   "size": 34980795,
-  "sha256": "ea9db005b23da9f7b7b23e6945ed7681b749be867ffa384dc4c6e4d36a08b2c6",
-  "signature": "1ac2cd4ef7cf999d01a38b63ab8b01dbe694cb0b3c4c489e0c1af78536cc4e41dd4e9998c09f4425e830a730ad6f93ea5f658258d750c376bfcc60cfae45170a"
+  "sha256": "5e7cf7709a0d8204440242173fcc0720761858b27ecafead1025475ce2bd4234",
+  "signature": "4697f5ae7a92350fb6514361ef9ceeb97501e3b05c137244082a0d3498082fe88aa9148e07b8f3a14b23075946ea4a04671f7694dcc0ffaaef17d7810daf5b01"
 }
