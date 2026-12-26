@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.27",
+  "version": "1.4.28",
   "date": "2026-12-26",
-  "title": "Faster websites",
-  "notes": "- Websites open much faster on a PC, and no parts of a page stay black on a PC with dark colours.\n- Settings shows how much space TexOne uses and how much of TexChain is kept on this device.\n- The PC window shows the version at the top, so you always know which one you have.\n- Notes start a new sentence with a capital letter.",
-  "file": "1.4.27/tex-suite-1.4.27-linux-x86_64.tar.xz",
-  "size": 32698840,
-  "sha256": "d76e0455282a04e9e73d60ca385419ed076ddb7e7517da904015c1704e4b5fbe",
-  "signature": "df42d9e4e663bc3c24c41c19abf7bd6137d483cd0a3a5712eed7696ab274cb222ac890c2cb05bbd5f4ecffbbab23de79c8cf40811c907c84c3954a0854007b02"
+  "title": "A new Browser",
+  "notes": "- A new Browser: tabs, one address bar, and a new page with a big wave behind the search.\n- Keep a page with the star. Kept pages stand in their own row on a PC.\n- Websites scroll softly on a PC, with a wheel and with a touchpad.\n- The PC window has four lights at the top right. Blue shows security, updates and your account.\n- When a new TexOne is ready, the PC window says Update in words.",
+  "file": "1.4.28/tex-suite-1.4.28-linux-x86_64.tar.xz",
+  "size": 32770932,
+  "sha256": "a7e9c6d1ec69a80122aa4a45c819bcfc3b6dbebf32fad792a3c0cab97cf04f86",
+  "signature": "28030c51f8d69518bb013ab8e6a0ac5ed4bc868e89a261eb81665e72a4d9c0eb3d6dd0ae8f9fc6e4f7f0c9afa1f0b5278f5fe9f245db914fa2c2963bfda4b104"
 }

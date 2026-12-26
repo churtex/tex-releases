@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.27",
+  "version": "1.4.28",
   "date": "2026-12-26",
-  "notes": "- Websites open much faster on a PC, and no parts of a page stay black on a PC with dark colours.\n- Settings shows how much space TexOne uses and how much of TexChain is kept on this device.\n- The PC window shows the version at the top, so you always know which one you have.\n- Notes start a new sentence with a capital letter.",
-  "file": "1.4.27/texone-1.4.27-arm64.apk",
-  "size": 34870203,
-  "sha256": "a2e67bbdaf858254a1e38c85e449096251590b712bcd954c7ab1d67f523fcaf0",
-  "signature": "dd9715714443e4ce0e54bb4a08e9880a11083bf4f75c97fdfaf29dca301a8a573670a6daa8ff633ff30edd26df1be68c6e1ba35b438dfae23c34eaf670b56006"
+  "notes": "- A new Browser: tabs, one address bar, and a new page with a big wave behind the search.\n- Keep a page with the star. Kept pages stand in their own row on a PC.\n- Websites scroll softly on a PC, with a wheel and with a touchpad.\n- The PC window has four lights at the top right. Blue shows security, updates and your account.\n- When a new TexOne is ready, the PC window says Update in words.",
+  "file": "1.4.28/texone-1.4.28-arm64.apk",
+  "size": 34956219,
+  "sha256": "df60e0250683b4921f6861d2a023071baee4bb92bbdb7d67da304c0af0b355a2",
+  "signature": "7b0ae0bdcab3cf57bd080c21cf0ba1155e62c38242d4cfaf1e8a0c1cfc6912710fcbdbbc931ebc70ca86a916d84dae44daacb4c872a7a70bfb01ac0f82f46d0f"
 }
