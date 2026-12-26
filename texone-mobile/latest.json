@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.28",
+  "version": "1.4.29",
   "date": "2026-12-26",
-  "notes": "- A new Browser: tabs, one address bar, and a new page with a big wave behind the search.\n- Keep a page with the star. Kept pages stand in their own row on a PC.\n- Websites scroll softly on a PC, with a wheel and with a touchpad.\n- The PC window has four lights at the top right. Blue shows security, updates and your account.\n- When a new TexOne is ready, the PC window says Update in words.",
-  "file": "1.4.28/texone-1.4.28-arm64.apk",
-  "size": 34956219,
-  "sha256": "df60e0250683b4921f6861d2a023071baee4bb92bbdb7d67da304c0af0b355a2",
-  "signature": "7b0ae0bdcab3cf57bd080c21cf0ba1155e62c38242d4cfaf1e8a0c1cfc6912710fcbdbbc931ebc70ca86a916d84dae44daacb4c872a7a70bfb01ac0f82f46d0f"
+  "notes": "- TexType, a typing game, is in the browser at type.tex. Space blasts and Esc leaves.\n- Scrolling is smooth and even, with the wheel and with the touchpad.\n- On a PC the top bar is one piece, and the word Update stands beside the blue light.\n- Back leaves the game and returns to the page before it.\n- The names on the new page show their second half in red.",
+  "file": "1.4.29/texone-1.4.29-arm64.apk",
+  "size": 34968507,
+  "sha256": "ed29462ae7cd5a18eb930bfc0c22d7f75c039b2953ec7fedce0cb4b06dcc3a5f",
+  "signature": "4fbea15d9e99c13bbf7b2beca57de397c89d3e5d5bad93541b5166b0b5085d7bdbfe99590a37a3fb197c93e4a9d6721e7613198f7278f072cc1ce2b7e5358901"
 }

@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.28",
+  "version": "1.4.29",
   "date": "2026-12-26",
-  "title": "A new Browser",
-  "notes": "- A new Browser: tabs, one address bar, and a new page with a big wave behind the search.\n- Keep a page with the star. Kept pages stand in their own row on a PC.\n- Websites scroll softly on a PC, with a wheel and with a touchpad.\n- The PC window has four lights at the top right. Blue shows security, updates and your account.\n- When a new TexOne is ready, the PC window says Update in words.",
-  "file": "1.4.28/tex-suite-1.4.28-linux-x86_64.tar.xz",
-  "size": 32770932,
-  "sha256": "a7e9c6d1ec69a80122aa4a45c819bcfc3b6dbebf32fad792a3c0cab97cf04f86",
-  "signature": "28030c51f8d69518bb013ab8e6a0ac5ed4bc868e89a261eb81665e72a4d9c0eb3d6dd0ae8f9fc6e4f7f0c9afa1f0b5278f5fe9f245db914fa2c2963bfda4b104"
+  "title": "TexType and smoother scrolling",
+  "notes": "- TexType, a typing game, is in the browser at type.tex. Space blasts and Esc leaves.\n- Scrolling is smooth and even, with the wheel and with the touchpad.\n- On a PC the top bar is one piece, and the word Update stands beside the blue light.\n- Back leaves the game and returns to the page before it.\n- The names on the new page show their second half in red.",
+  "file": "1.4.29/tex-suite-1.4.29-linux-x86_64.tar.xz",
+  "size": 32778584,
+  "sha256": "a853cd50c85fa8588c22e31bc769a5c70faceda0bc28b51f3aa8f3397c3a055b",
+  "signature": "ce52dc497ff6f2e12f59759099b14d45f87d0c61de9fa4cf06c56b67d66a2830929ce093ad440a132e3d4b87e1a92ba4f4f25ead03782e64afa04a7855002301"
 }
