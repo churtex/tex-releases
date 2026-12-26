@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.31",
+  "version": "1.4.32",
   "date": "2026-12-26",
-  "notes": "- The bottom menu always stays up.\n- The top bar is clear: each page's name is at the top of the page itself.\n- Home greets you by your first name.\n- Your picture, TexSurf and the bell sit close together, in that order.",
-  "file": "1.4.31/texone-1.4.31-arm64.apk",
+  "notes": "- Update now stands left of the icons at the top right.\n- New icon order: Update, bell, TexSurf, your picture, the four squares.\n- The blue square stays still.",
+  "file": "1.4.32/texone-1.4.32-arm64.apk",
   "size": 34980795,
-  "sha256": "42b2956ae6d5158bf4ce9ba989e94c5e288b25e7d73d569362e6e83877ef2ce5",
-  "signature": "fb8ebb2a5e1d10a0b3c340f6a0cd7857bba82b403a315b42485411cf415ee8329d39aa3999c8ef7a10071cd7a0799812f9c7acfde6f5364e16e7d0e00377b309"
+  "sha256": "ea9db005b23da9f7b7b23e6945ed7681b749be867ffa384dc4c6e4d36a08b2c6",
+  "signature": "1ac2cd4ef7cf999d01a38b63ab8b01dbe694cb0b3c4c489e0c1af78536cc4e41dd4e9998c09f4425e830a730ad6f93ea5f658258d750c376bfcc60cfae45170a"
 }

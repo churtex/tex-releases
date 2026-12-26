@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.31",
+  "version": "1.4.32",
   "date": "2026-12-26",
-  "title": "Menu always up, clear top bar",
-  "notes": "- The bottom menu always stays up.\n- The top bar is clear: each page's name is at the top of the page itself.\n- Home greets you by your first name.\n- Your picture, TexSurf and the bell sit close together, in that order.",
-  "file": "1.4.31/tex-suite-1.4.31-linux-x86_64.tar.xz",
-  "size": 32787744,
-  "sha256": "d956d1b75894c8288f366722f412384498c84ce299f8e0e41316f63ab033b9b9",
-  "signature": "85d7325cb5141e69cf06313f946224c08929ffe2d47fad6b7418e5a4085eda0ea98ed5f0fd405e22e30c39d1b7b87641e09911f13eb31b3eb8b25dae69e32403"
+  "title": "Update on the left, new icon order",
+  "notes": "- Update now stands left of the icons at the top right.\n- New icon order: Update, bell, TexSurf, your picture, the four squares.\n- The blue square stays still.",
+  "file": "1.4.32/tex-suite-1.4.32-linux-x86_64.tar.xz",
+  "size": 32787004,
+  "sha256": "10c425e81c1db60c81f5954994b3033eb925abee49064285864379816a114f92",
+  "signature": "f79000f5dc63ff431d817ddc323ed7c8f62ebe95f9767cb39ec4d44eb26856e8c15647c304d593c5300c90ac17d45d094e3d8655c8e097c21c116e066f82d30e"
 }
