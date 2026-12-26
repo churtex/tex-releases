@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.30",
+  "version": "1.4.31",
   "date": "2026-12-26",
-  "title": "A lower top bar and four squares",
-  "notes": "- On a PC the four window buttons are small squares, two by two, and take less room.\n- The top bar is lower, so the page gets more of the window.\n- TexSurf is one press away, beside your picture and the bell.\n- Light and dark are under your picture, in Appearance.\n- The arrow opens the menu, and the menu goes down by itself after a while.\n- The bookmarks bar is always there in TexSurf.\n- Notes have space on the left and right, like the rest of the page.",
-  "file": "1.4.30/tex-suite-1.4.30-linux-x86_64.tar.xz",
-  "size": 32789108,
-  "sha256": "20bc669c047e5749ecd9a7fbd93f03b3bc62745248093700fd3a2323e2d092f9",
-  "signature": "0b1322fa060804102f5079bc8be4a6fda84081390713c95aba9809460097df5ebc24259441887c0cbcb6fc7a3a4e14d763bf9cafe16d5b0a061967d23514e60f"
+  "title": "Menu always up, clear top bar",
+  "notes": "- The bottom menu always stays up.\n- The top bar is clear: each page's name is at the top of the page itself.\n- Home greets you by your first name.\n- Your picture, TexSurf and the bell sit close together, in that order.",
+  "file": "1.4.31/tex-suite-1.4.31-linux-x86_64.tar.xz",
+  "size": 32787744,
+  "sha256": "d956d1b75894c8288f366722f412384498c84ce299f8e0e41316f63ab033b9b9",
+  "signature": "85d7325cb5141e69cf06313f946224c08929ffe2d47fad6b7418e5a4085eda0ea98ed5f0fd405e22e30c39d1b7b87641e09911f13eb31b3eb8b25dae69e32403"
 }

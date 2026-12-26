@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.30",
+  "version": "1.4.31",
   "date": "2026-12-26",
-  "notes": "- On a PC the four window buttons are small squares, two by two, and take less room.\n- The top bar is lower, so the page gets more of the window.\n- TexSurf is one press away, beside your picture and the bell.\n- Light and dark are under your picture, in Appearance.\n- The arrow opens the menu, and the menu goes down by itself after a while.\n- The bookmarks bar is always there in TexSurf.\n- Notes have space on the left and right, like the rest of the page.",
-  "file": "1.4.30/texone-1.4.30-arm64.apk",
-  "size": 34972603,
-  "sha256": "63819d541f541e7db97a396200fb97e0bb00462712d963e9a8ce5816eb93f80c",
-  "signature": "700ed3949bf62d63396e1b31a84d3c31542c2200745332e4b95de8ce33f725650548262588494b6d37366f4d127dced0e89eef58943e7b5fd1b69adb7cbf5d00"
+  "notes": "- The bottom menu always stays up.\n- The top bar is clear: each page's name is at the top of the page itself.\n- Home greets you by your first name.\n- Your picture, TexSurf and the bell sit close together, in that order.",
+  "file": "1.4.31/texone-1.4.31-arm64.apk",
+  "size": 34980795,
+  "sha256": "42b2956ae6d5158bf4ce9ba989e94c5e288b25e7d73d569362e6e83877ef2ce5",
+  "signature": "fb8ebb2a5e1d10a0b3c340f6a0cd7857bba82b403a315b42485411cf415ee8329d39aa3999c8ef7a10071cd7a0799812f9c7acfde6f5364e16e7d0e00377b309"
 }
