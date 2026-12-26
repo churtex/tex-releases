@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.29",
+  "version": "1.4.30",
   "date": "2026-12-26",
-  "title": "TexType and smoother scrolling",
-  "notes": "- TexType, a typing game, is in the browser at type.tex. Space blasts and Esc leaves.\n- Scrolling is smooth and even, with the wheel and with the touchpad.\n- On a PC the top bar is one piece, and the word Update stands beside the blue light.\n- Back leaves the game and returns to the page before it.\n- The names on the new page show their second half in red.",
-  "file": "1.4.29/tex-suite-1.4.29-linux-x86_64.tar.xz",
-  "size": 32778584,
-  "sha256": "a853cd50c85fa8588c22e31bc769a5c70faceda0bc28b51f3aa8f3397c3a055b",
-  "signature": "ce52dc497ff6f2e12f59759099b14d45f87d0c61de9fa4cf06c56b67d66a2830929ce093ad440a132e3d4b87e1a92ba4f4f25ead03782e64afa04a7855002301"
+  "title": "A lower top bar and four squares",
+  "notes": "- On a PC the four window buttons are small squares, two by two, and take less room.\n- The top bar is lower, so the page gets more of the window.\n- TexSurf is one press away, beside your picture and the bell.\n- Light and dark are under your picture, in Appearance.\n- The arrow opens the menu, and the menu goes down by itself after a while.\n- The bookmarks bar is always there in TexSurf.\n- Notes have space on the left and right, like the rest of the page.",
+  "file": "1.4.30/tex-suite-1.4.30-linux-x86_64.tar.xz",
+  "size": 32789108,
+  "sha256": "20bc669c047e5749ecd9a7fbd93f03b3bc62745248093700fd3a2323e2d092f9",
+  "signature": "0b1322fa060804102f5079bc8be4a6fda84081390713c95aba9809460097df5ebc24259441887c0cbcb6fc7a3a4e14d763bf9cafe16d5b0a061967d23514e60f"
 }

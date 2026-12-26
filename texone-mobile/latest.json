@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.29",
+  "version": "1.4.30",
   "date": "2026-12-26",
-  "notes": "- TexType, a typing game, is in the browser at type.tex. Space blasts and Esc leaves.\n- Scrolling is smooth and even, with the wheel and with the touchpad.\n- On a PC the top bar is one piece, and the word Update stands beside the blue light.\n- Back leaves the game and returns to the page before it.\n- The names on the new page show their second half in red.",
-  "file": "1.4.29/texone-1.4.29-arm64.apk",
-  "size": 34968507,
-  "sha256": "ed29462ae7cd5a18eb930bfc0c22d7f75c039b2953ec7fedce0cb4b06dcc3a5f",
-  "signature": "4fbea15d9e99c13bbf7b2beca57de397c89d3e5d5bad93541b5166b0b5085d7bdbfe99590a37a3fb197c93e4a9d6721e7613198f7278f072cc1ce2b7e5358901"
+  "notes": "- On a PC the four window buttons are small squares, two by two, and take less room.\n- The top bar is lower, so the page gets more of the window.\n- TexSurf is one press away, beside your picture and the bell.\n- Light and dark are under your picture, in Appearance.\n- The arrow opens the menu, and the menu goes down by itself after a while.\n- The bookmarks bar is always there in TexSurf.\n- Notes have space on the left and right, like the rest of the page.",
+  "file": "1.4.30/texone-1.4.30-arm64.apk",
+  "size": 34972603,
+  "sha256": "63819d541f541e7db97a396200fb97e0bb00462712d963e9a8ce5816eb93f80c",
+  "signature": "700ed3949bf62d63396e1b31a84d3c31542c2200745332e4b95de8ce33f725650548262588494b6d37366f4d127dced0e89eef58943e7b5fd1b69adb7cbf5d00"
 }
