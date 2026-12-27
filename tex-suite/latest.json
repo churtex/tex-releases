@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.33",
-  "date": "2026-12-26",
-  "title": "Update on Home",
-  "notes": "- Home shows a line when an update is ready. Tap it to see what is new.\n- Later hides the line. The Update button stays beside the name.\n- The four squares are now round dots.",
-  "file": "1.4.33/tex-suite-1.4.33-linux-x86_64.tar.xz",
-  "size": 32778472,
-  "sha256": "1d473104c781c051cb52a4824daa71b488841fac38f3ef4b0346c0b58e49723f",
-  "signature": "87c11fac6f888baae8b0b157dcf0f4514fb5cf6c0f4dfd54b1a65ca576bbc47110bdc1d48b20b991ef7785cf5f1dec44d5062186e12b5a1664a95edf0936d106"
+  "version": "1.4.34",
+  "date": "2026-12-27",
+  "title": "Window buttons two and two",
+  "notes": "- The window buttons now sit two and two on the PC: blue and green on the left, gold and red on the right.",
+  "file": "1.4.34/tex-suite-1.4.34-linux-x86_64.tar.xz",
+  "size": 32794668,
+  "sha256": "5b29e1176417f4e70d5f0c928cab61f8aae425b1a942ef01dc4514523f2f938b",
+  "signature": "7b0d266e9a4ca87f2c1a1ebe94303dceef6dcb256b0d52b5cd1037e6a2f3602f3cb3323c4f7a1f81a37ae6f90eb4adc4a87cd88c66f2984847e88f81b759f10e"
 }

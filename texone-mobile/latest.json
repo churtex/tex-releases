@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.33",
-  "date": "2026-12-26",
-  "notes": "- Home shows a line when an update is ready. Tap it to see what is new.\n- Later hides the line. The Update button stays beside the name.\n- The four squares are now round dots.",
-  "file": "1.4.33/texone-1.4.33-arm64.apk",
+  "version": "1.4.34",
+  "date": "2026-12-27",
+  "notes": "- The window buttons now sit two and two on the PC: blue and green on the left, gold and red on the right.",
+  "file": "1.4.34/texone-1.4.34-arm64.apk",
   "size": 34980795,
-  "sha256": "5e7cf7709a0d8204440242173fcc0720761858b27ecafead1025475ce2bd4234",
-  "signature": "4697f5ae7a92350fb6514361ef9ceeb97501e3b05c137244082a0d3498082fe88aa9148e07b8f3a14b23075946ea4a04671f7694dcc0ffaaef17d7810daf5b01"
+  "sha256": "30fc55eb18c8eccc9c4172f430520cf47aec3210f74067db2112333f08023e5e",
+  "signature": "2f2e5496ef27580ac43aaca7fc816e12a83edf5975dfb7a64115bf3be97ac1291ae6626327aa804afab3502deb37492723d5c512fb2cc89a50c7d1e590c1450a"
 }
