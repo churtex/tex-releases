@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.34",
+  "version": "1.4.35",
   "date": "2026-12-27",
-  "notes": "- The window buttons now sit two and two on the PC: blue and green on the left, gold and red on the right.",
-  "file": "1.4.34/texone-1.4.34-arm64.apk",
-  "size": 34980795,
-  "sha256": "30fc55eb18c8eccc9c4172f430520cf47aec3210f74067db2112333f08023e5e",
-  "signature": "2f2e5496ef27580ac43aaca7fc816e12a83edf5975dfb7a64115bf3be97ac1291ae6626327aa804afab3502deb37492723d5c512fb2cc89a50c7d1e590c1450a"
+  "notes": "- An Update button now opens the Updates page, where you read what is new first. Nothing starts until you press Update now.\n- What is new stands above the buttons on the Updates page.\n- The four window buttons on the PC are together at the top right, and bigger.\n- The soft glow in each button's own colour is back when you point at it.\n- New: Tasks, in Tools. Write a task, click its circle when it is done, and it goes to Done. Add a day or details if you want; everything stays on your device.\n- On the PC, a waiting update now shows in the same red line as on the phone, on every tab. Press Later and it becomes a small button at the top.",
+  "file": "1.4.35/texone-1.4.35-arm64.apk",
+  "size": 35046331,
+  "sha256": "c7413b29760b36797d470ac5083929057a38b7c66bc60c649b05dae128989a1f",
+  "signature": "6645b9bbce00f0691ab130d9e7fcdf435de5e7a5d00b2c830c9dc1c4947750b38dca7a273c4f8efd25a75e5e2d324fe38bf11910b0edbbe468009a916b05e70b"
 }

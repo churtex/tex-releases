@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.34",
+  "version": "1.4.35",
   "date": "2026-12-27",
-  "title": "Window buttons two and two",
-  "notes": "- The window buttons now sit two and two on the PC: blue and green on the left, gold and red on the right.",
-  "file": "1.4.34/tex-suite-1.4.34-linux-x86_64.tar.xz",
-  "size": 32794668,
-  "sha256": "5b29e1176417f4e70d5f0c928cab61f8aae425b1a942ef01dc4514523f2f938b",
-  "signature": "7b0d266e9a4ca87f2c1a1ebe94303dceef6dcb256b0d52b5cd1037e6a2f3602f3cb3323c4f7a1f81a37ae6f90eb4adc4a87cd88c66f2984847e88f81b759f10e"
+  "title": "The red update line on the PC, and Tasks",
+  "notes": "- An Update button now opens the Updates page, where you read what is new first. Nothing starts until you press Update now.\n- What is new stands above the buttons on the Updates page.\n- The four window buttons on the PC are together at the top right, and bigger.\n- The soft glow in each button's own colour is back when you point at it.\n- New: Tasks, in Tools. Write a task, click its circle when it is done, and it goes to Done. Add a day or details if you want; everything stays on your device.\n- On the PC, a waiting update now shows in the same red line as on the phone, on every tab. Press Later and it becomes a small button at the top.",
+  "file": "1.4.35/tex-suite-1.4.35-linux-x86_64.tar.xz",
+  "size": 32844492,
+  "sha256": "4da03f10439a332407f7d5eac249e48e86d53829f7ce142ffcd1393bc4a0caef",
+  "signature": "4f75d00c03ab1cf40a1fcc06565c0282c7f14eb70d363d05e7cb3e449534104227a7783d184927a12d8cf1e4a6b3b067cd1b95a120319d9677c3206c9eb4e907"
 }
