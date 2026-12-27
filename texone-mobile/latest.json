@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.35",
+  "version": "1.4.36",
   "date": "2026-12-27",
-  "notes": "- An Update button now opens the Updates page, where you read what is new first. Nothing starts until you press Update now.\n- What is new stands above the buttons on the Updates page.\n- The four window buttons on the PC are together at the top right, and bigger.\n- The soft glow in each button's own colour is back when you point at it.\n- New: Tasks, in Tools. Write a task, click its circle when it is done, and it goes to Done. Add a day or details if you want; everything stays on your device.\n- On the PC, a waiting update now shows in the same red line as on the phone, on every tab. Press Later and it becomes a small button at the top.",
-  "file": "1.4.35/texone-1.4.35-arm64.apk",
-  "size": 35046331,
-  "sha256": "c7413b29760b36797d470ac5083929057a38b7c66bc60c649b05dae128989a1f",
-  "signature": "6645b9bbce00f0691ab130d9e7fcdf435de5e7a5d00b2c830c9dc1c4947750b38dca7a273c4f8efd25a75e5e2d324fe38bf11910b0edbbe468009a916b05e70b"
+  "notes": "- The four window buttons on the PC are small again, still in one row at the top right.\n- A new tab in TexSurf has soft, slowly moving colours behind it instead of the wave.\n- The quick links stand in the middle between the search box and Play TexType.\n- The update line has the soft gradient of the daily reading card.\n- Texai has one icon everywhere: the robot, on Home, in lists and in the quick links too.",
+  "file": "1.4.36/texone-1.4.36-arm64.apk",
+  "size": 35042235,
+  "sha256": "b442e75e1533dece8ab908ec84cd9c5442af5b68bde711d708447569440cec10",
+  "signature": "d4f35c963b86c5ec18c9b3328737508b8d7270db1b1328fba64ba2012dd6bc3958c269140110a1b66144924d383bac5c287da05d61dfbf550580a7d3d625000b"
 }
