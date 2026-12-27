@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.36",
+  "version": "1.4.37",
   "date": "2026-12-27",
-  "notes": "- The four window buttons on the PC are small again, still in one row at the top right.\n- A new tab in TexSurf has soft, slowly moving colours behind it instead of the wave.\n- The quick links stand in the middle between the search box and Play TexType.\n- The update line has the soft gradient of the daily reading card.\n- Texai has one icon everywhere: the robot, on Home, in lists and in the quick links too.",
-  "file": "1.4.36/texone-1.4.36-arm64.apk",
-  "size": 35042235,
-  "sha256": "b442e75e1533dece8ab908ec84cd9c5442af5b68bde711d708447569440cec10",
-  "signature": "d4f35c963b86c5ec18c9b3328737508b8d7270db1b1328fba64ba2012dd6bc3958c269140110a1b66144924d383bac5c287da05d61dfbf550580a7d3d625000b"
+  "notes": "- The compass now points to true north, the north on maps. Before, it showed magnetic north, a few degrees off.\n- Leaning the phone no longer turns the compass reading.\n- In Tanzania, choose your nearest town in the compass settings (the gear) for an exact reading. You can also switch back to magnetic north there.\n- TexOne names itself and its version when it talks to TexChain.\n- Text is sharp on every phone, old ones too. Before, some phones showed blurry letters, wrong letters and small marks.",
+  "file": "1.4.37/texone-1.4.37-arm64.apk",
+  "size": 35058619,
+  "sha256": "c26f0cfbbeef5eebf240731f5ba083488d7f374b3d018756fdfdefb595d2d618",
+  "signature": "4d0c50bb6d81bfc933b317d7efc277fae9999b8365db67ab237a22c6ea7144f683acfd390cc3d868b1815aef3a2b2c921aa4e0056649dd7acea645afcb54f400"
 }

@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.36",
+  "version": "1.4.37",
   "date": "2026-12-27",
-  "title": "Small window buttons, soft new tab, one Texai robot",
-  "notes": "- The four window buttons on the PC are small again, still in one row at the top right.\n- A new tab in TexSurf has soft, slowly moving colours behind it instead of the wave.\n- The quick links stand in the middle between the search box and Play TexType.\n- The update line has the soft gradient of the daily reading card.\n- Texai has one icon everywhere: the robot, on Home, in lists and in the quick links too.",
-  "file": "1.4.36/tex-suite-1.4.36-linux-x86_64.tar.xz",
-  "size": 32832436,
-  "sha256": "048c4aa00fddbbbd6252e007e19b39f93dd4397cfaac04dddb662fc530097b96",
-  "signature": "08efecb12cecb09344283596e51ef64faaf066d96b5a45f959a4b9913e36d80cc7bc6deb0a7fdc8863376789058b83218bb8a943ced3bc7bd1c1c8dc0493730e"
+  "title": "TexOne 1.4.37: sharp text, true north compass",
+  "notes": "- The compass now points to true north, the north on maps. Before, it showed magnetic north, a few degrees off.\n- Leaning the phone no longer turns the compass reading.\n- In Tanzania, choose your nearest town in the compass settings (the gear) for an exact reading. You can also switch back to magnetic north there.\n- TexOne names itself and its version when it talks to TexChain.\n- Text is sharp on every phone, old ones too. Before, some phones showed blurry letters, wrong letters and small marks.",
+  "file": "1.4.37/tex-suite-1.4.37-linux-x86_64.tar.xz",
+  "size": 32842632,
+  "sha256": "84a94e725defc6576c87db9a7d01cb3115265d3380fb5bd6ea63d629bb7ae3e4",
+  "signature": "8b0d58d124eaab951bcc399519c72580b2c68ad5b920f2d6007ca84bfe32cce85efc41a8192f42d448e2cc923a76dc14ba30fe9223f22479c6196feb4ea34b01"
 }
