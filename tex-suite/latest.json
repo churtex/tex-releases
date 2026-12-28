@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.38",
+  "version": "1.4.39",
   "date": "2026-12-28",
-  "title": "TexOne 1.4.38: safer sign-in",
-  "notes": "- Sign-in screens can no longer be covered by another app's fake screen.\n- The 24 words are wiped from the clipboard soon after you copy them.\n- After 5 wrong PINs, each new try waits a little longer.\n- A rooted phone now gets a clear warning.\n- If saving fails, your old file stays safe.\n- The support email now carries the crash code, so problems are found faster.",
-  "file": "1.4.38/tex-suite-1.4.38-linux-x86_64.tar.xz",
-  "size": 32841568,
-  "sha256": "27f89d78e96726853afbc3faf76421e63aabd98a3e5297f52cb41b1035e81143",
-  "signature": "d17301f4be6c3984b255c6950732c488c7114a1576019a8fd2b4c4ce92c66e8233b2d324a8a1ee0520a98083704022da7007db2d316b37da3acd68eca4e59501"
+  "title": "TexOne 1.4.39: true compass",
+  "notes": "- Compass: north is now worked out from the magnet sensor and gravity, checked against the earth's field for your town. It no longer drifts off by many degrees.\n- Compass: a new card warns you when metal or a magnet (like a magnetic case) is near.\n- Compass: if the reading is unsure, it asks you to wave the phone in a figure eight.",
+  "file": "1.4.39/tex-suite-1.4.39-linux-x86_64.tar.xz",
+  "size": 32864440,
+  "sha256": "b74f8d3ab4ab20613bce205a721aa949b000368c28b21aa12758d3b5d80bdd1f",
+  "signature": "944a5ac9bb2b25ba3640c9267559e5f4d601edcacfeca235ddb72fecedbe0cb3a12756dc2153fc869b65f3cda2d56393015c36287af9a11d500805a85c65ee0a"
 }
