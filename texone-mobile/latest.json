@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.44",
+  "version": "1.4.45",
   "date": "2026-12-28",
-  "notes": "- Today's reading is alive: stars drift and twinkle, mist passes between the mountains and now and then a star falls. Every day of the week has its own sky, and the mountains are new every day.\n- On a computer, the On-Grid switch at the bottom plants a seed on TexChain when you turn it on, and stops it when you turn it off.\n- The face at the top blinks and looks around by itself, no longer after the mouse.\n- Touch typing asks for a connected keyboard, by Bluetooth or cable, and opens as soon as it is there.\n- The four dots at the top right are a little larger.",
-  "file": "1.4.44/texone-1.4.44-arm64.apk",
-  "size": 37008394,
-  "sha256": "d6bec8b2209460611e25f8e507411f0929edb1f5ac30534e3724a63bc6c41ea3",
-  "signature": "4f76512b63499bd339db78564efe7487f70f280bc95bf6c69791e1378bfcd9e44c6849a47acaf0d231269aaed3ccf7973487ebc78d4c28fd5a75d785a6d3500c"
+  "notes": "- Sound Check, new in Tools: see the pitch, the loudness and the tone of a room, and which note howls when the speakers feed back. It listens to one voice, a choir, or a choir with music.\n- Tuner, new in Tools: for guitar, bass, strings, keys, brass, woodwind and voice. Play one string and it shows how far off you are.\n- Voice Studio, new in Tools: finds your lowest and highest note, then trains your voice with warm-ups, breath, ear and agility exercises.\n- All three work on the phone and on the computer. The microphone is on only while you use them, and nothing is recorded.",
+  "file": "1.4.45/texone-1.4.45-arm64.apk",
+  "size": 37245962,
+  "sha256": "184ae26dc3489a64cbea5a2bdf9678d66ebf44ca8ca3677b476fc5a73acf5e40",
+  "signature": "5fbcdbd0b6cb0d3069f68b22fb43e471072b929ec7bbc98d12908530453604aeb283b93a0366211d12e81b54a095598a8bc99c783d9828669a2ce97f1d844d03"
 }
