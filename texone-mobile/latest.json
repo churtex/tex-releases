@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.39",
+  "version": "1.4.40",
   "date": "2026-12-28",
-  "notes": "- Compass: north is now worked out from the magnet sensor and gravity, checked against the earth's field for your town. It no longer drifts off by many degrees.\n- Compass: a new card warns you when metal or a magnet (like a magnetic case) is near.\n- Compass: if the reading is unsure, it asks you to wave the phone in a figure eight.",
-  "file": "1.4.39/texone-1.4.39-arm64.apk",
-  "size": 35083195,
-  "sha256": "2bbe4e7931a400e077a288bbdaf13f312f54852e820a6e443d01ecae175d6f70",
-  "signature": "2ace5ece5efb4025ff297b90c4cdbe77dcbc2b7b18b60c83867569396e63b7cb45694fd33168b7428cdbcd1ca59ab892d0cf9f755a728f54ff37b7b2e3154f01"
+  "notes": "- Compass: no more \"metal nearby\" warning all the time. Small differences in the reading are normal now; it only warns when the field is far off.\n- Before the compass is calibrated it asks you to wave the phone, not about metal.\n- The metal card shows the reading and what the earth's field is where you are.",
+  "file": "1.4.40/texone-1.4.40-arm64.apk",
+  "size": 35079099,
+  "sha256": "17e851f166a3234794106e66375e165a8377b851994d64fb709cef3de34040db",
+  "signature": "a650415f95033bd8843fd3f9334132fd54310d98db44ed9e3f37d0936388a921857fdad3717e34598fcee0b3e4c24d983c38a72651dc0fadaf228cded11fc30b"
 }

@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.39",
+  "version": "1.4.40",
   "date": "2026-12-28",
-  "title": "TexOne 1.4.39: true compass",
-  "notes": "- Compass: north is now worked out from the magnet sensor and gravity, checked against the earth's field for your town. It no longer drifts off by many degrees.\n- Compass: a new card warns you when metal or a magnet (like a magnetic case) is near.\n- Compass: if the reading is unsure, it asks you to wave the phone in a figure eight.",
-  "file": "1.4.39/tex-suite-1.4.39-linux-x86_64.tar.xz",
-  "size": 32864440,
-  "sha256": "b74f8d3ab4ab20613bce205a721aa949b000368c28b21aa12758d3b5d80bdd1f",
-  "signature": "944a5ac9bb2b25ba3640c9267559e5f4d601edcacfeca235ddb72fecedbe0cb3a12756dc2153fc869b65f3cda2d56393015c36287af9a11d500805a85c65ee0a"
+  "title": "Compass: no more false metal warnings",
+  "notes": "- Compass: no more \"metal nearby\" warning all the time. Small differences in the reading are normal now; it only warns when the field is far off.\n- Before the compass is calibrated it asks you to wave the phone, not about metal.\n- The metal card shows the reading and what the earth's field is where you are.",
+  "file": "1.4.40/tex-suite-1.4.40-linux-x86_64.tar.xz",
+  "size": 32845864,
+  "sha256": "f2dc9c155e5f6588d61005b5f8e39016bddeae7381866841222dd2ce41fa54ae",
+  "signature": "d010fba6a91e811bb3af74915814391f31872bc2e035acd91e229a4beb29a69e4df2d0296ca973476b7b05532fd3a8d3f6e7a9afc36292007f718c4c4b1a560c"
 }
