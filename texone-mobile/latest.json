@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.37",
-  "date": "2026-12-27",
-  "notes": "- The compass now points to true north, the north on maps. Before, it showed magnetic north, a few degrees off.\n- Leaning the phone no longer turns the compass reading.\n- In Tanzania, choose your nearest town in the compass settings (the gear) for an exact reading. You can also switch back to magnetic north there.\n- TexOne names itself and its version when it talks to TexChain.\n- Text is sharp on every phone, old ones too. Before, some phones showed blurry letters, wrong letters and small marks.",
-  "file": "1.4.37/texone-1.4.37-arm64.apk",
-  "size": 35058619,
-  "sha256": "c26f0cfbbeef5eebf240731f5ba083488d7f374b3d018756fdfdefb595d2d618",
-  "signature": "4d0c50bb6d81bfc933b317d7efc277fae9999b8365db67ab237a22c6ea7144f683acfd390cc3d868b1815aef3a2b2c921aa4e0056649dd7acea645afcb54f400"
+  "version": "1.4.38",
+  "date": "2026-12-28",
+  "notes": "- Sign-in screens can no longer be covered by another app's fake screen.\n- The 24 words are wiped from the clipboard soon after you copy them.\n- After 5 wrong PINs, each new try waits a little longer.\n- A rooted phone now gets a clear warning.\n- If saving fails, your old file stays safe.\n- The support email now carries the crash code, so problems are found faster.",
+  "file": "1.4.38/texone-1.4.38-arm64.apk",
+  "size": 35079099,
+  "sha256": "ae44c22d4d0bd3bcbba3ac9118f6376ce50d00f9f6f3f7896f85e39e9cd1bdc3",
+  "signature": "5644396535ebb6c6c9eeb3d96c4508bedb23f82f2ab18fd34310e04c0b44b975091e5433fc1ae223ae814a46cc986a0f7a0144531dd0a7e1bcf873b658c55d0d"
 }
