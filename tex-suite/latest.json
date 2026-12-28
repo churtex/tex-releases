@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.41",
+  "version": "1.4.43",
   "date": "2026-12-28",
-  "title": "Daily reading: a new two-year Bible plan",
-  "notes": "- Daily reading: a new two-year Bible plan. It starts on 1 January with John 1 and ends with Revelation 22, every verse once, about seven minutes a day.\n- The New Testament now comes round at least once a month, between the stories of the Old Testament.\n- Holy Week readings stand beside the day's own reading at Easter.\n- Papers: one Anivo plan with both years, to print once and use again and again.",
-  "file": "1.4.41/tex-suite-1.4.41-linux-x86_64.tar.xz",
-  "size": 32826944,
-  "sha256": "d1562bd4d3fed5dfb8bf5547e9a3639df6c7f1c121f113ae6b31854f0f22373c",
-  "signature": "8fb35083236558e5ad1089606278dd63639f6f3906835b33bf972bd0db9094a79cdc214dc48a650c14710bd832d2974e2b56c58f0ce6a054714d21cf739e8601"
+  "title": "One look on computer and phone",
+  "notes": "- A new look, the same on computer and phone: Home, Bible, Library, Chat and Tools, with coloured tiles and a sunrise behind the day's reading.\n- Tools: a world map that works without internet, world clocks, sunrise and moon, a unit converter, Morse and radio signals, first aid, safe water, storage and packing lists.\n- Library: your own music categories and playlists, and songs that follow each other. On a computer, films and songs now play inside TexOne.\n- On a computer, Library can make your videos smaller to save space. A video is only replaced when the smaller copy has passed its check.\n- Password lock: if you want a second lock, turn it on in Settings. It uses your account password, and TexOne tells you if that password is on its list of leaked ones.\n- Bible: the King James text was compared with the Cambridge edition and corrected in 483 verses.",
+  "file": "1.4.43/tex-suite-1.4.43-linux-x86_64.tar.xz",
+  "size": 55641300,
+  "sha256": "7fcc30f015b316165bb1c6bf5102b6231b5a5fd586e2fec5e639687d6ecf2b9c",
+  "signature": "584f4934a215edd98ebaf3eaaec85db9a87851c9b3d96503d5d7f78f924469ca333053adc33340bc53f75676c875246600ad81e3b29f988db24313ccc3421f04"
 }

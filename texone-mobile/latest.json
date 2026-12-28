@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.41",
+  "version": "1.4.43",
   "date": "2026-12-28",
-  "notes": "- Daily reading: a new two-year Bible plan. It starts on 1 January with John 1 and ends with Revelation 22, every verse once, about seven minutes a day.\n- The New Testament now comes round at least once a month, between the stories of the Old Testament.\n- Holy Week readings stand beside the day's own reading at Easter.\n- Papers: one Anivo plan with both years, to print once and use again and again.",
-  "file": "1.4.41/texone-1.4.41-arm64.apk",
-  "size": 35066890,
-  "sha256": "6a0a0a575f9ead64d3d11ceb8f3dd9edf6c7ad361a4992dce7855e81c89303f3",
-  "signature": "733124c0597c07e31790dae472e39be7524d4a1329f8a3f48b188cac02269b0bff0881195a43c4d9bb60d062a5ef3d1f821f2c3c8bb02284ff9351440d544d09"
+  "notes": "- A new look, the same on computer and phone: Home, Bible, Library, Chat and Tools, with coloured tiles and a sunrise behind the day's reading.\n- Tools: a world map that works without internet, world clocks, sunrise and moon, a unit converter, Morse and radio signals, first aid, safe water, storage and packing lists.\n- Library: your own music categories and playlists, and songs that follow each other. On a computer, films and songs now play inside TexOne.\n- On a computer, Library can make your videos smaller to save space. A video is only replaced when the smaller copy has passed its check.\n- Password lock: if you want a second lock, turn it on in Settings. It uses your account password, and TexOne tells you if that password is on its list of leaked ones.\n- Bible: the King James text was compared with the Cambridge edition and corrected in 483 verses.",
+  "file": "1.4.43/texone-1.4.43-arm64.apk",
+  "size": 37004298,
+  "sha256": "f301d314d8c4f53a53986446d89569ba9d9af93fb804f4029974d025b2dca850",
+  "signature": "c4223591c19b46fdd5149e83709df20950016eab4321f38a600bec2777829484f03ca64b3fef8b464ab67786f84f41fba88b9cc185077a27b2443abd94e78909"
 }
