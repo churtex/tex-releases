@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.40",
+  "version": "1.4.41",
   "date": "2026-12-28",
-  "notes": "- Compass: no more \"metal nearby\" warning all the time. Small differences in the reading are normal now; it only warns when the field is far off.\n- Before the compass is calibrated it asks you to wave the phone, not about metal.\n- The metal card shows the reading and what the earth's field is where you are.",
-  "file": "1.4.40/texone-1.4.40-arm64.apk",
-  "size": 35079099,
-  "sha256": "17e851f166a3234794106e66375e165a8377b851994d64fb709cef3de34040db",
-  "signature": "a650415f95033bd8843fd3f9334132fd54310d98db44ed9e3f37d0936388a921857fdad3717e34598fcee0b3e4c24d983c38a72651dc0fadaf228cded11fc30b"
+  "notes": "- Daily reading: a new two-year Bible plan. It starts on 1 January with John 1 and ends with Revelation 22, every verse once, about seven minutes a day.\n- The New Testament now comes round at least once a month, between the stories of the Old Testament.\n- Holy Week readings stand beside the day's own reading at Easter.\n- Papers: one Anivo plan with both years, to print once and use again and again.",
+  "file": "1.4.41/texone-1.4.41-arm64.apk",
+  "size": 35066890,
+  "sha256": "6a0a0a575f9ead64d3d11ceb8f3dd9edf6c7ad361a4992dce7855e81c89303f3",
+  "signature": "733124c0597c07e31790dae472e39be7524d4a1329f8a3f48b188cac02269b0bff0881195a43c4d9bb60d062a5ef3d1f821f2c3c8bb02284ff9351440d544d09"
 }
