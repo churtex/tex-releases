@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.43",
+  "version": "1.4.44",
   "date": "2026-12-28",
-  "title": "One look on computer and phone",
-  "notes": "- A new look, the same on computer and phone: Home, Bible, Library, Chat and Tools, with coloured tiles and a sunrise behind the day's reading.\n- Tools: a world map that works without internet, world clocks, sunrise and moon, a unit converter, Morse and radio signals, first aid, safe water, storage and packing lists.\n- Library: your own music categories and playlists, and songs that follow each other. On a computer, films and songs now play inside TexOne.\n- On a computer, Library can make your videos smaller to save space. A video is only replaced when the smaller copy has passed its check.\n- Password lock: if you want a second lock, turn it on in Settings. It uses your account password, and TexOne tells you if that password is on its list of leaked ones.\n- Bible: the King James text was compared with the Cambridge edition and corrected in 483 verses.",
-  "file": "1.4.43/tex-suite-1.4.43-linux-x86_64.tar.xz",
-  "size": 55641300,
-  "sha256": "7fcc30f015b316165bb1c6bf5102b6231b5a5fd586e2fec5e639687d6ecf2b9c",
-  "signature": "584f4934a215edd98ebaf3eaaec85db9a87851c9b3d96503d5d7f78f924469ca333053adc33340bc53f75676c875246600ad81e3b29f988db24313ccc3421f04"
+  "title": "Seven living skies",
+  "notes": "- Today's reading is alive: stars drift and twinkle, mist passes between the mountains and now and then a star falls. Every day of the week has its own sky, and the mountains are new every day.\n- On a computer, the On-Grid switch at the bottom plants a seed on TexChain when you turn it on, and stops it when you turn it off.\n- The face at the top blinks and looks around by itself, no longer after the mouse.\n- Touch typing asks for a connected keyboard, by Bluetooth or cable, and opens as soon as it is there.\n- The four dots at the top right are a little larger.",
+  "file": "1.4.44/tex-suite-1.4.44-linux-x86_64.tar.xz",
+  "size": 55658732,
+  "sha256": "5d8130e423025e5d25cdbc4468db90a5a9822fd6410cc945c0a8e5a31d260f30",
+  "signature": "662af4ac7d0d8349eb3a332b652258444f8bbfb308d143d6682fd32bb2565b9c357c141bb91cd19522e964fa77588536e9ae5487fa33382c0211f81149f12c05"
 }

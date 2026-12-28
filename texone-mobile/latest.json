@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.43",
+  "version": "1.4.44",
   "date": "2026-12-28",
-  "notes": "- A new look, the same on computer and phone: Home, Bible, Library, Chat and Tools, with coloured tiles and a sunrise behind the day's reading.\n- Tools: a world map that works without internet, world clocks, sunrise and moon, a unit converter, Morse and radio signals, first aid, safe water, storage and packing lists.\n- Library: your own music categories and playlists, and songs that follow each other. On a computer, films and songs now play inside TexOne.\n- On a computer, Library can make your videos smaller to save space. A video is only replaced when the smaller copy has passed its check.\n- Password lock: if you want a second lock, turn it on in Settings. It uses your account password, and TexOne tells you if that password is on its list of leaked ones.\n- Bible: the King James text was compared with the Cambridge edition and corrected in 483 verses.",
-  "file": "1.4.43/texone-1.4.43-arm64.apk",
-  "size": 37004298,
-  "sha256": "f301d314d8c4f53a53986446d89569ba9d9af93fb804f4029974d025b2dca850",
-  "signature": "c4223591c19b46fdd5149e83709df20950016eab4321f38a600bec2777829484f03ca64b3fef8b464ab67786f84f41fba88b9cc185077a27b2443abd94e78909"
+  "notes": "- Today's reading is alive: stars drift and twinkle, mist passes between the mountains and now and then a star falls. Every day of the week has its own sky, and the mountains are new every day.\n- On a computer, the On-Grid switch at the bottom plants a seed on TexChain when you turn it on, and stops it when you turn it off.\n- The face at the top blinks and looks around by itself, no longer after the mouse.\n- Touch typing asks for a connected keyboard, by Bluetooth or cable, and opens as soon as it is there.\n- The four dots at the top right are a little larger.",
+  "file": "1.4.44/texone-1.4.44-arm64.apk",
+  "size": 37008394,
+  "sha256": "d6bec8b2209460611e25f8e507411f0929edb1f5ac30534e3724a63bc6c41ea3",
+  "signature": "4f76512b63499bd339db78564efe7487f70f280bc95bf6c69791e1378bfcd9e44c6849a47acaf0d231269aaed3ccf7973487ebc78d4c28fd5a75d785a6d3500c"
 }
