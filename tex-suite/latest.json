@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.48",
+  "version": "1.4.49",
   "date": "2026-12-29",
-  "title": "Daily seeding report, Background Seeding on phones",
-  "notes": "- Daily report: what seeding used of your device, by day, 7 days and 30 days: time, processor, memory, internet, heat, and how much of the battery (an estimate, and it says how it was worked out). It stays on your device.\n- Background Seeding is back on phones, off until you turn it on. While it is off, seeding pauses the moment you leave TexOne and carries on when you come back.\n- The seed card shows today's figures, with History and Daily report side by side.",
-  "file": "1.4.48/tex-suite-1.4.48-linux-x86_64.tar.xz",
-  "size": 56189452,
-  "sha256": "eda01d6d614b56558f5f6ddd1ff7bdfc64da3911ca1313c89117aae5ec59c134",
-  "signature": "70e9feea9850f0c0a7f74b456eb2ba280e4455d0a3e2f1b5b572694463f1fac46ca0e0a4fa0f9ad827a4fe6b2f4e74695310380c34054e325164714400ac1c02"
+  "title": "New Tools, Calendar, Loading TexChain",
+  "notes": "- Tools has a new look: cards you flick through on phones, tiles on computers.\n- New: Calendar, with reminders that come even when TexOne is closed.\n- Morse no longer freezes TexOne, and if any tool ever stops answering, TexOne closes itself and opens again.\n- The first time you seed, TexOne shows \"Loading TexChain\" with a percentage, not a count of blocks.\n- Seeding keeps a much smaller copy of TexChain. Old copies shrink by themselves the first time you seed.",
+  "file": "1.4.49/tex-suite-1.4.49-linux-x86_64.tar.xz",
+  "size": 55218224,
+  "sha256": "e78e679216ed8d74e17105a607acc73305e6b0f2377670ec5e7acc6d61fe5b1a",
+  "signature": "38861d81b00871f71a4caa308c2c69c1c96208f63d657d19c863eab4bf97769cedf1c610e87ebc7b34e1f7df88610773d704232f3dfe18d7602ea49fab91360f"
 }
