@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.47",
+  "version": "1.4.48",
   "date": "2026-12-29",
-  "title": "Five tools, and films play without speakers",
-  "notes": "- Tools now shows five: Calculator, Compass, Sound Check, Tuner and Voice Studio. The others, Clock and Morse among them, are put away for now and come back when they are ready.\n- Films and videos now play, without sound, on a computer that has no speakers or headphones. Before, they did not open.\n- The same version is now on Android, Linux and Windows.",
-  "file": "1.4.47/tex-suite-1.4.47-linux-x86_64.tar.xz",
-  "size": 56156308,
-  "sha256": "7a4edd708b424afa26fcc743fc8fa1384c5e0a0a7aa651201b9a1c3225ca2c29",
-  "signature": "296f669e64f293cfa9686f75dce370b22701ebbdb21945bd2e94504ef13e7970b0f1c071d4b238840fe34608e25dbecd712d974726b23ccfd9f39781aae47c03"
+  "title": "Daily seeding report, Background Seeding on phones",
+  "notes": "- Daily report: what seeding used of your device, by day, 7 days and 30 days: time, processor, memory, internet, heat, and how much of the battery (an estimate, and it says how it was worked out). It stays on your device.\n- Background Seeding is back on phones, off until you turn it on. While it is off, seeding pauses the moment you leave TexOne and carries on when you come back.\n- The seed card shows today's figures, with History and Daily report side by side.",
+  "file": "1.4.48/tex-suite-1.4.48-linux-x86_64.tar.xz",
+  "size": 56189452,
+  "sha256": "eda01d6d614b56558f5f6ddd1ff7bdfc64da3911ca1313c89117aae5ec59c134",
+  "signature": "70e9feea9850f0c0a7f74b456eb2ba280e4455d0a3e2f1b5b572694463f1fac46ca0e0a4fa0f9ad827a4fe6b2f4e74695310380c34054e325164714400ac1c02"
 }

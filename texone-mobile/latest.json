@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.47",
+  "version": "1.4.48",
   "date": "2026-12-29",
-  "notes": "- Tools now shows five: Calculator, Compass, Sound Check, Tuner and Voice Studio. The others, Clock and Morse among them, are put away for now and come back when they are ready.\n- Films and videos now play, without sound, on a computer that has no speakers or headphones. Before, they did not open.\n- The same version is now on Android, Linux and Windows.",
-  "file": "1.4.47/texone-1.4.47-arm64.apk",
-  "size": 37708810,
-  "sha256": "1239767d2cc98711784a26604376d3e4ffd880c993e1a3172ced7e07ad5fa0c4",
-  "signature": "63647809c7138061842cbc6f17cb5248194492e02f2fa8b039baa120e6435e44da81194b0259300e349efc07e915c23b3dd331cd6c4f57e030794a8fc9e76b00"
+  "notes": "- Daily report: what seeding used of your device, by day, 7 days and 30 days: time, processor, memory, internet, heat, and how much of the battery (an estimate, and it says how it was worked out). It stays on your device.\n- Background Seeding is back on phones, off until you turn it on. While it is off, seeding pauses the moment you leave TexOne and carries on when you come back.\n- The seed card shows today's figures, with History and Daily report side by side.",
+  "file": "1.4.48/texone-1.4.48-arm64.apk",
+  "size": 37749770,
+  "sha256": "2f3c16ad257674732ea727e9176be0dfa0bbffc699708cee1b1c013973b03aea",
+  "signature": "f8c0f318926912562de5912e245b81406aeb84e181d3c8ff745b8bebe48f6a9648eeb7eac9b90bb56bdd1cc688f9d1c88040fd4041324c40dcb9b9960ddc7b06"
 }
