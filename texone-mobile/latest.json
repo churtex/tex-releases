@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.48",
+  "version": "1.4.49",
   "date": "2026-12-29",
-  "notes": "- Daily report: what seeding used of your device, by day, 7 days and 30 days: time, processor, memory, internet, heat, and how much of the battery (an estimate, and it says how it was worked out). It stays on your device.\n- Background Seeding is back on phones, off until you turn it on. While it is off, seeding pauses the moment you leave TexOne and carries on when you come back.\n- The seed card shows today's figures, with History and Daily report side by side.",
-  "file": "1.4.48/texone-1.4.48-arm64.apk",
-  "size": 37749770,
-  "sha256": "2f3c16ad257674732ea727e9176be0dfa0bbffc699708cee1b1c013973b03aea",
-  "signature": "f8c0f318926912562de5912e245b81406aeb84e181d3c8ff745b8bebe48f6a9648eeb7eac9b90bb56bdd1cc688f9d1c88040fd4041324c40dcb9b9960ddc7b06"
+  "notes": "- Tools has a new look: cards you flick through on phones, tiles on computers.\n- New: Calendar, with reminders that come even when TexOne is closed.\n- Morse no longer freezes TexOne, and if any tool ever stops answering, TexOne closes itself and opens again.\n- The first time you seed, TexOne shows \"Loading TexChain\" with a percentage, not a count of blocks.\n- Seeding keeps a much smaller copy of TexChain. Old copies shrink by themselves the first time you seed.",
+  "file": "1.4.49/texone-1.4.49-arm64.apk",
+  "size": 37807114,
+  "sha256": "85d809c6baf66ed8c9234d8165fd425277632674c7d14c9331161135cecb5c86",
+  "signature": "41148c0271ef8b46f21ca21051cfd57c9647d08a4dfb5840c14472a6d4391389e30dc8e7a646415a86c05739e8f7cb83688213d0f74066881438340372e43706"
 }
