@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.46",
+  "version": "1.4.47",
   "date": "2026-12-29",
-  "title": "New Library, Clock and Morse",
-  "notes": "- A new Library: All Media is a wall of everything you have, and Videos, Music and Books open on a dark stage. Each type has three categories and one playlist of your own.\n- On a computer the Library also finds the videos, music, books, photos and documents in your own folders. They stay where they are.\n- Clock, new look: lit by the real sun, with stars at night, and TexChain time.\n- Morse: send a message with the torch, sound or the light of the screen. The screen stays on while it sends.\n- Using TexOne: short lessons in Cademy that show how things work.\n- The menus and the bell are tidier on the phone and the computer.\n- Compress makes only TexOne's own copies of videos smaller, never your originals.\n- Linked Devices: your daily reading is the same on up to four of your devices. You compare a number before one joins, choose which is the main one, and choose Live or only when you tap Sync. It is locked on your devices before it leaves, so our service cannot read it.\n- A recovery code brings your reading back if your devices are lost. Write it down: without it and without any device, the shared copy cannot be opened by anyone.",
-  "file": "1.4.46/tex-suite-1.4.46-linux-x86_64.tar.xz",
-  "size": 56179424,
-  "sha256": "931f423652bd1c4529aa0cad8e43403df03ec6c5423815eb927218b3422a2e30",
-  "signature": "553936117dc1a69858d5aa05ff0265f5f211413fb921721b148bd406482e80784444762ad68c03e4d03b2c1510059384336f30641a5fec3be48bc0878fe2bc03"
+  "title": "Five tools, and films play without speakers",
+  "notes": "- Tools now shows five: Calculator, Compass, Sound Check, Tuner and Voice Studio. The others, Clock and Morse among them, are put away for now and come back when they are ready.\n- Films and videos now play, without sound, on a computer that has no speakers or headphones. Before, they did not open.\n- The same version is now on Android, Linux and Windows.",
+  "file": "1.4.47/tex-suite-1.4.47-linux-x86_64.tar.xz",
+  "size": 56156308,
+  "sha256": "7a4edd708b424afa26fcc743fc8fa1384c5e0a0a7aa651201b9a1c3225ca2c29",
+  "signature": "296f669e64f293cfa9686f75dce370b22701ebbdb21945bd2e94504ef13e7970b0f1c071d4b238840fe34608e25dbecd712d974726b23ccfd9f39781aae47c03"
 }
