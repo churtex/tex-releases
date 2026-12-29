@@ -1,13 +1,13 @@
 {
- "app": "tex-suite",
- "version": "1.3.0",
- "date": "2026-12-16",
- "title": "Calm, and all in reach",
- "notes": "- **Today, first.** The Dashboard now opens with your day: a greeting, the date and the day of your reading plan.\n- **Your daily reading, one tap away.** Today's reading sits in one bright card with a Read button; once read, it says so.\n- **Your reading streak.** Days in a row you have read, with the last fourteen days marked and counted beside it.\n- **All your apps, right below.** The apps and Getting started follow Today on the same page.\n- **One calm search.** The search now sits in the middle of the top bar, the same height as every button beside it.\n- **Ctrl K, from anywhere.** Press Ctrl K on any page to jump straight into the search.\n- **A search box that never cuts a word.** Where the top bar is narrow, the box simply says Search.\n- **A footer on every page.** Your version, what TexOne has saved and whether the Vault is open, with Help, the Trust report and the copyright at the far right.\n- **No more lines from top to bottom.** The rail, the menu and the page now stand apart by their own colours, and the top bar's line runs across the whole window.\n- **A calm way in.** The start and lock screens are a plain, quiet surface with one card on it.\n- **No Internet, No Problem.** Our promise now greets you when you create your library.\n- **Smarter Tainment Insights.** Insights now notices how many days in a row you have played something, and how the last 30 days compare with the 30 before, only from your real plays.",
- "file": "1.3.0/tex-suite-1.3.0-windows-x86_64.tar.xz",
- "size": 86013756,
- "sha256": "6982add4e3351a27b81f1737cb6dcff991959bf0e6ed9376b9c82146f4d6b1eb",
- "signature": "903d0ab7a3c67a270d225f0c70dc9fe9fbc5b05e3c816785fae989f35a034b6af98062121d111321ae5d00baeb961e5032442070fa887259306236c5d72bb70a",
- "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.3.0/TexOne-Setup-1.3.0.msi",
- "setup_size": 109506560
+  "app": "tex-suite",
+  "version": "1.4.47",
+  "date": "2026-12-29",
+  "title": "The new TexOne for Windows",
+  "notes": "- A new Library: All Media is a wall of everything you have, and Videos, Music and Books open on a dark stage. Each type has three categories and one playlist of your own.\n- On a computer the Library also finds the videos, music, books, photos and documents in your own folders. They stay where they are.\n- Tools: calculator, compass, and the sound tools (Sound Check, Tuner and Voice Studio). More will come when they are ready.\n- Films and videos now play, without sound, on a computer that has no speakers or headphones. Before, they did not open.\n- The menus and the bell are tidier on the phone and the computer.\n- Compress makes only TexOne's own copies of videos smaller, never your originals.\n- Linked Devices: your daily reading is the same on up to four of your devices. You compare a number before one joins, choose which is the main one, and choose Live or only when you tap Sync. It is locked on your devices before it leaves, so our service cannot read it.\n- A recovery code brings your reading back if your devices are lost. Write it down: without it and without any device, the shared copy cannot be opened by anyone.\n- On Windows: TexSurf, the browser, is not here yet. Links open in your own browser.",
+  "file": "1.4.47/tex-suite-1.4.47-windows-x86_64.tar.xz",
+  "size": 45099428,
+  "sha256": "eb974e69f0dd0fefd0605db1a7bc4f6a49507b91ad84445d5d4144b14114eed7",
+  "signature": "094ae9e4ac8f6ce917069a98cd7c050a747ef1092eb9a65d0ebfa9f37c4276af0d0994d46fa4f8efc5bc2f378fa2e04ca8f1fb5679e378b0c0ca54efb1540109",
+  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.47/TexOne-Setup-1.4.47.msi",
+  "setup_size": 62156800
 }
