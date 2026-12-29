@@ -1,13 +1,13 @@
 {
   "app": "tex-suite",
-  "version": "1.4.48",
+  "version": "1.4.49",
   "date": "2026-12-29",
-  "title": "Daily seeding report, Background Seeding on phones",
-  "notes": "- Daily report: what seeding used of your device, by day, 7 days and 30 days: time, processor, memory, internet, heat, and how much of the battery (an estimate, and it says how it was worked out). It stays on your device.\n- Background Seeding is back on phones, off until you turn it on. While it is off, seeding pauses the moment you leave TexOne and carries on when you come back.\n- The seed card shows today's figures, with History and Daily report side by side.",
-  "file": "1.4.48/tex-suite-1.4.48-windows-x86_64.tar.xz",
-  "size": 45127748,
-  "sha256": "5ab5c28fe858201970f29c4484cfbc64619c8a175709dd3345bb7748a033dbd5",
-  "signature": "3ab02d9e1ad395133a1bb3591f1288f7715e54c06e2a0af5cb0e494ab28fcfbd279c6ef67022ac1ec3a65bccd8cf32bbf8e1bc842b36a71212e474593240b70e",
-  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.48/TexOne-Setup-1.4.48.msi",
-  "setup_size": 62193664
+  "title": "New Tools, Calendar, Loading TexChain",
+  "notes": "- Tools has a new look: cards you flick through on phones, tiles on computers.\n- New: Calendar, with reminders that come even when TexOne is closed.\n- Morse no longer freezes TexOne, and if any tool ever stops answering, TexOne closes itself and opens again.\n- The first time you seed, TexOne shows \"Loading TexChain\" with a percentage, not a count of blocks.\n- Seeding keeps a much smaller copy of TexChain. Old copies shrink by themselves the first time you seed.",
+  "file": "1.4.49/tex-suite-1.4.49-windows-x86_64.tar.xz",
+  "size": 45178164,
+  "sha256": "638c017001c0d88d19034f072fdd4c8c2dc0bbe1117bd5418694d29364216d4f",
+  "signature": "89ef881bb07ec2e499bbebcd45e38a9571170ab8613602e97b5a2160daa64a695f9e6292d477bf6abec0b6959e0e01cdec54cd4c2bfb3423919eacd1d517f807",
+  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.49/TexOne-Setup-1.4.49.msi",
+  "setup_size": 62283776
 }
