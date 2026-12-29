@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.45",
-  "date": "2026-12-28",
-  "notes": "- Sound Check, new in Tools: see the pitch, the loudness and the tone of a room, and which note howls when the speakers feed back. It listens to one voice, a choir, or a choir with music.\n- Tuner, new in Tools: for guitar, bass, strings, keys, brass, woodwind and voice. Play one string and it shows how far off you are.\n- Voice Studio, new in Tools: finds your lowest and highest note, then trains your voice with warm-ups, breath, ear and agility exercises.\n- All three work on the phone and on the computer. The microphone is on only while you use them, and nothing is recorded.",
-  "file": "1.4.45/texone-1.4.45-arm64.apk",
-  "size": 37245962,
-  "sha256": "184ae26dc3489a64cbea5a2bdf9678d66ebf44ca8ca3677b476fc5a73acf5e40",
-  "signature": "5fbcdbd0b6cb0d3069f68b22fb43e471072b929ec7bbc98d12908530453604aeb283b93a0366211d12e81b54a095598a8bc99c783d9828669a2ce97f1d844d03"
+  "version": "1.4.46",
+  "date": "2026-12-29",
+  "notes": "- A new Library: All Media is a wall of everything you have, and Videos, Music and Books open on a dark stage. Each type has three categories and one playlist of your own.\n- On a computer the Library also finds the videos, music, books, photos and documents in your own folders. They stay where they are.\n- Clock, new look: lit by the real sun, with stars at night, and TexChain time.\n- Morse: send a message with the torch, sound or the light of the screen. The screen stays on while it sends.\n- Using TexOne: short lessons in Cademy that show how things work.\n- The menus and the bell are tidier on the phone and the computer.\n- Compress makes only TexOne's own copies of videos smaller, never your originals.\n- Linked Devices: your daily reading is the same on up to four of your devices. You compare a number before one joins, choose which is the main one, and choose Live or only when you tap Sync. It is locked on your devices before it leaves, so our service cannot read it.\n- A recovery code brings your reading back if your devices are lost. Write it down: without it and without any device, the shared copy cannot be opened by anyone.",
+  "file": "1.4.46/texone-1.4.46-arm64.apk",
+  "size": 37708810,
+  "sha256": "718e83e12e24910f639488ffc764f96a6d01a30bc0dcf0c36e2eb04a6ebf966e",
+  "signature": "581a6e3e01d60c6d4bcdf57d4d99d120c40cac9800abaff54e54e50c8d6229f63ab92ae6192ecf5967d951e0f4e66ab0151593a68662531156c5426c2ad66e0f"
 }
