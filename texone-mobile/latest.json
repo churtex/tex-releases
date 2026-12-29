@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.49",
+  "version": "1.4.50",
   "date": "2026-12-29",
-  "notes": "- Tools has a new look: cards you flick through on phones, tiles on computers.\n- New: Calendar, with reminders that come even when TexOne is closed.\n- Morse no longer freezes TexOne, and if any tool ever stops answering, TexOne closes itself and opens again.\n- The first time you seed, TexOne shows \"Loading TexChain\" with a percentage, not a count of blocks.\n- Seeding keeps a much smaller copy of TexChain. Old copies shrink by themselves the first time you seed.",
-  "file": "1.4.49/texone-1.4.49-arm64.apk",
-  "size": 37807114,
-  "sha256": "85d809c6baf66ed8c9234d8165fd425277632674c7d14c9331161135cecb5c86",
-  "signature": "41148c0271ef8b46f21ca21051cfd57c9647d08a4dfb5840c14472a6d4391389e30dc8e7a646415a86c05739e8f7cb83688213d0f74066881438340372e43706"
+  "notes": "- Adding a device no longer asks for the recovery code. If a device is not synced yet, both devices say so and say why.\n- Removing a device needs two taps, so it cannot happen by mistake.\n- The bottom bar says \"Ultra Seeding\" when you are seeding and \"Not seeding\" when you are not. The version is only at the top.\n- Ultra Seeding on computers uses up to 20% of the computer. Phones stay at 10%.\n- The verse on the home page is white and easier to read on computers.\n- Videos show their picture while the clear one loads, and the \"10\" in the skip buttons is centred.\n- History and Daily report are two quiet words on the seed card.",
+  "file": "1.4.50/texone-1.4.50-arm64.apk",
+  "size": 37868554,
+  "sha256": "c7c7ede6aaad520728727154057487bb47270a6774c11fa56ba4bc25e32614af",
+  "signature": "94230cfe685606e528526aaece83e7fdd8e6ae1807aae6362184a8443ae8b38fa4ccccc96256a1d9457919504d73a1e821da8595fa9f8b4ab61fb78d632e6a0d"
 }
