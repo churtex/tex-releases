@@ -1,13 +1,13 @@
 {
   "app": "tex-suite",
-  "version": "1.4.54",
+  "version": "1.4.55",
   "date": "2026-12-30",
-  "title": "TexOne 1.4.54",
-  "notes": "- The Library is now a file explorer: folders, pictures, films, music and documents in one place, with more room on big screens.\n- Trash: what you delete waits there, and you can bring it back.\n- Choose many files at once to put them in the Vault, compress them or move them to Trash.\n- Vault files sit in the Library with the rest.\n- Compress files to save space, and unpack them again in the Library.",
-  "file": "1.4.54/tex-suite-1.4.54-windows-x86_64.tar.xz",
-  "size": 46318436,
-  "sha256": "4f931b3baa55a03a3f8149726cc8d878ff75851b2449dd4c45174e28dbd0ef0e",
-  "signature": "e1409cad25e6ed8e07c369dd152e03bb9487fcedaeda895fbded3f3eadf1cd111fe901417680696eecb395fa73ac88b490747f5212b8711324ae0702f843e804",
-  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.54/TexOne-Setup-1.4.54.msi",
-  "setup_size": 63963136
+  "title": "TexOne 1.4.55",
+  "notes": "- Surf: marked text stays marked. Drag either way, or press Ctrl+A, then copy.\n- Passwords: a new page, and you can bring in a file from Chrome, Firefox and others.\n- Music shows the waves of the song itself, and a dark frame sits round the player and the films.\n- A film stops the song, and a song closes the film.\n- Compress is lighter on the computer: it uses less memory and power while it works.\n- The locked Library has the new look, and shows how many files wait behind your PIN.",
+  "file": "1.4.55/tex-suite-1.4.55-windows-x86_64.tar.xz",
+  "size": 46398764,
+  "sha256": "efab3422b0fe15a530e5fbded9dc85223d6113e8c007f17e0044eb20bff45e6e",
+  "signature": "5bad4032e92ca1acd8bfb855195134f22a5f9a875da5635770d288762af8ea4be5f88683353157008936ae8b0b80c22eb677f527b0320e45ad82cd1e44e0a702",
+  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.55/TexOne-Setup-1.4.55.msi",
+  "setup_size": 64086016
 }
