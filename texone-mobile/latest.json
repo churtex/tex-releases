@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.53",
+  "version": "1.4.54",
   "date": "2026-12-30",
-  "notes": "- Names open sooner: today at 15:00, Dar es Salaam time. Update before then.\n- Your chain rules match the new time, so your device keeps up with Tex Chain.\n- A song you start keeps its player at the bottom of every page: pause, skip, move along the song, or close it.\n- The computer's left rail is a strip of its own.\n- Seeding history and the daily report have a new, open table without boxes.\n- Every account needs a first and a last name.\n- The names page shows your first and last name in your account.\n- Texai shows your balance: \"100 Credits | 100 free daily\".",
-  "file": "1.4.53/texone-1.4.53-arm64.apk",
-  "size": 38032394,
-  "sha256": "f3ca84a3499d0ba18bdb185a47bedf1e63c19e72bba8d9f637894bb46125d0fc",
-  "signature": "4f1fcd68bf1b32d349fcc43aae34596ea055005b1511e0ed673e9903eda63bd205bf731efa730650549f4ebce72e5f7128db8e5f5d506a0193c7f1de761ecd0b"
+  "notes": "- The Library is now a file explorer: folders, pictures, films, music and documents in one place, with more room on big screens.\n- Trash: what you delete waits there, and you can bring it back.\n- Choose many files at once to put them in the Vault, compress them or move them to Trash.\n- Vault files sit in the Library with the rest.\n- Compress files to save space, and unpack them again in the Library.",
+  "file": "1.4.54/texone-1.4.54-arm64.apk",
+  "size": 39326730,
+  "sha256": "75263ca266639f2e7a37b90309c9d58094a3fb43f0633dc1416252144b6d9f6b",
+  "signature": "102c734646acc02ab93685245a2bad1b710194a79c6c73f8339ee3de75f82d331053e505f5a2ab0bb89ae23d5578f87c7b1f52a16cb09b650d965259f664e009"
 }

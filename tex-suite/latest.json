@@ -1,17 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.53",
+  "version": "1.4.54",
   "date": "2026-12-30",
-  "title": "Names open today at 15:00",
-  "notes": "- Names open sooner: today at 15:00, Dar es Salaam time. Update before then.\n- Your chain rules match the new time, so your device keeps up with Tex Chain.\n- A song you start keeps its player at the bottom of every page: pause, skip, move along the song, or close it.\n- The computer's left rail is a strip of its own.\n- Seeding history and the daily report have a new, open table without boxes.\n- Every account needs a first and a last name.\n- The names page shows your first and last name in your account.\n- Texai shows your balance: \"100 Credits | 100 free daily\".",
-  "file": "1.4.53/tex-suite-1.4.53-linux-x86_64.tar.xz",
-  "size": 56426040,
-  "sha256": "3c6004c9b5e2f8bc501ead272087d2ae662bdd6d0cb70a3f8705f01807c32720",
-  "signature": "685e43acdcc7f358bbe1f08f843a7aa78d7c694aa6d47ebd8bbab7ae92af7bfbae938cac26ab15ee5ec7eaffab685e7c827364e673ca24cf64dab37784774a02",
-  "deb": "1.4.53/tex-suite_1.4.53_amd64.deb",
-  "deb_size": 56530956,
-  "deb_sha256": "5dddb79b50f51c0260bee5262a087b68e7ab6115a67777de45a8f95638842d79",
-  "rpm": "1.4.53/tex-suite-1.4.53-1.x86_64.rpm",
-  "rpm_size": 59215943,
-  "rpm_sha256": "d6fa48a61453eb205eb9a1a176b8c6f1916704905c3c4b2e9f64613462552155"
+  "title": "TexOne 1.4.54",
+  "notes": "- The Library is now a file explorer: folders, pictures, films, music and documents in one place, with more room on big screens.\n- Trash: what you delete waits there, and you can bring it back.\n- Choose many files at once to put them in the Vault, compress them or move them to Trash.\n- Vault files sit in the Library with the rest.\n- Compress files to save space, and unpack them again in the Library.",
+  "file": "1.4.54/tex-suite-1.4.54-linux-x86_64.tar.xz",
+  "size": 57532176,
+  "sha256": "6c17eea7bd20f00600db798e162cea48f827cfcffc3e5f7dc93c6d330bcee2d7",
+  "signature": "14ef225818d89ca2a5ca615438e95cd6ff04a99d591d848e11ca25d80c4dbb28dd5e0b7d4e9e763cd9c12d5000c9ba6348412ce806636c6969d8eaee914a9e0a"
 }
