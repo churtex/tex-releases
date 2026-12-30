@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.51",
+  "version": "1.4.52",
   "date": "2026-12-30",
-  "notes": "- Buy names in the Store: open store.tex on your computer, tick the names you want and pay in Texcoin. TexOne shows the price before you say yes.\n- Every ending has its own price, moved by demand.\n- Names open on 30 December at 21:00, Dar es Salaam time.\n- Home on the computer says Ultra Seeding only when it is on.\n- The Store shows your first name at the top right once you are signed in with TexOne.\n- My products lists the names you own. My receipts lists what you paid; receipts are kept in your Treasure wallet, not by the store.\n- Prayers in Daily Reading: a round tick and a delete button on the same line.\n- Texai credits: buy them in the Store with Texcoin. One hour of Ultra Seeding is about 10 credits; at most 100 a day.",
-  "file": "1.4.51/texone-1.4.51-arm64.apk",
-  "size": 37942225,
-  "sha256": "2949a79630a0be79ff374961808053c7f92203d8bc8cf0b98267f08a12b67e12",
-  "signature": "67d919fe06fb191025805d0837a4c64d42675c33373dc7f989f38aca7c01567d0e6bd305a5f2469c0a55dc5914c4fa19b66ef269bc7de97318f2aa18fc7cb209"
+  "notes": "- Installs on phones and tablets again: 1.4.51 was built without part of its Android code, so Android refused it.\n- Home: eight tiles. The Vault is one room behind your PIN, with passwords, 2FA and Contacts.\n- Ultra Seeding goes on again by itself when TexOne opens. Only you turn it off.\n- Bible bookmarks, highlights, notes, memory verses and moods are the same on all your joined devices.\n- Treasure: what you have, by kind. Press Texnames or Texai credits to see them all.\n- Surf: a tab you have not looked at for a while sleeps and gives its memory back; it opens where you left it.\n- Surf: videos on YouTube keep their sound.\n- Texai shows your balance at the top, and what each chat has used.\n- Store: reserve names and credits with TexOne. Names open tonight at 21:00, Dar es Salaam time.",
+  "file": "1.4.52/texone-1.4.52-arm64.apk",
+  "size": 38048778,
+  "sha256": "b7bdbc9a1b7f8b1efd5e8e9c879d593e89d1196ead8ac91ee3bdfe254a508638",
+  "signature": "98025f17658fdc0567d0d0f6229df25b737643ff59a493d7cbd039e330ece2c39310b23f8ed62c4ca3da2ccf2f79ec29534979457264ccb3d90fa98870fe5e0a"
 }
