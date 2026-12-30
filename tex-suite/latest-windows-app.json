@@ -1,13 +1,13 @@
 {
   "app": "tex-suite",
-  "version": "1.4.51",
+  "version": "1.4.52",
   "date": "2026-12-30",
-  "title": "Buy names and credits in the Store",
-  "notes": "- Buy names in the Store: open store.tex on your computer, tick the names you want and pay in Texcoin. TexOne shows the price before you say yes.\n- Every ending has its own price, moved by demand.\n- Names open on 30 December at 21:00, Dar es Salaam time.\n- Home on the computer says Ultra Seeding only when it is on.\n- The Store shows your first name at the top right once you are signed in with TexOne.\n- My products lists the names you own. My receipts lists what you paid; receipts are kept in your Treasure wallet, not by the store.\n- Prayers in Daily Reading: a round tick and a delete button on the same line.\n- Texai credits: buy them in the Store with Texcoin. One hour of Ultra Seeding is about 10 credits; at most 100 a day.",
-  "file": "1.4.51/tex-suite-1.4.51-windows-x86_64.tar.xz",
-  "size": 45269932,
-  "sha256": "b72cf288ac997d6afe5ff537e5ca0aed28ba04f076f93c9e1ce945c9faecddcc",
-  "signature": "5697d6151b28e28a55f1a04356d155c2ad74fd140903b51ddc55e909ae00a4eeed4de6c340e503b9e4c9ba4271f981f1e7eb1074f5068df9421bfb902f28da0a",
-  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.51/TexOne-Setup-1.4.51.msi",
-  "setup_size": 62427136
+  "title": "TexOne 1.4.52",
+  "notes": "- Installs on phones and tablets again: 1.4.51 was built without part of its Android code, so Android refused it.\n- Home: eight tiles. The Vault is one room behind your PIN, with passwords, 2FA and Contacts.\n- Ultra Seeding goes on again by itself when TexOne opens. Only you turn it off.\n- Bible bookmarks, highlights, notes, memory verses and moods are the same on all your joined devices.\n- Treasure: what you have, by kind. Press Texnames or Texai credits to see them all.\n- Surf: a tab you have not looked at for a while sleeps and gives its memory back; it opens where you left it.\n- Surf: videos on YouTube keep their sound.\n- Texai shows your balance at the top, and what each chat has used.\n- Store: reserve names and credits with TexOne. Names open tonight at 21:00, Dar es Salaam time.",
+  "file": "1.4.52/tex-suite-1.4.52-windows-x86_64.tar.xz",
+  "size": 45340516,
+  "sha256": "fbccb55b24b9f41550f9a501bcc92ae7bacde9b304adfac91222a2c89e4336d3",
+  "signature": "3cc236432c995580a2479e41a0c36e8cd3ea8fcbdcebbca1a1b09b1135a9f7eecc1946bdb6dba546ee25918e5070552dc20bbbe90dd97485bad58aafd77f8405",
+  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.52/TexOne-Setup-1.4.52.msi",
+  "setup_size": 62488576
 }
