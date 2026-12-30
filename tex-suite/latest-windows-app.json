@@ -1,13 +1,13 @@
 {
   "app": "tex-suite",
-  "version": "1.4.49",
-  "date": "2026-12-29",
-  "title": "New Tools, Calendar, Loading TexChain",
-  "notes": "- Tools has a new look: cards you flick through on phones, tiles on computers.\n- New: Calendar, with reminders that come even when TexOne is closed.\n- Morse no longer freezes TexOne, and if any tool ever stops answering, TexOne closes itself and opens again.\n- The first time you seed, TexOne shows \"Loading TexChain\" with a percentage, not a count of blocks.\n- Seeding keeps a much smaller copy of TexChain. Old copies shrink by themselves the first time you seed.",
-  "file": "1.4.49/tex-suite-1.4.49-windows-x86_64.tar.xz",
-  "size": 45178164,
-  "sha256": "638c017001c0d88d19034f072fdd4c8c2dc0bbe1117bd5418694d29364216d4f",
-  "signature": "89ef881bb07ec2e499bbebcd45e38a9571170ab8613602e97b5a2160daa64a695f9e6292d477bf6abec0b6959e0e01cdec54cd4c2bfb3423919eacd1d517f807",
-  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.49/TexOne-Setup-1.4.49.msi",
-  "setup_size": 62283776
+  "version": "1.4.51",
+  "date": "2026-12-30",
+  "title": "Buy names and credits in the Store",
+  "notes": "- Buy names in the Store: open store.tex on your computer, tick the names you want and pay in Texcoin. TexOne shows the price before you say yes.\n- Every ending has its own price, moved by demand.\n- Names open on 30 December at 21:00, Dar es Salaam time.\n- Home on the computer says Ultra Seeding only when it is on.\n- The Store shows your first name at the top right once you are signed in with TexOne.\n- My products lists the names you own. My receipts lists what you paid; receipts are kept in your Treasure wallet, not by the store.\n- Prayers in Daily Reading: a round tick and a delete button on the same line.\n- Texai credits: buy them in the Store with Texcoin. One hour of Ultra Seeding is about 10 credits; at most 100 a day.",
+  "file": "1.4.51/tex-suite-1.4.51-windows-x86_64.tar.xz",
+  "size": 45269932,
+  "sha256": "b72cf288ac997d6afe5ff537e5ca0aed28ba04f076f93c9e1ce945c9faecddcc",
+  "signature": "5697d6151b28e28a55f1a04356d155c2ad74fd140903b51ddc55e909ae00a4eeed4de6c340e503b9e4c9ba4271f981f1e7eb1074f5068df9421bfb902f28da0a",
+  "setup": "https://github.com/churtex/tex-releases/releases/download/tex-suite-v1.4.51/TexOne-Setup-1.4.51.msi",
+  "setup_size": 62427136
 }
