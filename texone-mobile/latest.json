@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.54",
+  "version": "1.4.55",
   "date": "2026-12-30",
-  "notes": "- The Library is now a file explorer: folders, pictures, films, music and documents in one place, with more room on big screens.\n- Trash: what you delete waits there, and you can bring it back.\n- Choose many files at once to put them in the Vault, compress them or move them to Trash.\n- Vault files sit in the Library with the rest.\n- Compress files to save space, and unpack them again in the Library.",
-  "file": "1.4.54/texone-1.4.54-arm64.apk",
-  "size": 39326730,
-  "sha256": "75263ca266639f2e7a37b90309c9d58094a3fb43f0633dc1416252144b6d9f6b",
-  "signature": "102c734646acc02ab93685245a2bad1b710194a79c6c73f8339ee3de75f82d331053e505f5a2ab0bb89ae23d5578f87c7b1f52a16cb09b650d965259f664e009"
+  "notes": "- Surf: marked text stays marked. Drag either way, or press Ctrl+A, then copy.\n- Passwords: a new page, and you can bring in a file from Chrome, Firefox and others.\n- Music shows the waves of the song itself, and a dark frame sits round the player and the films.\n- A film stops the song, and a song closes the film.\n- Compress is lighter on the computer: it uses less memory and power while it works.\n- The locked Library has the new look, and shows how many files wait behind your PIN.",
+  "file": "1.4.55/texone-1.4.55-arm64.apk",
+  "size": 39453706,
+  "sha256": "b3c17002dcf8638b4b1eaa477fc4b409f8001a7f50d2c78446a39c1602b9a528",
+  "signature": "bec5c72027a4e50e3a161fe1383fb4091f287b74faf26e2648f1a7456feaceceafe69b4c2778c36145a147b1c6dfe6afae497d33c9bbf7498b607b7c835c9609"
 }

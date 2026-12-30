@@ -1,11 +1,11 @@
 {
   "app": "tex-suite",
-  "version": "1.4.54",
+  "version": "1.4.55",
   "date": "2026-12-30",
-  "title": "TexOne 1.4.54",
-  "notes": "- The Library is now a file explorer: folders, pictures, films, music and documents in one place, with more room on big screens.\n- Trash: what you delete waits there, and you can bring it back.\n- Choose many files at once to put them in the Vault, compress them or move them to Trash.\n- Vault files sit in the Library with the rest.\n- Compress files to save space, and unpack them again in the Library.",
-  "file": "1.4.54/tex-suite-1.4.54-linux-x86_64.tar.xz",
-  "size": 57532176,
-  "sha256": "6c17eea7bd20f00600db798e162cea48f827cfcffc3e5f7dc93c6d330bcee2d7",
-  "signature": "14ef225818d89ca2a5ca615438e95cd6ff04a99d591d848e11ca25d80c4dbb28dd5e0b7d4e9e763cd9c12d5000c9ba6348412ce806636c6969d8eaee914a9e0a"
+  "title": "TexOne 1.4.55",
+  "notes": "- Surf: marked text stays marked. Drag either way, or press Ctrl+A, then copy.\n- Passwords: a new page, and you can bring in a file from Chrome, Firefox and others.\n- Music shows the waves of the song itself, and a dark frame sits round the player and the films.\n- A film stops the song, and a song closes the film.\n- Compress is lighter on the computer: it uses less memory and power while it works.\n- The locked Library has the new look, and shows how many files wait behind your PIN.",
+  "file": "1.4.55/tex-suite-1.4.55-linux-x86_64.tar.xz",
+  "size": 57614556,
+  "sha256": "4eb6fd401eee116826722590348435dfaf9affed44d06ff4d24607691ec060a7",
+  "signature": "75b563f10d91bd2b09ec9da931bf9ec21ac38d0e3304f57f32c9825e734919d5655ee13f340b253a1160c7e92837eb05c46896b1f83db9380c1eb7f847fcc00a"
 }
