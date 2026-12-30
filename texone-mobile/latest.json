@@ -1,10 +1,10 @@
 {
   "app": "texone-mobile",
-  "version": "1.4.50",
-  "date": "2026-12-29",
-  "notes": "- Adding a device no longer asks for the recovery code. If a device is not synced yet, both devices say so and say why.\n- Removing a device needs two taps, so it cannot happen by mistake.\n- The bottom bar says \"Ultra Seeding\" when you are seeding and \"Not seeding\" when you are not. The version is only at the top.\n- Ultra Seeding on computers uses up to 20% of the computer. Phones stay at 10%.\n- The verse on the home page is white and easier to read on computers.\n- Videos show their picture while the clear one loads, and the \"10\" in the skip buttons is centred.\n- History and Daily report are two quiet words on the seed card.",
-  "file": "1.4.50/texone-1.4.50-arm64.apk",
-  "size": 37868554,
-  "sha256": "c7c7ede6aaad520728727154057487bb47270a6774c11fa56ba4bc25e32614af",
-  "signature": "94230cfe685606e528526aaece83e7fdd8e6ae1807aae6362184a8443ae8b38fa4ccccc96256a1d9457919504d73a1e821da8595fa9f8b4ab61fb78d632e6a0d"
+  "version": "1.4.51",
+  "date": "2026-12-30",
+  "notes": "- Buy names in the Store: open store.tex on your computer, tick the names you want and pay in Texcoin. TexOne shows the price before you say yes.\n- Every ending has its own price, moved by demand.\n- Names open on 30 December at 21:00, Dar es Salaam time.\n- Home on the computer says Ultra Seeding only when it is on.\n- The Store shows your first name at the top right once you are signed in with TexOne.\n- My products lists the names you own. My receipts lists what you paid; receipts are kept in your Treasure wallet, not by the store.\n- Prayers in Daily Reading: a round tick and a delete button on the same line.\n- Texai credits: buy them in the Store with Texcoin. One hour of Ultra Seeding is about 10 credits; at most 100 a day.",
+  "file": "1.4.51/texone-1.4.51-arm64.apk",
+  "size": 37942225,
+  "sha256": "2949a79630a0be79ff374961808053c7f92203d8bc8cf0b98267f08a12b67e12",
+  "signature": "67d919fe06fb191025805d0837a4c64d42675c33373dc7f989f38aca7c01567d0e6bd305a5f2469c0a55dc5914c4fa19b66ef269bc7de97318f2aa18fc7cb209"
 }

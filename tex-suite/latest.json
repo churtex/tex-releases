@@ -1,11 +1,17 @@
 {
   "app": "tex-suite",
-  "version": "1.4.50",
-  "date": "2026-12-29",
-  "title": "TexOne 1.4.50",
-  "notes": "- Adding a device no longer asks for the recovery code. If a device is not synced yet, both devices say so and say why.\n- Removing a device needs two taps, so it cannot happen by mistake.\n- The bottom bar says \"Ultra Seeding\" when you are seeding and \"Not seeding\" when you are not. The version is only at the top.\n- Ultra Seeding on computers uses up to 20% of the computer. Phones stay at 10%.\n- The verse on the home page is white and easier to read on computers.\n- Videos show their picture while the clear one loads, and the \"10\" in the skip buttons is centred.\n- History and Daily report are two quiet words on the seed card.",
-  "file": "1.4.50/tex-suite-1.4.50-linux-x86_64.tar.xz",
-  "size": 55280188,
-  "sha256": "659fff28508ee068845150a5581d6abc8212daf285d056a5ada996a6ac3cd917",
-  "signature": "c5f8b79c0767cff1d24058109420a9c6e1ca2bbdc23007dbdb9778da900d55a9f7193b92a3e3890978731c7600190da3f5f3661ac29e68d6b8236d842ce9b304"
+  "version": "1.4.51",
+  "date": "2026-12-30",
+  "title": "Buy names and credits in the Store",
+  "notes": "- Buy names in the Store: open store.tex on your computer, tick the names you want and pay in Texcoin. TexOne shows the price before you say yes.\n- Every ending has its own price, moved by demand.\n- Names open on 30 December at 21:00, Dar es Salaam time.\n- Home on the computer says Ultra Seeding only when it is on.\n- The Store shows your first name at the top right once you are signed in with TexOne.\n- My products lists the names you own. My receipts lists what you paid; receipts are kept in your Treasure wallet, not by the store.\n- Prayers in Daily Reading: a round tick and a delete button on the same line.\n- Texai credits: buy them in the Store with Texcoin. One hour of Ultra Seeding is about 10 credits; at most 100 a day.",
+  "file": "1.4.51/tex-suite-1.4.51-linux-x86_64.tar.xz",
+  "size": 55333196,
+  "sha256": "86955272fc361a474c74a316ea7b74bb6637923bbd5f9617383a2cee17cf1ac6",
+  "signature": "c6e6bf0aa2e723d5079c4d94d92003785f4a2bcb4c5031f4ef658b02c78a7f5a1f5f8311877971aab4180fd725a3ef929e54f5b20160b1462cc83c9ecf5a1707",
+  "deb": "1.4.51/tex-suite_1.4.51_amd64.deb",
+  "deb_size": 55396308,
+  "deb_sha256": "aa04f6d3c14c9375918c6cf4ce44ed8e19e56796620d3de74a2a76d0f8dcc12b",
+  "rpm": "1.4.51/tex-suite-1.4.51-1.x86_64.rpm",
+  "rpm_size": 57993352,
+  "rpm_sha256": "73f11c1ba92693fb312e4bc8bd9ccdead2c018cdcc447cb466fb03f4dd561ecc"
 }
